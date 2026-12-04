@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-04 13:36 MYT",
- "generated_iso": "2026-12-04T13:36:02.329676+08:00",
+ "generated": "2026-12-04 13:42 MYT",
+ "generated_iso": "2026-12-04T13:42:32.061540+08:00",
  "stocks": [
   {
    "code": "7052",
@@ -139,6 +139,248 @@
      "rev": 1875.45,
      "np": 112.6,
      "src": "Sum of 4 quarters / i3investor"
+    }
+   ],
+   "history": [
+    {
+     "fy": "FY17",
+     "end": "2017-06-30",
+     "t": {
+      "rev": "B",
+      "np": "B",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "KLSE Screener",
+      "np": "KLSE Screener",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 1570.9,
+     "np": 157.39,
+     "dps": 7.667,
+     "px": 2.347
+    },
+    {
+     "fy": "FY18",
+     "end": "2018-06-30",
+     "t": {
+      "rev": "B",
+      "np": "B",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "KLSE Screener",
+      "np": "KLSE Screener",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 1678.79,
+     "np": 178.26,
+     "dps": 7.667,
+     "px": 3.98
+    },
+    {
+     "fy": "FY19",
+     "end": "2019-06-30",
+     "t": {
+      "rev": "B",
+      "np": "B",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "KLSE Screener",
+      "np": "KLSE Screener",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 1783.02,
+     "np": 160.26,
+     "dps": 7.667,
+     "px": 2.413
+    },
+    {
+     "fy": "FY20",
+     "end": "2020-06-30",
+     "t": {
+      "rev": "B",
+      "np": "B",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "KLSE Screener",
+      "np": "KLSE Screener",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 1354.68,
+     "np": 75.17,
+     "dps": 5.0,
+     "px": 1.66
+    },
+    {
+     "fy": "FY21",
+     "end": "2021-06-30",
+     "t": {
+      "rev": "B",
+      "np": "B",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "KLSE Screener",
+      "np": "KLSE Screener",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 1029.39,
+     "np": 54.05,
+     "dps": 1.667,
+     "px": 1.853
+    },
+    {
+     "fy": "FY22",
+     "end": "2022-06-30",
+     "t": {
+      "rev": "B",
+      "np": "B",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "KLSE Screener",
+      "np": "KLSE Screener",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 1319.1,
+     "np": 154.1,
+     "dps": 6.667,
+     "px": 2.133
+    },
+    {
+     "fy": "FY23",
+     "end": "2023-06-30",
+     "t": {
+      "rev": "B",
+      "np": "B",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "KLSE Screener",
+      "np": "KLSE Screener",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 1822.13,
+     "np": 222.69,
+     "equity": 1040.09,
+     "ca": 1104.5,
+     "cl": 246.98,
+     "debt": 3.19,
+     "capex": 28.6,
+     "dps": 7.667,
+     "px": 2.587
+    },
+    {
+     "fy": "FY24",
+     "end": "2024-06-30",
+     "t": {
+      "rev": "B",
+      "np": "B",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "KLSE Screener",
+      "np": "KLSE Screener",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 1918.85,
+     "np": 146.6,
+     "equity": 1111.11,
+     "ca": 1182.75,
+     "cl": 269.77,
+     "debt": 0.0,
+     "capex": 55.48,
+     "dps": 7.667,
+     "px": 2.433
+    },
+    {
+     "fy": "FY25",
+     "end": "2025-06-30",
+     "t": {
+      "rev": "B",
+      "np": "B",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "KLSE Screener",
+      "np": "KLSE Screener",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 1937.68,
+     "np": 154.79,
+     "equity": 1184.84,
+     "ca": 1209.23,
+     "cl": 266.7,
+     "debt": 0.0,
+     "capex": 77.16,
+     "dps": 7.933,
+     "px": 2.1
+    },
+    {
+     "fy": "FY26",
+     "end": "2026-06-30",
+     "t": {
+      "rev": "B",
+      "np": "B",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Sum of 4 quarters / i3investor",
+      "np": "Sum of 4 quarters / i3investor",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 1875.45,
+     "np": 112.6,
+     "equity": 1205.4,
+     "ca": 1189.39,
+     "cl": 248.62,
+     "debt": 0.0,
+     "capex": 70.45,
+     "dps": 9.2,
+     "px": 1.42
     }
    ],
    "balance": {
@@ -288,6 +530,20 @@
    ],
    "annual": [
     {
+     "fy": "FY22",
+     "rev": 22383.7,
+     "np": -299.9,
+     "tier": "Y",
+     "src": "Yahoo annual statements"
+    },
+    {
+     "fy": "FY23",
+     "rev": 27118.6,
+     "np": 929.2,
+     "tier": "Y",
+     "src": "Yahoo annual statements"
+    },
+    {
      "fy": "FY24",
      "rev": 27717.02,
      "np": 882.95,
@@ -298,6 +554,212 @@
      "rev": 27711.93,
      "np": -11.56,
      "src": "4Q25 quarterly report, 26 Feb 2026"
+    }
+   ],
+   "history": [
+    {
+     "fy": "FY16",
+     "end": "2016-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 3.5,
+     "px": 8.0
+    },
+    {
+     "fy": "FY17",
+     "end": "2017-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 21.0,
+     "px": 9.2
+    },
+    {
+     "fy": "FY18",
+     "end": "2018-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 21.5,
+     "px": 6.1
+    },
+    {
+     "fy": "FY19",
+     "end": "2019-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 19.5,
+     "px": 6.05
+    },
+    {
+     "fy": "FY20",
+     "end": "2020-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 22.0,
+     "px": 4.46
+    },
+    {
+     "fy": "FY21",
+     "end": "2021-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 8.5,
+     "px": 4.67
+    },
+    {
+     "fy": "FY22",
+     "end": "2022-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 22383.7,
+     "np": -299.9,
+     "equity": 31675.1,
+     "ca": 26461.3,
+     "cl": 8994.3,
+     "debt": 39052.7,
+     "capex": 2430.2,
+     "dps": 18.0,
+     "px": 4.48
+    },
+    {
+     "fy": "FY23",
+     "end": "2023-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 27118.6,
+     "np": 929.2,
+     "equity": 33678.2,
+     "ca": 30770.8,
+     "cl": 10318.9,
+     "debt": 38967.4,
+     "capex": 2738.1,
+     "dps": 15.0,
+     "px": 4.62
+    },
+    {
+     "fy": "FY24",
+     "end": "2024-12-31",
+     "t": {
+      "rev": "B",
+      "np": "B",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "FY25 4Q report comparative",
+      "np": "FY25 4Q report comparative",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 27717.02,
+     "np": 882.95,
+     "equity": 32252.9,
+     "ca": 28079.9,
+     "cl": 10976.4,
+     "debt": 39228.6,
+     "capex": 3923.72,
+     "dps": 15.0,
+     "px": 3.86
+    },
+    {
+     "fy": "FY25",
+     "end": "2025-12-31",
+     "t": {
+      "rev": "B",
+      "np": "B",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "4Q25 quarterly report, 26 Feb 2026",
+      "np": "4Q25 quarterly report, 26 Feb 2026",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 27711.93,
+     "np": -11.56,
+     "equity": 29682.98,
+     "ca": 24303.8,
+     "cl": 12258.97,
+     "debt": 40806.64,
+     "capex": 4764.91,
+     "dps": 5.0,
+     "px": 3.02
     }
    ],
    "balance": {
@@ -433,6 +895,20 @@
    ],
    "annual": [
     {
+     "fy": "FY22",
+     "rev": 389.48,
+     "np": 68.86,
+     "tier": "Y",
+     "src": "Yahoo annual statements"
+    },
+    {
+     "fy": "FY23",
+     "rev": 355.96,
+     "np": 55.11,
+     "tier": "Y",
+     "src": "Yahoo annual statements"
+    },
+    {
      "fy": "FY24",
      "rev": 463.46,
      "np": 72.57,
@@ -443,6 +919,188 @@
      "rev": 625.0,
      "np": 93.79,
      "src": "MarketScreener (S&P Capital IQ), 25 Feb 2026"
+    }
+   ],
+   "history": [
+    {
+     "fy": "FY18",
+     "end": "2018-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 3.284,
+     "px": 1.471
+    },
+    {
+     "fy": "FY19",
+     "end": "2019-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 0.657,
+     "px": 1.882
+    },
+    {
+     "fy": "FY20",
+     "end": "2020-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 5.911,
+     "px": 3.882
+    },
+    {
+     "fy": "FY21",
+     "end": "2021-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 2.956,
+     "px": 3.33
+    },
+    {
+     "fy": "FY22",
+     "end": "2022-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 389.48,
+     "np": 68.86,
+     "equity": 1053.11,
+     "ca": 715.45,
+     "cl": 124.5,
+     "debt": 82.52,
+     "capex": 12.03,
+     "dps": 3.941,
+     "px": 1.281
+    },
+    {
+     "fy": "FY23",
+     "end": "2023-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 355.96,
+     "np": 55.11,
+     "equity": 1082.57,
+     "ca": 700.89,
+     "cl": 90.25,
+     "debt": 36.35,
+     "capex": 8.86,
+     "dps": 3.941,
+     "px": 1.823
+    },
+    {
+     "fy": "FY24",
+     "end": "2024-12-31",
+     "t": {
+      "rev": "B",
+      "np": "B",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "MarketScreener (S&P Capital IQ)",
+      "np": "MarketScreener (S&P Capital IQ)",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 463.46,
+     "np": 72.57,
+     "equity": 1042.24,
+     "ca": 674.64,
+     "cl": 108.3,
+     "debt": 31.77,
+     "capex": 23.19,
+     "dps": 7.882,
+     "px": 2.227
+    },
+    {
+     "fy": "FY25",
+     "end": "2025-12-31",
+     "t": {
+      "rev": "B",
+      "np": "B",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "MarketScreener (S&P Capital IQ), 25 Feb 2026",
+      "np": "MarketScreener (S&P Capital IQ), 25 Feb 2026",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 625.0,
+     "np": 93.79,
+     "equity": 1067.71,
+     "ca": 753.53,
+     "cl": 181.59,
+     "debt": 61.73,
+     "capex": 47.73,
+     "dps": 2.956,
+     "px": 2.837
     }
    ],
    "balance": {
@@ -565,6 +1223,20 @@
    ],
    "annual": [
     {
+     "fy": "FY23",
+     "rev": 365.54,
+     "np": 19.66,
+     "tier": "Y",
+     "src": "Yahoo annual statements"
+    },
+    {
+     "fy": "FY24",
+     "rev": 497.02,
+     "np": 32.63,
+     "tier": "Y",
+     "src": "Yahoo annual statements"
+    },
+    {
      "fy": "FY25",
      "rev": 536.82,
      "np": 51.94,
@@ -575,6 +1247,164 @@
      "rev": 757.09,
      "np": 79.81,
      "src": "Q4 FY26 interim report"
+    }
+   ],
+   "history": [
+    {
+     "fy": "FY21",
+     "end": "2021-03-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 0.667,
+     "px": 1.53
+    },
+    {
+     "fy": "FY22",
+     "end": "2022-03-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 0.0,
+     "px": 0.795
+    },
+    {
+     "fy": "FY23",
+     "end": "2023-03-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 365.54,
+     "np": 19.66,
+     "equity": 193.29,
+     "ca": 300.05,
+     "cl": 164.96,
+     "debt": 104.87,
+     "capex": 136.98,
+     "dps": 0.0,
+     "px": 0.85
+    },
+    {
+     "fy": "FY24",
+     "end": "2024-03-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 497.02,
+     "np": 32.63,
+     "equity": 230.78,
+     "ca": 296.89,
+     "cl": 104.95,
+     "debt": 173.32,
+     "capex": 53.27,
+     "dps": 0.0,
+     "px": 1.55
+    },
+    {
+     "fy": "FY25",
+     "end": "2025-03-31",
+     "t": {
+      "rev": "B",
+      "np": "B",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Q4 FY26 interim report comparative",
+      "np": "Q4 FY26 interim report comparative",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 536.82,
+     "np": 51.94,
+     "equity": 357.41,
+     "ca": 675.16,
+     "cl": 464.97,
+     "debt": 322.38,
+     "capex": 68.8,
+     "dps": 0.0,
+     "px": 1.68
+    },
+    {
+     "fy": "FY26",
+     "end": "2026-03-31",
+     "t": {
+      "rev": "B",
+      "np": "B",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Q4 FY26 interim report",
+      "np": "Q4 FY26 interim report",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 757.09,
+     "np": 79.81,
+     "equity": 823.4,
+     "ca": 1059.71,
+     "cl": 395.66,
+     "debt": 410.67,
+     "capex": 63.5,
+     "dps": 0.0,
+     "px": 2.22
     }
    ],
    "balance": {
@@ -711,28 +1541,210 @@
      "rev": 24742.27,
      "np": 7960.53,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY23",
      "rev": 25999.63,
      "np": 9349.78,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY24",
      "rev": 28041.66,
      "np": 10088.67,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY25",
      "rev": 27863.23,
      "np": 10513.95,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
+    }
+   ],
+   "history": [
+    {
+     "fy": "FY16",
+     "end": "2016-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 50.0,
+     "px": 8.2
+    },
+    {
+     "fy": "FY17",
+     "end": "2017-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 45.0,
+     "px": 9.8
+    },
+    {
+     "fy": "FY18",
+     "end": "2018-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 57.0,
+     "px": 9.5
+    },
+    {
+     "fy": "FY19",
+     "end": "2019-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 57.0,
+     "px": 8.64
+    },
+    {
+     "fy": "FY20",
+     "end": "2020-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 52.5,
+     "px": 8.46
+    },
+    {
+     "fy": "FY21",
+     "end": "2021-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 66.5,
+     "px": 8.3
+    },
+    {
+     "fy": "FY22",
+     "end": "2022-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 24742.27,
+     "np": 7960.53,
+     "equity": 85746.18,
+     "debt": 54050.16,
+     "capex": 650.75,
+     "dps": 58.0,
+     "px": 8.7
+    },
+    {
+     "fy": "FY23",
+     "end": "2023-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 25999.63,
+     "np": 9349.78,
+     "equity": 94641.62,
+     "debt": 53969.7,
+     "capex": 901.55,
+     "dps": 59.0,
+     "px": 8.89
+    },
+    {
+     "fy": "FY24",
+     "end": "2024-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 28041.66,
+     "np": 10088.67,
+     "equity": 93970.63,
+     "debt": 49408.91,
+     "capex": 797.51,
+     "dps": 60.0,
+     "px": 10.24
+    },
+    {
+     "fy": "FY25",
+     "end": "2025-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 27863.23,
+     "np": 10513.95,
+     "equity": 93444.63,
+     "debt": 52699.13,
+     "capex": 1072.67,
+     "dps": 62.0,
+     "px": 10.48
     }
    ],
    "balance": {
@@ -777,7 +1789,7 @@
     "margin": 37.59
    },
    "alerts": [
-    "All figures from Yahoo auto-scan (tier Y), not yet checked against filings. Ask Claude to verify MAYBANK to move them to tier A."
+    "Quarterly figures from Yahoo auto-scan (tier Y), not yet checked against filings. Ask Claude to verify MAYBANK to move them to tier A."
    ],
    "provisional": true
   },
@@ -843,28 +1855,210 @@
      "rev": 19920.17,
      "np": 5439.86,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY23",
      "rev": 20923.58,
      "np": 6980.96,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY24",
      "rev": 22238.21,
      "np": 7728.05,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY25",
      "rev": 22680.25,
      "np": 7859.55,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
+    }
+   ],
+   "history": [
+    {
+     "fy": "FY16",
+     "end": "2016-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 21.0,
+     "px": 4.51
+    },
+    {
+     "fy": "FY17",
+     "end": "2017-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 25.0,
+     "px": 6.54
+    },
+    {
+     "fy": "FY18",
+     "end": "2018-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 25.0,
+     "px": 5.71
+    },
+    {
+     "fy": "FY19",
+     "end": "2019-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 26.0,
+     "px": 5.15
+    },
+    {
+     "fy": "FY20",
+     "end": "2020-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 12.0,
+     "px": 4.3
+    },
+    {
+     "fy": "FY21",
+     "end": "2021-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 15.25,
+     "px": 5.45
+    },
+    {
+     "fy": "FY22",
+     "end": "2022-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 19920.17,
+     "np": 5439.86,
+     "equity": 62691.21,
+     "debt": 30597.36,
+     "capex": 907.6,
+     "dps": 25.55,
+     "px": 5.8
+    },
+    {
+     "fy": "FY23",
+     "end": "2023-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 20923.58,
+     "np": 6980.96,
+     "equity": 68526.96,
+     "debt": 35175.35,
+     "capex": 1024.36,
+     "dps": 30.5,
+     "px": 5.85
+    },
+    {
+     "fy": "FY24",
+     "end": "2024-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 22238.21,
+     "np": 7728.05,
+     "equity": 69443.8,
+     "debt": 38438.96,
+     "capex": 917.41,
+     "dps": 52.5,
+     "px": 8.2
+    },
+    {
+     "fy": "FY25",
+     "end": "2025-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 22680.25,
+     "np": 7859.55,
+     "equity": 70561.12,
+     "debt": 45241.19,
+     "capex": 1128.62,
+     "dps": 46.75,
+     "px": 8.25
     }
    ],
    "balance": {
@@ -909,7 +2103,7 @@
     "margin": 34.76
    },
    "alerts": [
-    "All figures from Yahoo auto-scan (tier Y), not yet checked against filings. Ask Claude to verify CIMB to move them to tier A."
+    "Quarterly figures from Yahoo auto-scan (tier Y), not yet checked against filings. Ask Claude to verify CIMB to move them to tier A."
    ],
    "provisional": true
   },
@@ -975,28 +2169,210 @@
      "rev": 1520.38,
      "np": 460.19,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY23",
      "rev": 1037.34,
      "np": 491.81,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY24",
      "rev": 1648.2,
      "np": 406.78,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY25",
      "rev": 1504.83,
      "np": 279.51,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
+    }
+   ],
+   "history": [
+    {
+     "fy": "FY16",
+     "end": "2016-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 2.902,
+     "px": 0.9
+    },
+    {
+     "fy": "FY17",
+     "end": "2017-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 3.0,
+     "px": 1.04
+    },
+    {
+     "fy": "FY18",
+     "end": "2018-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 5.0,
+     "px": 0.92
+    },
+    {
+     "fy": "FY19",
+     "end": "2019-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 5.0,
+     "px": 0.83
+    },
+    {
+     "fy": "FY20",
+     "end": "2020-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 3.0,
+     "px": 0.675
+    },
+    {
+     "fy": "FY21",
+     "end": "2021-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 5.0,
+     "px": 0.535
+    },
+    {
+     "fy": "FY22",
+     "end": "2022-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 1520.38,
+     "np": 460.19,
+     "equity": 8959.19,
+     "debt": 2458.05,
+     "capex": 52.52,
+     "dps": 0.0,
+     "px": 0.615
+    },
+    {
+     "fy": "FY23",
+     "end": "2023-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 1037.34,
+     "np": 491.81,
+     "equity": 9838.03,
+     "debt": 2431.24,
+     "capex": 83.09,
+     "dps": 8.5,
+     "px": 0.71
+    },
+    {
+     "fy": "FY24",
+     "end": "2024-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 1648.2,
+     "np": 406.78,
+     "equity": 9777.85,
+     "debt": 1533.16,
+     "capex": 76.7,
+     "dps": 6.25,
+     "px": 0.74
+    },
+    {
+     "fy": "FY25",
+     "end": "2025-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 1504.83,
+     "np": 279.51,
+     "equity": 9859.22,
+     "debt": 1335.08,
+     "capex": 91.32,
+     "dps": 3.8,
+     "px": 0.705
     }
    ],
    "balance": {
@@ -1041,7 +2417,7 @@
     "margin": 12.52
    },
    "alerts": [
-    "All figures from Yahoo auto-scan (tier Y), not yet checked against filings. Ask Claude to verify MBSB to move them to tier A."
+    "Quarterly figures from Yahoo auto-scan (tier Y), not yet checked against filings. Ask Claude to verify MBSB to move them to tier A."
    ],
    "provisional": true
   },
@@ -1107,28 +2483,234 @@
      "rev": 2031.1,
      "np": 100.61,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY23",
      "rev": 2159.93,
      "np": 125.27,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY24",
      "rev": 2231.05,
      "np": 152.85,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY25",
      "rev": 2297.12,
      "np": 166.44,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
+    }
+   ],
+   "history": [
+    {
+     "fy": "FY16",
+     "end": "2016-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 13.366,
+     "px": 2.149
+    },
+    {
+     "fy": "FY17",
+     "end": "2017-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 9.901,
+     "px": 1.723
+    },
+    {
+     "fy": "FY18",
+     "end": "2018-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 14.852,
+     "px": 1.931
+    },
+    {
+     "fy": "FY19",
+     "end": "2019-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 16.832,
+     "px": 2.545
+    },
+    {
+     "fy": "FY20",
+     "end": "2020-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 7.446,
+     "px": 2.28
+    },
+    {
+     "fy": "FY21",
+     "end": "2021-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 2.0,
+     "px": 1.9
+    },
+    {
+     "fy": "FY22",
+     "end": "2022-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 2031.1,
+     "np": 100.61,
+     "equity": 2391.31,
+     "ca": 297.13,
+     "cl": 393.29,
+     "debt": 894.04,
+     "capex": 7.0,
+     "dps": 5.0,
+     "px": 1.29
+    },
+    {
+     "fy": "FY23",
+     "end": "2023-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 2159.93,
+     "np": 125.27,
+     "equity": 2437.56,
+     "ca": 297.19,
+     "cl": 423.59,
+     "debt": 776.9,
+     "capex": 13.6,
+     "dps": 5.5,
+     "px": 1.09
+    },
+    {
+     "fy": "FY24",
+     "end": "2024-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 2231.05,
+     "np": 152.85,
+     "equity": 2489.77,
+     "ca": 305.56,
+     "cl": 453.74,
+     "debt": 724.08,
+     "capex": 11.3,
+     "dps": 7.0,
+     "px": 1.26
+    },
+    {
+     "fy": "FY25",
+     "end": "2025-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 2297.12,
+     "np": 166.44,
+     "equity": 2520.13,
+     "ca": 324.45,
+     "cl": 458.48,
+     "debt": 699.46,
+     "capex": 25.48,
+     "dps": 9.5,
+     "px": 1.29
     }
    ],
    "balance": {
@@ -1173,7 +2755,7 @@
     "margin": 7.51
    },
    "alerts": [
-    "All figures from Yahoo auto-scan (tier Y), not yet checked against filings. Ask Claude to verify MAGNUM to move them to tier A."
+    "Quarterly figures from Yahoo auto-scan (tier Y), not yet checked against filings. Ask Claude to verify MAGNUM to move them to tier A."
    ],
    "provisional": true
   },
@@ -1239,28 +2821,234 @@
      "rev": 6099.66,
      "np": 225.33,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY24",
      "rev": 6356.11,
      "np": 217.98,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY25",
      "rev": 6461.03,
      "np": 237.01,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY26",
      "rev": 6040.17,
      "np": 205.01,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
+    }
+   ],
+   "history": [
+    {
+     "fy": "FY17",
+     "end": "2017-06-30",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 15.403,
+     "px": 2.436
+    },
+    {
+     "fy": "FY18",
+     "end": "2018-06-30",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 14.44,
+     "px": 2.359
+    },
+    {
+     "fy": "FY19",
+     "end": "2019-06-30",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 14.921,
+     "px": 2.657
+    },
+    {
+     "fy": "FY20",
+     "end": "2020-06-30",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 12.033,
+     "px": 2.118
+    },
+    {
+     "fy": "FY21",
+     "end": "2021-06-30",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 7.778,
+     "px": 1.925
+    },
+    {
+     "fy": "FY22",
+     "end": "2022-06-30",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 3.889,
+     "px": 1.779
+    },
+    {
+     "fy": "FY23",
+     "end": "2023-06-30",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 6099.66,
+     "np": 225.33,
+     "equity": 1072.11,
+     "ca": 1922.3,
+     "cl": 1553.92,
+     "debt": 1518.21,
+     "capex": 185.19,
+     "dps": 9.314,
+     "px": 1.304
+    },
+    {
+     "fy": "FY24",
+     "end": "2024-06-30",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 6356.11,
+     "np": 217.98,
+     "equity": 1155.85,
+     "ca": 1929.87,
+     "cl": 1652.94,
+     "debt": 1442.04,
+     "capex": 38.49,
+     "dps": 7.451,
+     "px": 1.55
+    },
+    {
+     "fy": "FY25",
+     "end": "2025-06-30",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 6461.03,
+     "np": 237.01,
+     "equity": 1170.94,
+     "ca": 1912.9,
+     "cl": 1614.66,
+     "debt": 1499.73,
+     "capex": 100.57,
+     "dps": 8.0,
+     "px": 1.3
+    },
+    {
+     "fy": "FY26",
+     "end": "2026-06-30",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 6040.17,
+     "np": 205.01,
+     "equity": 1120.6,
+     "ca": 1791.79,
+     "cl": 1389.59,
+     "debt": 1422.35,
+     "capex": 47.94,
+     "dps": 10.0,
+     "px": 1.29
     }
    ],
    "balance": {
@@ -1305,7 +3093,7 @@
     "margin": 3.25
    },
    "alerts": [
-    "All figures from Yahoo auto-scan (tier Y), not yet checked against filings. Ask Claude to verify SPTOTO to move them to tier A."
+    "Quarterly figures from Yahoo auto-scan (tier Y), not yet checked against filings. Ask Claude to verify SPTOTO to move them to tier A."
    ],
    "provisional": true
   },
@@ -1371,28 +3159,228 @@
      "rev": 600.59,
      "np": 82.42,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY23",
      "rev": 691.94,
      "np": 89.13,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY24",
      "rev": 623.02,
      "np": 65.21,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY25",
      "rev": 583.68,
      "np": 61.97,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
+    }
+   ],
+   "history": [
+    {
+     "fy": "FY16",
+     "end": "2016-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 0.0,
+     "px": 0.278
+    },
+    {
+     "fy": "FY17",
+     "end": "2017-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 0.0,
+     "px": 1.347
+    },
+    {
+     "fy": "FY18",
+     "end": "2018-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 0.0,
+     "px": 1.222
+    },
+    {
+     "fy": "FY19",
+     "end": "2019-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 0.0,
+     "px": 3.027
+    },
+    {
+     "fy": "FY20",
+     "end": "2020-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 1.0,
+     "px": 5.05
+    },
+    {
+     "fy": "FY21",
+     "end": "2021-12-31",
+     "t": {
+      "debt": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "debt": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "debt": 2.56,
+     "dps": 1.5,
+     "px": 5.55
+    },
+    {
+     "fy": "FY22",
+     "end": "2022-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 600.59,
+     "np": 82.42,
+     "equity": 626.79,
+     "ca": 893.99,
+     "cl": 261.67,
+     "debt": 0.0,
+     "capex": 44.74,
+     "dps": 2.0,
+     "px": 4.43
+    },
+    {
+     "fy": "FY23",
+     "end": "2023-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 691.94,
+     "np": 89.13,
+     "equity": 699.44,
+     "ca": 927.68,
+     "cl": 302.84,
+     "capex": 121.71,
+     "dps": 2.0,
+     "px": 4.6
+    },
+    {
+     "fy": "FY24",
+     "end": "2024-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 623.02,
+     "np": 65.21,
+     "equity": 748.01,
+     "ca": 807.55,
+     "cl": 257.34,
+     "capex": 162.13,
+     "dps": 2.0,
+     "px": 4.16
+    },
+    {
+     "fy": "FY25",
+     "end": "2025-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 583.68,
+     "np": 61.97,
+     "equity": 789.84,
+     "ca": 672.75,
+     "cl": 187.52,
+     "capex": 83.6,
+     "dps": 0.0,
+     "px": 3.88
     }
    ],
    "balance": {
@@ -1437,7 +3425,7 @@
     "margin": 10.42
    },
    "alerts": [
-    "All figures from Yahoo auto-scan (tier Y), not yet checked against filings. Ask Claude to verify PENTA to move them to tier A.",
+    "Quarterly figures from Yahoo auto-scan (tier Y), not yet checked against filings. Ask Claude to verify PENTA to move them to tier A.",
     "Quarter gap 2025-06-30 -> 2025-12-31 (184 days). Missing or mislabelled quarter."
    ],
    "provisional": true
@@ -1504,28 +3492,234 @@
      "rev": 517.18,
      "np": 123.29,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY23",
      "rev": 500.15,
      "np": 111.95,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY24",
      "rev": 569.2,
      "np": 136.81,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY25",
      "rev": 607.76,
      "np": 154.23,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
+    }
+   ],
+   "history": [
+    {
+     "fy": "FY16",
+     "end": "2016-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 0.0,
+     "px": 0.113
+    },
+    {
+     "fy": "FY17",
+     "end": "2017-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 0.333,
+     "px": 0.307
+    },
+    {
+     "fy": "FY18",
+     "end": "2018-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 0.467,
+     "px": 0.47
+    },
+    {
+     "fy": "FY19",
+     "end": "2019-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 1.2,
+     "px": 1.527
+    },
+    {
+     "fy": "FY20",
+     "end": "2020-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 1.8,
+     "px": 2.367
+    },
+    {
+     "fy": "FY21",
+     "end": "2021-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 3.367,
+     "px": 4.0
+    },
+    {
+     "fy": "FY22",
+     "end": "2022-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 517.18,
+     "np": 123.29,
+     "equity": 548.47,
+     "ca": 505.63,
+     "cl": 185.9,
+     "debt": 0.0,
+     "capex": 52.66,
+     "dps": 4.1,
+     "px": 3.08
+    },
+    {
+     "fy": "FY23",
+     "end": "2023-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 500.15,
+     "np": 111.95,
+     "equity": 641.17,
+     "ca": 577.89,
+     "cl": 166.41,
+     "debt": 0.0,
+     "capex": 15.14,
+     "dps": 2.6,
+     "px": 3.24
+    },
+    {
+     "fy": "FY24",
+     "end": "2024-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 569.2,
+     "np": 136.81,
+     "equity": 720.56,
+     "ca": 694.96,
+     "cl": 187.81,
+     "debt": 0.0,
+     "capex": 24.81,
+     "dps": 3.9,
+     "px": 4.46
+    },
+    {
+     "fy": "FY25",
+     "end": "2025-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 607.76,
+     "np": 154.23,
+     "equity": 1036.08,
+     "ca": 994.88,
+     "cl": 183.91,
+     "debt": 0.0,
+     "capex": 42.73,
+     "dps": 4.0,
+     "px": 4.18
     }
    ],
    "balance": {
@@ -1564,7 +3758,7 @@
     "margin": 26.75
    },
    "alerts": [
-    "All figures from Yahoo auto-scan (tier Y), not yet checked against filings. Ask Claude to verify FRONTKN to move them to tier A.",
+    "Quarterly figures from Yahoo auto-scan (tier Y), not yet checked against filings. Ask Claude to verify FRONTKN to move them to tier A.",
     "Quarter gap 2025-06-30 -> 2025-12-31 (184 days). Missing or mislabelled quarter."
    ],
    "provisional": true
@@ -1631,28 +3825,198 @@
      "rev": 271.74,
      "np": 55.02,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY24",
      "rev": 248.4,
      "np": 15.55,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY25",
      "rev": 386.18,
      "np": 40.51,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY26",
      "rev": 594.89,
      "np": 93.84,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
+    }
+   ],
+   "history": [
+    {
+     "fy": "FY20",
+     "end": "2020-07-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 1.0,
+     "px": 2.275
+    },
+    {
+     "fy": "FY21",
+     "end": "2021-07-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 1.0,
+     "px": 5.74
+    },
+    {
+     "fy": "FY22",
+     "end": "2022-07-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 1.67,
+     "px": 3.98
+    },
+    {
+     "fy": "FY23",
+     "end": "2023-07-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 271.74,
+     "np": 55.02,
+     "equity": 420.06,
+     "ca": 288.2,
+     "cl": 27.87,
+     "debt": 1.0,
+     "capex": 31.36,
+     "dps": 2.91,
+     "px": 3.36
+    },
+    {
+     "fy": "FY24",
+     "end": "2024-07-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 248.4,
+     "np": 15.55,
+     "equity": 435.27,
+     "ca": 319.02,
+     "cl": 46.34,
+     "debt": 0.0,
+     "capex": 32.4,
+     "dps": 0.0,
+     "px": 2.88
+    },
+    {
+     "fy": "FY25",
+     "end": "2025-07-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 386.18,
+     "np": 40.51,
+     "equity": 477.5,
+     "ca": 354.17,
+     "cl": 119.56,
+     "debt": 42.58,
+     "capex": 107.08,
+     "dps": 0.0,
+     "px": 2.34
+    },
+    {
+     "fy": "FY26",
+     "end": "2026-07-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 594.89,
+     "np": 93.84,
+     "equity": 572.17,
+     "ca": 489.94,
+     "cl": 154.08,
+     "debt": 86.29,
+     "capex": 82.84,
+     "dps": 0.0,
+     "px": 6.35
     }
    ],
    "balance": {
@@ -1697,7 +4061,7 @@
     "margin": 15.77
    },
    "alerts": [
-    "All figures from Yahoo auto-scan (tier Y), not yet checked against filings. Ask Claude to verify UWC to move them to tier A."
+    "Quarterly figures from Yahoo auto-scan (tier Y), not yet checked against filings. Ask Claude to verify UWC to move them to tier A."
    ],
    "provisional": true
   },
@@ -1763,28 +4127,234 @@
      "rev": 651.11,
      "np": 398.66,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY23",
      "rev": 774.26,
      "np": 487.65,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY24",
      "rev": 1016.9,
      "np": 707.69,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY25",
      "rev": 1335.27,
      "np": 870.66,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
+    }
+   ],
+   "history": [
+    {
+     "fy": "FY16",
+     "end": "2016-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 0.833,
+     "px": 0.747
+    },
+    {
+     "fy": "FY17",
+     "end": "2017-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 0.25,
+     "px": 1.103
+    },
+    {
+     "fy": "FY18",
+     "end": "2018-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 0.85,
+     "px": 0.482
+    },
+    {
+     "fy": "FY19",
+     "end": "2019-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 0.95,
+     "px": 0.544
+    },
+    {
+     "fy": "FY20",
+     "end": "2020-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 1.25,
+     "px": 0.949
+    },
+    {
+     "fy": "FY21",
+     "end": "2021-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 1.1,
+     "px": 1.058
+    },
+    {
+     "fy": "FY22",
+     "end": "2022-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 651.11,
+     "np": 398.66,
+     "equity": 1875.98,
+     "ca": 849.58,
+     "cl": 339.56,
+     "debt": 443.06,
+     "capex": 541.96,
+     "dps": 1.28,
+     "px": 0.86
+    },
+    {
+     "fy": "FY23",
+     "end": "2023-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 774.26,
+     "np": 487.65,
+     "equity": 2204.09,
+     "ca": 1148.01,
+     "cl": 286.46,
+     "debt": 846.66,
+     "capex": 482.23,
+     "dps": 1.42,
+     "px": 0.815
+    },
+    {
+     "fy": "FY24",
+     "end": "2024-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 1016.9,
+     "np": 707.69,
+     "equity": 2843.89,
+     "ca": 1377.82,
+     "cl": 239.36,
+     "debt": 1264.9,
+     "capex": 798.23,
+     "dps": 1.93,
+     "px": 0.96
+    },
+    {
+     "fy": "FY25",
+     "end": "2025-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 1335.27,
+     "np": 870.66,
+     "equity": 3732.65,
+     "ca": 1756.89,
+     "cl": 577.37,
+     "debt": 1681.16,
+     "capex": 1043.21,
+     "dps": 2.74,
+     "px": 0.81
     }
    ],
    "balance": {
@@ -1823,7 +4393,7 @@
     "margin": 67.75
    },
    "alerts": [
-    "All figures from Yahoo auto-scan (tier Y), not yet checked against filings. Ask Claude to verify MYEG to move them to tier A."
+    "Quarterly figures from Yahoo auto-scan (tier Y), not yet checked against filings. Ask Claude to verify MYEG to move them to tier A."
    ],
    "provisional": true
   },
@@ -1889,28 +4459,234 @@
      "rev": 2405.54,
      "np": 732.41,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY23",
      "rev": 2133.09,
      "np": 332.06,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY24",
      "rev": 2299.22,
      "np": 634.0,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY25",
      "rev": 1588.91,
      "np": 439.05,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
+    }
+   ],
+   "history": [
+    {
+     "fy": "FY16",
+     "end": "2016-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 0.82,
+     "px": 0.605
+    },
+    {
+     "fy": "FY17",
+     "end": "2017-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 0.0,
+     "px": 0.765
+    },
+    {
+     "fy": "FY18",
+     "end": "2018-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 0.0,
+     "px": 0.155
+    },
+    {
+     "fy": "FY19",
+     "end": "2019-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 0.0,
+     "px": 0.53
+    },
+    {
+     "fy": "FY20",
+     "end": "2020-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 0.0,
+     "px": 0.35
+    },
+    {
+     "fy": "FY21",
+     "end": "2021-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 0.0,
+     "px": 0.47
+    },
+    {
+     "fy": "FY22",
+     "end": "2022-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 2405.54,
+     "np": 732.41,
+     "equity": 5146.53,
+     "ca": 1826.12,
+     "cl": 1627.9,
+     "debt": 5504.78,
+     "capex": 1.49,
+     "dps": 0.0,
+     "px": 0.48
+    },
+    {
+     "fy": "FY23",
+     "end": "2023-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 2133.09,
+     "np": 332.06,
+     "equity": 5671.82,
+     "ca": 1848.22,
+     "cl": 3264.88,
+     "debt": 4354.52,
+     "capex": 1.24,
+     "dps": 0.0,
+     "px": 0.495
+    },
+    {
+     "fy": "FY24",
+     "end": "2024-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 2299.22,
+     "np": 634.0,
+     "equity": 6114.59,
+     "ca": 2586.96,
+     "cl": 1232.21,
+     "debt": 3684.53,
+     "capex": 1.53,
+     "dps": 0.0,
+     "px": 0.655
+    },
+    {
+     "fy": "FY25",
+     "end": "2025-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 1588.91,
+     "np": 439.05,
+     "equity": 5924.44,
+     "ca": 2245.79,
+     "cl": 852.34,
+     "debt": 2376.8,
+     "capex": 4.37,
+     "dps": 1.0,
+     "px": 0.295
     }
    ],
    "balance": {
@@ -1955,7 +4731,7 @@
     "margin": 21.29
    },
    "alerts": [
-    "All figures from Yahoo auto-scan (tier Y), not yet checked against filings. Ask Claude to verify ARMADA to move them to tier A."
+    "Quarterly figures from Yahoo auto-scan (tier Y), not yet checked against filings. Ask Claude to verify ARMADA to move them to tier A."
    ],
    "provisional": true
   },
@@ -2021,28 +4797,234 @@
      "rev": 984.18,
      "np": 121.2,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY23",
      "rev": 1112.99,
      "np": 218.98,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY24",
      "rev": 1468.14,
      "np": 311.14,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY25",
      "rev": 938.07,
      "np": 206.15,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
+    }
+   ],
+   "history": [
+    {
+     "fy": "FY16",
+     "end": "2016-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 0.0,
+     "px": 0.407
+    },
+    {
+     "fy": "FY17",
+     "end": "2017-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 0.0,
+     "px": 0.647
+    },
+    {
+     "fy": "FY18",
+     "end": "2018-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 0.0,
+     "px": 0.514
+    },
+    {
+     "fy": "FY19",
+     "end": "2019-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 0.0,
+     "px": 2.51
+    },
+    {
+     "fy": "FY20",
+     "end": "2020-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 0.0,
+     "px": 1.18
+    },
+    {
+     "fy": "FY21",
+     "end": "2021-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 1.5,
+     "px": 0.805
+    },
+    {
+     "fy": "FY22",
+     "end": "2022-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 984.18,
+     "np": 121.2,
+     "equity": 1445.97,
+     "ca": 856.93,
+     "cl": 373.47,
+     "debt": 403.0,
+     "capex": 27.69,
+     "dps": 1.5,
+     "px": 1.31
+    },
+    {
+     "fy": "FY23",
+     "end": "2023-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 1112.99,
+     "np": 218.98,
+     "equity": 1652.54,
+     "ca": 1007.09,
+     "cl": 424.65,
+     "debt": 238.26,
+     "capex": 34.83,
+     "dps": 3.0,
+     "px": 1.6
+    },
+    {
+     "fy": "FY24",
+     "end": "2024-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 1468.14,
+     "np": 311.14,
+     "equity": 1874.87,
+     "ca": 1271.81,
+     "cl": 487.69,
+     "debt": 117.19,
+     "capex": 71.1,
+     "dps": 6.0,
+     "px": 2.09
+    },
+    {
+     "fy": "FY25",
+     "end": "2025-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 938.07,
+     "np": 206.15,
+     "equity": 1880.57,
+     "ca": 1122.18,
+     "cl": 221.2,
+     "debt": 32.19,
+     "capex": 54.48,
+     "dps": 14.0,
+     "px": 1.69
     }
    ],
    "balance": {
@@ -2087,7 +5069,7 @@
     "margin": 19.32
    },
    "alerts": [
-    "All figures from Yahoo auto-scan (tier Y), not yet checked against filings. Ask Claude to verify DAYANG to move them to tier A."
+    "Quarterly figures from Yahoo auto-scan (tier Y), not yet checked against filings. Ask Claude to verify DAYANG to move them to tier A."
    ],
    "provisional": true
   },
@@ -2153,28 +5135,234 @@
      "rev": 21142.29,
      "np": -157.64,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY23",
      "rev": 15399.24,
      "np": -488.57,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY24",
      "rev": 17211.7,
      "np": -357.56,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY25",
      "rev": 13165.37,
      "np": -260.25,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
+    }
+   ],
+   "history": [
+    {
+     "fy": "FY16",
+     "end": "2016-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 0.0,
+     "px": 2.03
+    },
+    {
+     "fy": "FY17",
+     "end": "2017-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 0.0,
+     "px": 16.3
+    },
+    {
+     "fy": "FY18",
+     "end": "2018-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 1.696,
+     "px": 4.66
+    },
+    {
+     "fy": "FY19",
+     "end": "2019-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 0.0,
+     "px": 4.22
+    },
+    {
+     "fy": "FY20",
+     "end": "2020-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 0.0,
+     "px": 5.99
+    },
+    {
+     "fy": "FY21",
+     "end": "2021-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 3.393,
+     "px": 3.87
+    },
+    {
+     "fy": "FY22",
+     "end": "2022-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 21142.29,
+     "np": -157.64,
+     "equity": 1373.8,
+     "ca": 4259.77,
+     "cl": 4527.83,
+     "debt": 1608.95,
+     "capex": 150.4,
+     "dps": 8.482,
+     "px": 3.52
+    },
+    {
+     "fy": "FY23",
+     "end": "2023-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 15399.24,
+     "np": -488.57,
+     "equity": 1402.57,
+     "ca": 3294.85,
+     "cl": 3730.62,
+     "debt": 1720.88,
+     "capex": 244.61,
+     "dps": 0.0,
+     "px": 3.07
+    },
+    {
+     "fy": "FY24",
+     "end": "2024-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 17211.7,
+     "np": -357.56,
+     "equity": 1150.18,
+     "ca": 1559.98,
+     "cl": 2251.64,
+     "debt": 1433.74,
+     "capex": 98.51,
+     "dps": 0.0,
+     "px": 2.15
+    },
+    {
+     "fy": "FY25",
+     "end": "2025-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 13165.37,
+     "np": -260.25,
+     "equity": 1146.65,
+     "ca": 2291.13,
+     "cl": 2958.02,
+     "debt": 1260.67,
+     "capex": 44.92,
+     "dps": 0.0,
+     "px": 0.775
     }
    ],
    "balance": {
@@ -2219,7 +5407,7 @@
     "margin": 7.04
    },
    "alerts": [
-    "All figures from Yahoo auto-scan (tier Y), not yet checked against filings. Ask Claude to verify HENGYUAN to move them to tier A."
+    "Quarterly figures from Yahoo auto-scan (tier Y), not yet checked against filings. Ask Claude to verify HENGYUAN to move them to tier A."
    ],
    "provisional": true
   },
@@ -2285,28 +5473,186 @@
      "rev": 2344.83,
      "np": 400.52,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY24",
      "rev": 2715.73,
      "np": 467.12,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY25",
      "rev": 2332.88,
      "np": 117.5,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY26",
      "rev": 2341.77,
      "np": 361.27,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
+    }
+   ],
+   "history": [
+    {
+     "fy": "FY21",
+     "end": "2021-06-30",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 1.25,
+     "px": 1.712
+    },
+    {
+     "fy": "FY22",
+     "end": "2022-06-30",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 5.0,
+     "px": 2.5
+    },
+    {
+     "fy": "FY23",
+     "end": "2023-06-30",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 2344.83,
+     "np": 400.52,
+     "equity": 2689.76,
+     "ca": 2090.94,
+     "cl": 1403.25,
+     "debt": 456.84,
+     "capex": 516.22,
+     "dps": 6.25,
+     "px": 2.162
+    },
+    {
+     "fy": "FY24",
+     "end": "2024-06-30",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 2715.73,
+     "np": 467.12,
+     "equity": 3100.39,
+     "ca": 2335.17,
+     "cl": 1579.14,
+     "debt": 371.53,
+     "capex": 743.2,
+     "dps": 8.5,
+     "px": 2.33
+    },
+    {
+     "fy": "FY25",
+     "end": "2025-06-30",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 2332.88,
+     "np": 117.5,
+     "equity": 2708.2,
+     "ca": 1585.86,
+     "cl": 1974.57,
+     "debt": 761.29,
+     "capex": 812.62,
+     "dps": 10.5,
+     "px": 1.56
+    },
+    {
+     "fy": "FY26",
+     "end": "2026-06-30",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 2341.77,
+     "np": 361.27,
+     "equity": 2925.11,
+     "ca": 1661.73,
+     "cl": 2059.88,
+     "debt": 636.81,
+     "capex": 759.25,
+     "dps": 8.0,
+     "px": 1.83
     }
    ],
    "balance": {
@@ -2351,7 +5697,7 @@
     "margin": 15.43
    },
    "alerts": [
-    "All figures from Yahoo auto-scan (tier Y), not yet checked against filings. Ask Claude to verify HIBISCS to move them to tier A."
+    "Quarterly figures from Yahoo auto-scan (tier Y), not yet checked against filings. Ask Claude to verify HIBISCS to move them to tier A."
    ],
    "provisional": true
   },
@@ -2417,28 +5763,234 @@
      "rev": 50867.7,
      "np": 3463.3,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY23",
      "rev": 53066.9,
      "np": 2770.3,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY24",
      "rev": 56737.1,
      "np": 3978.2,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY25",
      "rev": 67723.1,
      "np": 4768.1,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
+    }
+   ],
+   "history": [
+    {
+     "fy": "FY16",
+     "end": "2016-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 32.0,
+     "px": 13.9
+    },
+    {
+     "fy": "FY17",
+     "end": "2017-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 61.0,
+     "px": 15.26
+    },
+    {
+     "fy": "FY18",
+     "end": "2018-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 51.68,
+     "px": 13.6
+    },
+    {
+     "fy": "FY19",
+     "end": "2019-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 53.0,
+     "px": 13.26
+    },
+    {
+     "fy": "FY20",
+     "end": "2020-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 92.0,
+     "px": 10.42
+    },
+    {
+     "fy": "FY21",
+     "end": "2021-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 80.0,
+     "px": 9.34
+    },
+    {
+     "fy": "FY22",
+     "end": "2022-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 50867.7,
+     "np": 3463.3,
+     "equity": 58517.1,
+     "ca": 45056.2,
+     "cl": 37597.3,
+     "debt": 63882.2,
+     "capex": 8574.7,
+     "dps": 38.0,
+     "px": 9.63
+    },
+    {
+     "fy": "FY23",
+     "end": "2023-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 53066.9,
+     "np": 2770.3,
+     "equity": 48987.8,
+     "ca": 39550.9,
+     "cl": 38056.9,
+     "debt": 61770.2,
+     "capex": 10599.2,
+     "dps": 44.0,
+     "px": 10.04
+    },
+    {
+     "fy": "FY24",
+     "end": "2024-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 56737.1,
+     "np": 3978.2,
+     "equity": 49812.7,
+     "ca": 39154.9,
+     "cl": 39805.6,
+     "debt": 57406.6,
+     "capex": 11184.2,
+     "dps": 53.0,
+     "px": 14.94
+    },
+    {
+     "fy": "FY25",
+     "end": "2025-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 67723.1,
+     "np": 4768.1,
+     "equity": 50789.5,
+     "ca": 28516.5,
+     "cl": 36587.9,
+     "debt": 59085.7,
+     "capex": 16271.8,
+     "dps": 51.0,
+     "px": 13.72
     }
    ],
    "balance": {
@@ -2483,7 +6035,7 @@
     "margin": 6.47
    },
    "alerts": [
-    "All figures from Yahoo auto-scan (tier Y), not yet checked against filings. Ask Claude to verify TENAGA to move them to tier A."
+    "Quarterly figures from Yahoo auto-scan (tier Y), not yet checked against filings. Ask Claude to verify TENAGA to move them to tier A."
    ],
    "provisional": true
   },
@@ -2549,28 +6101,234 @@
      "rev": 885.75,
      "np": 63.11,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY23",
      "rev": 980.75,
      "np": 83.27,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY24",
      "rev": 1057.65,
      "np": 71.49,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY25",
      "rev": 1047.73,
      "np": 61.16,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
+    }
+   ],
+   "history": [
+    {
+     "fy": "FY16",
+     "end": "2016-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 0.75,
+     "px": 0.335
+    },
+    {
+     "fy": "FY17",
+     "end": "2017-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 1.0,
+     "px": 0.55
+    },
+    {
+     "fy": "FY18",
+     "end": "2018-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 1.5,
+     "px": 0.395
+    },
+    {
+     "fy": "FY19",
+     "end": "2019-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 1.25,
+     "px": 0.525
+    },
+    {
+     "fy": "FY20",
+     "end": "2020-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 1.75,
+     "px": 0.625
+    },
+    {
+     "fy": "FY21",
+     "end": "2021-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 2.0,
+     "px": 0.555
+    },
+    {
+     "fy": "FY22",
+     "end": "2022-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 885.75,
+     "np": 63.11,
+     "equity": 361.77,
+     "ca": 258.43,
+     "cl": 115.21,
+     "debt": 48.39,
+     "capex": 19.21,
+     "dps": 1.25,
+     "px": 0.72
+    },
+    {
+     "fy": "FY23",
+     "end": "2023-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 980.75,
+     "np": 83.27,
+     "equity": 430.98,
+     "ca": 311.29,
+     "cl": 116.08,
+     "debt": 49.75,
+     "capex": 33.67,
+     "dps": 3.5,
+     "px": 0.83
+    },
+    {
+     "fy": "FY24",
+     "end": "2024-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 1057.65,
+     "np": 71.49,
+     "equity": 565.43,
+     "ca": 481.34,
+     "cl": 123.19,
+     "debt": 49.08,
+     "capex": 37.41,
+     "dps": 4.25,
+     "px": 1.63
+    },
+    {
+     "fy": "FY25",
+     "end": "2025-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 1047.73,
+     "np": 61.16,
+     "equity": 555.17,
+     "ca": 450.73,
+     "cl": 112.78,
+     "debt": 57.22,
+     "capex": 62.95,
+     "dps": 8.5,
+     "px": 1.2
     }
    ],
    "balance": {
@@ -2615,7 +6373,7 @@
     "margin": 5.19
    },
    "alerts": [
-    "All figures from Yahoo auto-scan (tier Y), not yet checked against filings. Ask Claude to verify CCK to move them to tier A."
+    "Quarterly figures from Yahoo auto-scan (tier Y), not yet checked against filings. Ask Claude to verify CCK to move them to tier A."
    ],
    "provisional": true
   },
@@ -2681,28 +6439,234 @@
      "rev": 211915.0,
      "np": 72361.0,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY24",
      "rev": 245122.0,
      "np": 88136.0,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY25",
      "rev": 281724.0,
      "np": 101832.0,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY26",
      "rev": 331839.0,
      "np": 133749.0,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
+    }
+   ],
+   "history": [
+    {
+     "fy": "FY17",
+     "end": "2017-06-30",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 153.0,
+     "px": 68.93
+    },
+    {
+     "fy": "FY18",
+     "end": "2018-06-30",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 165.0,
+     "px": 98.61
+    },
+    {
+     "fy": "FY19",
+     "end": "2019-06-30",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 180.0,
+     "px": 133.96
+    },
+    {
+     "fy": "FY20",
+     "end": "2020-06-30",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 199.0,
+     "px": 203.51
+    },
+    {
+     "fy": "FY21",
+     "end": "2021-06-30",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 219.0,
+     "px": 270.9
+    },
+    {
+     "fy": "FY22",
+     "end": "2022-06-30",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 242.0,
+     "px": 256.83
+    },
+    {
+     "fy": "FY23",
+     "end": "2023-06-30",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 211915.0,
+     "np": 72361.0,
+     "equity": 206223.0,
+     "ca": 184257.0,
+     "cl": 104149.0,
+     "debt": 47237.0,
+     "capex": 28107.0,
+     "dps": 266.0,
+     "px": 340.54
+    },
+    {
+     "fy": "FY24",
+     "end": "2024-06-30",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 245122.0,
+     "np": 88136.0,
+     "equity": 268477.0,
+     "ca": 159734.0,
+     "cl": 125286.0,
+     "debt": 51630.0,
+     "capex": 44477.0,
+     "dps": 293.0,
+     "px": 446.95
+    },
+    {
+     "fy": "FY25",
+     "end": "2025-06-30",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 281724.0,
+     "np": 101832.0,
+     "equity": 343479.0,
+     "ca": 191131.0,
+     "cl": 141218.0,
+     "debt": 43151.0,
+     "capex": 64551.0,
+     "dps": 324.0,
+     "px": 497.41
+    },
+    {
+     "fy": "FY26",
+     "end": "2026-06-30",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 331839.0,
+     "np": 133749.0,
+     "equity": 442387.0,
+     "ca": 207710.0,
+     "cl": 168825.0,
+     "debt": 40294.0,
+     "capex": 115948.0,
+     "dps": 356.0,
+     "px": 373.02
     }
    ],
    "balance": {
@@ -2747,7 +6711,8 @@
     "margin": 41.17
    },
    "alerts": [
-    "All figures from Yahoo auto-scan (tier Y), not yet checked against filings. Ask Claude to verify MSFT to move them to tier A."
+    "SEC history fetch failed: HTTP Error 403: Forbidden",
+    "Quarterly figures from Yahoo auto-scan (tier Y), not yet checked against filings. Ask Claude to verify MSFT to move them to tier A."
    ],
    "provisional": true
   },
@@ -2813,28 +6778,156 @@
      "rev": 282836.0,
      "np": 59972.0,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY23",
      "rev": 307394.0,
      "np": 73795.0,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY24",
      "rev": 350018.0,
      "np": 100118.0,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY25",
      "rev": 402836.0,
      "np": 132170.0,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
+    }
+   ],
+   "history": [
+    {
+     "fy": "FY22",
+     "end": "2022-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements"
+     },
+     "rev": 282836.0,
+     "np": 59972.0,
+     "equity": 256144.0,
+     "ca": 164795.0,
+     "cl": 69300.0,
+     "debt": 12857.0,
+     "capex": 31485.0,
+     "px": 88.23
+    },
+    {
+     "fy": "FY23",
+     "end": "2023-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements"
+     },
+     "rev": 307394.0,
+     "np": 73795.0,
+     "equity": 283379.0,
+     "ca": 171530.0,
+     "cl": 81814.0,
+     "debt": 11870.0,
+     "capex": 32251.0,
+     "px": 139.69
+    },
+    {
+     "fy": "FY24",
+     "end": "2024-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 350018.0,
+     "np": 100118.0,
+     "equity": 325084.0,
+     "ca": 163711.0,
+     "cl": 89122.0,
+     "debt": 10883.0,
+     "capex": 52535.0,
+     "dps": 60.0,
+     "px": 189.3
+    },
+    {
+     "fy": "FY25",
+     "end": "2025-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 402836.0,
+     "np": 132170.0,
+     "equity": 415265.0,
+     "ca": 206038.0,
+     "cl": 102745.0,
+     "debt": 46547.0,
+     "capex": 91447.0,
+     "dps": 83.0,
+     "px": 313.0
     }
    ],
    "balance": {
@@ -2879,7 +6972,8 @@
     "margin": 49.95
    },
    "alerts": [
-    "All figures from Yahoo auto-scan (tier Y), not yet checked against filings. Ask Claude to verify GOOGL to move them to tier A."
+    "SEC history fetch failed: HTTP Error 403: Forbidden",
+    "Quarterly figures from Yahoo auto-scan (tier Y), not yet checked against filings. Ask Claude to verify GOOGL to move them to tier A."
    ],
    "provisional": true
   },
@@ -2945,28 +7039,156 @@
      "rev": 116609.0,
      "np": 23200.0,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY23",
      "rev": 134902.0,
      "np": 39098.0,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY24",
      "rev": 164501.0,
      "np": 62360.0,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY25",
      "rev": 200966.0,
      "np": 60458.0,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
+    }
+   ],
+   "history": [
+    {
+     "fy": "FY22",
+     "end": "2022-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements"
+     },
+     "rev": 116609.0,
+     "np": 23200.0,
+     "equity": 125713.0,
+     "ca": 59549.0,
+     "cl": 27026.0,
+     "debt": 9923.0,
+     "capex": 31186.0,
+     "px": 120.34
+    },
+    {
+     "fy": "FY23",
+     "end": "2023-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements"
+     },
+     "rev": 134902.0,
+     "np": 39098.0,
+     "equity": 153168.0,
+     "ca": 85365.0,
+     "cl": 31960.0,
+     "debt": 18385.0,
+     "capex": 27045.0,
+     "px": 353.96
+    },
+    {
+     "fy": "FY24",
+     "end": "2024-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 164501.0,
+     "np": 62360.0,
+     "equity": 182637.0,
+     "ca": 100045.0,
+     "cl": 33596.0,
+     "debt": 28826.0,
+     "capex": 37256.0,
+     "dps": 200.0,
+     "px": 585.51
+    },
+    {
+     "fy": "FY25",
+     "end": "2025-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 200966.0,
+     "np": 60458.0,
+     "equity": 217243.0,
+     "ca": 108722.0,
+     "cl": 41836.0,
+     "debt": 58744.0,
+     "capex": 69691.0,
+     "dps": 210.0,
+     "px": 660.09
     }
    ],
    "balance": {
@@ -3011,7 +7233,8 @@
     "margin": 31.15
    },
    "alerts": [
-    "All figures from Yahoo auto-scan (tier Y), not yet checked against filings. Ask Claude to verify META to move them to tier A."
+    "SEC history fetch failed: HTTP Error 403: Forbidden",
+    "Quarterly figures from Yahoo auto-scan (tier Y), not yet checked against filings. Ask Claude to verify META to move them to tier A."
    ],
    "provisional": true
   },
@@ -3077,28 +7300,198 @@
      "rev": 127727.0,
      "np": 35892.0,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY23",
      "rev": 154952.0,
      "np": 47760.0,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY24",
      "rev": 169439.0,
      "np": 56868.0,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY25",
      "rev": 181847.0,
      "np": 55681.0,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
+    }
+   ],
+   "history": [
+    {
+     "fy": "FY16",
+     "end": "2016-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 184.0,
+     "px": 86.29
+    },
+    {
+     "fy": "FY17",
+     "end": "2017-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 204.0,
+     "px": 106.94
+    },
+    {
+     "fy": "FY18",
+     "end": "2018-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 248.0,
+     "px": 97.62
+    },
+    {
+     "fy": "FY19",
+     "end": "2019-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 330.0,
+     "px": 139.4
+    },
+    {
+     "fy": "FY20",
+     "end": "2020-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 360.0,
+     "px": 127.07
+    },
+    {
+     "fy": "FY21",
+     "end": "2021-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 370.0,
+     "px": 158.35
+    },
+    {
+     "fy": "FY22",
+     "end": "2022-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "debt": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 127727.0,
+     "np": 35892.0,
+     "equity": 292332.0,
+     "debt": 339892.0,
+     "dps": 400.0,
+     "px": 134.1
+    },
+    {
+     "fy": "FY23",
+     "end": "2023-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "debt": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 154952.0,
+     "np": 47760.0,
+     "equity": 327878.0,
+     "debt": 436537.0,
+     "dps": 405.0,
+     "px": 170.1
+    },
+    {
+     "fy": "FY24",
+     "end": "2024-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "debt": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 169439.0,
+     "np": 56868.0,
+     "equity": 344758.0,
+     "debt": 454311.0,
+     "dps": 460.0,
+     "px": 239.71
+    },
+    {
+     "fy": "FY25",
+     "end": "2025-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "debt": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 181847.0,
+     "np": 55681.0,
+     "equity": 362438.0,
+     "debt": 499982.0,
+     "dps": 555.0,
+     "px": 322.22
     }
    ],
    "balance": {
@@ -3143,7 +7536,8 @@
     "margin": 32.48
    },
    "alerts": [
-    "All figures from Yahoo auto-scan (tier Y), not yet checked against filings. Ask Claude to verify JPM to move them to tier A."
+    "SEC history fetch failed: HTTP Error 403: Forbidden",
+    "Quarterly figures from Yahoo auto-scan (tier Y), not yet checked against filings. Ask Claude to verify JPM to move them to tier A."
    ],
    "provisional": true
   },
@@ -3209,28 +7603,126 @@
      "rev": 234121.0,
      "np": -22759.0,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY23",
      "rev": 439337.0,
      "np": 96223.0,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY24",
      "rev": 424232.0,
      "np": 88995.0,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY25",
      "rev": 410522.0,
      "np": 66968.0,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
+    }
+   ],
+   "history": [
+    {
+     "fy": "FY22",
+     "end": "2022-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "debt": "Y",
+      "capex": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements"
+     },
+     "rev": 234121.0,
+     "np": -22759.0,
+     "equity": 473424.0,
+     "debt": 122744.0,
+     "capex": 15464.0,
+     "px": 308.9
+    },
+    {
+     "fy": "FY23",
+     "end": "2023-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "debt": "Y",
+      "capex": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements"
+     },
+     "rev": 439337.0,
+     "np": 96223.0,
+     "equity": 561273.0,
+     "debt": 128271.0,
+     "capex": 19409.0,
+     "px": 356.66
+    },
+    {
+     "fy": "FY24",
+     "end": "2024-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "debt": "Y",
+      "capex": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements"
+     },
+     "rev": 424232.0,
+     "np": 88995.0,
+     "equity": 649368.0,
+     "debt": 124762.0,
+     "capex": 18976.0,
+     "px": 453.28
+    },
+    {
+     "fy": "FY25",
+     "end": "2025-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "debt": "Y",
+      "capex": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements"
+     },
+     "rev": 410522.0,
+     "np": 66968.0,
+     "equity": 717419.0,
+     "debt": 129081.0,
+     "capex": 20927.0,
+     "px": 502.65
     }
    ],
    "balance": {
@@ -3275,7 +7767,8 @@
     "margin": 17.56
    },
    "alerts": [
-    "All figures from Yahoo auto-scan (tier Y), not yet checked against filings. Ask Claude to verify BRK.B to move them to tier A.",
+    "SEC history fetch failed: HTTP Error 403: Forbidden",
+    "Quarterly figures from Yahoo auto-scan (tier Y), not yet checked against filings. Ask Claude to verify BRK.B to move them to tier A.",
     "Quarter gap 2025-06-30 -> 2025-12-31 (184 days). Missing or mislabelled quarter."
    ],
    "provisional": true
@@ -3342,28 +7835,234 @@
      "rev": 32653.0,
      "np": 16989.0,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY24",
      "rev": 35926.0,
      "np": 19457.0,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY25",
      "rev": 40000.0,
      "np": 19853.0,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY26",
      "rev": 45903.0,
      "np": 23312.0,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
+    }
+   ],
+   "history": [
+    {
+     "fy": "FY17",
+     "end": "2017-09-30",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 66.0,
+     "px": 105.24
+    },
+    {
+     "fy": "FY18",
+     "end": "2018-09-30",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 82.5,
+     "px": 150.09
+    },
+    {
+     "fy": "FY19",
+     "end": "2019-09-30",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 100.0,
+     "px": 172.01
+    },
+    {
+     "fy": "FY20",
+     "end": "2020-09-30",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 120.0,
+     "px": 199.97
+    },
+    {
+     "fy": "FY21",
+     "end": "2021-09-30",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 128.0,
+     "px": 222.75
+    },
+    {
+     "fy": "FY22",
+     "end": "2022-09-30",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 150.0,
+     "px": 177.65
+    },
+    {
+     "fy": "FY23",
+     "end": "2023-09-30",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 32653.0,
+     "np": 16989.0,
+     "equity": 38733.0,
+     "ca": 33532.0,
+     "cl": 23098.0,
+     "debt": 20463.0,
+     "capex": 1059.0,
+     "dps": 180.0,
+     "px": 230.01
+    },
+    {
+     "fy": "FY24",
+     "end": "2024-09-30",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 35926.0,
+     "np": 19457.0,
+     "equity": 39137.0,
+     "ca": 34033.0,
+     "cl": 26517.0,
+     "debt": 20836.0,
+     "capex": 1257.0,
+     "dps": 208.0,
+     "px": 274.95
+    },
+    {
+     "fy": "FY25",
+     "end": "2025-09-30",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 40000.0,
+     "np": 19853.0,
+     "equity": 37909.0,
+     "ca": 37766.0,
+     "cl": 35048.0,
+     "debt": 25171.0,
+     "capex": 1482.0,
+     "dps": 236.0,
+     "px": 341.38
+    },
+    {
+     "fy": "FY26",
+     "end": "2026-09-30",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 45903.0,
+     "np": 23312.0,
+     "equity": 36111.0,
+     "ca": 30486.0,
+     "cl": 31588.0,
+     "debt": 22071.0,
+     "capex": 1671.0,
+     "dps": 268.0,
+     "px": 359.33
     }
    ],
    "balance": {
@@ -3408,7 +8107,8 @@
     "margin": 50.57
    },
    "alerts": [
-    "All figures from Yahoo auto-scan (tier Y), not yet checked against filings. Ask Claude to verify V to move them to tier A."
+    "SEC history fetch failed: HTTP Error 403: Forbidden",
+    "Quarterly figures from Yahoo auto-scan (tier Y), not yet checked against filings. Ask Claude to verify V to move them to tier A."
    ],
    "provisional": true
   },
@@ -3474,28 +8174,234 @@
      "rev": 79990.0,
      "np": 17941.0,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY23",
      "rev": 85159.0,
      "np": 35153.0,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY24",
      "rev": 88821.0,
      "np": 14066.0,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY25",
      "rev": 94193.0,
      "np": 26804.0,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
+    }
+   ],
+   "history": [
+    {
+     "fy": "FY16",
+     "end": "2016-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 315.0,
+     "px": 115.21
+    },
+    {
+     "fy": "FY17",
+     "end": "2017-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 332.0,
+     "px": 139.72
+    },
+    {
+     "fy": "FY18",
+     "end": "2018-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 354.0,
+     "px": 129.05
+    },
+    {
+     "fy": "FY19",
+     "end": "2019-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 375.0,
+     "px": 145.87
+    },
+    {
+     "fy": "FY20",
+     "end": "2020-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 398.0,
+     "px": 157.38
+    },
+    {
+     "fy": "FY21",
+     "end": "2021-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 419.0,
+     "px": 171.07
+    },
+    {
+     "fy": "FY22",
+     "end": "2022-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 79990.0,
+     "np": 17941.0,
+     "equity": 76804.0,
+     "ca": 55294.0,
+     "cl": 55802.0,
+     "debt": 39642.0,
+     "capex": 4009.0,
+     "dps": 445.0,
+     "px": 176.65
+    },
+    {
+     "fy": "FY23",
+     "end": "2023-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 85159.0,
+     "np": 35153.0,
+     "equity": 68774.0,
+     "ca": 53495.0,
+     "cl": 46282.0,
+     "debt": 29332.0,
+     "capex": 5013.0,
+     "dps": 470.0,
+     "px": 156.74
+    },
+    {
+     "fy": "FY24",
+     "end": "2024-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 88821.0,
+     "np": 14066.0,
+     "equity": 71490.0,
+     "ca": 55893.0,
+     "cl": 50321.0,
+     "debt": 36634.0,
+     "capex": 6207.0,
+     "dps": 491.0,
+     "px": 144.62
+    },
+    {
+     "fy": "FY25",
+     "end": "2025-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 94193.0,
+     "np": 26804.0,
+     "equity": 81544.0,
+     "ca": 55624.0,
+     "cl": 54126.0,
+     "debt": 47933.0,
+     "capex": 5217.0,
+     "dps": 514.0,
+     "px": 206.95
     }
    ],
    "balance": {
@@ -3540,7 +8446,8 @@
     "margin": 16.2
    },
    "alerts": [
-    "All figures from Yahoo auto-scan (tier Y), not yet checked against filings. Ask Claude to verify JNJ to move them to tier A."
+    "SEC history fetch failed: HTTP Error 403: Forbidden",
+    "Quarterly figures from Yahoo auto-scan (tier Y), not yet checked against filings. Ask Claude to verify JNJ to move them to tier A."
    ],
    "provisional": true
   },
@@ -3606,28 +8513,234 @@
      "rev": 58054.0,
      "np": 11782.0,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY23",
      "rev": 54318.0,
      "np": 4820.0,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY24",
      "rev": 56334.0,
      "np": 4238.0,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY25",
      "rev": 61160.0,
      "np": 4186.0,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
+    }
+   ],
+   "history": [
+    {
+     "fy": "FY16",
+     "end": "2016-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 228.0,
+     "px": 62.62
+    },
+    {
+     "fy": "FY17",
+     "end": "2017-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 256.0,
+     "px": 96.71
+    },
+    {
+     "fy": "FY18",
+     "end": "2018-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 359.0,
+     "px": 92.19
+    },
+    {
+     "fy": "FY19",
+     "end": "2019-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 428.0,
+     "px": 88.54
+    },
+    {
+     "fy": "FY20",
+     "end": "2020-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 472.0,
+     "px": 107.15
+    },
+    {
+     "fy": "FY21",
+     "end": "2021-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 520.0,
+     "px": 135.4
+    },
+    {
+     "fy": "FY22",
+     "end": "2022-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 58054.0,
+     "np": 11782.0,
+     "equity": 17254.0,
+     "ca": 28463.0,
+     "cl": 29538.0,
+     "debt": 63271.0,
+     "capex": 695.0,
+     "dps": 564.0,
+     "px": 161.61
+    },
+    {
+     "fy": "FY23",
+     "end": "2023-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 54318.0,
+     "np": 4820.0,
+     "equity": 10360.0,
+     "ca": 33002.0,
+     "cl": 37841.0,
+     "debt": 59385.0,
+     "capex": 777.0,
+     "dps": 592.0,
+     "px": 154.97
+    },
+    {
+     "fy": "FY24",
+     "end": "2024-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 56334.0,
+     "np": 4238.0,
+     "equity": 3325.0,
+     "ca": 25582.0,
+     "cl": 38749.0,
+     "debt": 67144.0,
+     "capex": 974.0,
+     "dps": 620.0,
+     "px": 177.7
+    },
+    {
+     "fy": "FY25",
+     "end": "2025-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 61160.0,
+     "np": 4186.0,
+     "equity": -3270.0,
+     "ca": 29062.0,
+     "cl": 43289.0,
+     "debt": 67496.0,
+     "capex": 1214.0,
+     "dps": 656.0,
+     "px": 228.49
     }
    ],
    "balance": {
@@ -3672,7 +8785,8 @@
     "margin": 15.6
    },
    "alerts": [
-    "All figures from Yahoo auto-scan (tier Y), not yet checked against filings. Ask Claude to verify ABBV to move them to tier A."
+    "SEC history fetch failed: HTTP Error 403: Forbidden",
+    "Quarterly figures from Yahoo auto-scan (tier Y), not yet checked against filings. Ask Claude to verify ABBV to move them to tier A."
    ],
    "provisional": true
   },
@@ -3738,28 +8852,234 @@
      "rev": 324162.0,
      "np": 20120.0,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY23",
      "rev": 371622.0,
      "np": 22381.0,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY24",
      "rev": 400278.0,
      "np": 14405.0,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY25",
      "rev": 447567.0,
      "np": 12056.0,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
+    }
+   ],
+   "history": [
+    {
+     "fy": "FY16",
+     "end": "2016-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 237.5,
+     "px": 160.04
+    },
+    {
+     "fy": "FY17",
+     "end": "2017-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 287.5,
+     "px": 220.46
+    },
+    {
+     "fy": "FY18",
+     "end": "2018-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 345.0,
+     "px": 249.12
+    },
+    {
+     "fy": "FY19",
+     "end": "2019-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 414.0,
+     "px": 293.98
+    },
+    {
+     "fy": "FY20",
+     "end": "2020-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 483.0,
+     "px": 350.68
+    },
+    {
+     "fy": "FY21",
+     "end": "2021-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 560.0,
+     "px": 502.14
+    },
+    {
+     "fy": "FY22",
+     "end": "2022-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 324162.0,
+     "np": 20120.0,
+     "equity": 77772.0,
+     "ca": 69069.0,
+     "cl": 89237.0,
+     "debt": 57623.0,
+     "capex": 2802.0,
+     "dps": 640.0,
+     "px": 530.18
+    },
+    {
+     "fy": "FY23",
+     "end": "2023-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 371622.0,
+     "np": 22381.0,
+     "equity": 88756.0,
+     "ca": 78437.0,
+     "cl": 99054.0,
+     "debt": 62537.0,
+     "capex": 3386.0,
+     "dps": 729.0,
+     "px": 526.47
+    },
+    {
+     "fy": "FY24",
+     "end": "2024-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 400278.0,
+     "np": 14405.0,
+     "equity": 92658.0,
+     "ca": 85779.0,
+     "cl": 103769.0,
+     "debt": 76904.0,
+     "capex": 3499.0,
+     "dps": 818.0,
+     "px": 505.86
+    },
+    {
+     "fy": "FY25",
+     "end": "2025-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 447567.0,
+     "np": 12056.0,
+     "equity": 94110.0,
+     "ca": 90582.0,
+     "cl": 114897.0,
+     "debt": 78389.0,
+     "capex": 3622.0,
+     "dps": 873.0,
+     "px": 330.11
     }
    ],
    "balance": {
@@ -3804,7 +9124,8 @@
     "margin": 3.53
    },
    "alerts": [
-    "All figures from Yahoo auto-scan (tier Y), not yet checked against filings. Ask Claude to verify UNH to move them to tier A."
+    "SEC history fetch failed: HTTP Error 403: Forbidden",
+    "Quarterly figures from Yahoo auto-scan (tier Y), not yet checked against filings. Ask Claude to verify UNH to move them to tier A."
    ],
    "provisional": true
   },
@@ -3870,28 +9191,234 @@
      "rev": 43004.0,
      "np": 9542.0,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY23",
      "rev": 45754.0,
      "np": 10714.0,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY24",
      "rev": 47061.0,
      "np": 10631.0,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY25",
      "rev": 47941.0,
      "np": 13107.0,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
+    }
+   ],
+   "history": [
+    {
+     "fy": "FY16",
+     "end": "2016-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 140.0,
+     "px": 41.46
+    },
+    {
+     "fy": "FY17",
+     "end": "2017-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 148.0,
+     "px": 45.88
+    },
+    {
+     "fy": "FY18",
+     "end": "2018-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 156.0,
+     "px": 47.35
+    },
+    {
+     "fy": "FY19",
+     "end": "2019-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 160.0,
+     "px": 55.35
+    },
+    {
+     "fy": "FY20",
+     "end": "2020-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 164.0,
+     "px": 54.84
+    },
+    {
+     "fy": "FY21",
+     "end": "2021-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 168.0,
+     "px": 59.21
+    },
+    {
+     "fy": "FY22",
+     "end": "2022-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 43004.0,
+     "np": 9542.0,
+     "equity": 24105.0,
+     "ca": 22591.0,
+     "cl": 19724.0,
+     "debt": 39149.0,
+     "capex": 1484.0,
+     "dps": 176.0,
+     "px": 63.61
+    },
+    {
+     "fy": "FY23",
+     "end": "2023-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 45754.0,
+     "np": 10714.0,
+     "equity": 25941.0,
+     "ca": 26732.0,
+     "cl": 23571.0,
+     "debt": 42064.0,
+     "capex": 1852.0,
+     "dps": 184.0,
+     "px": 58.93
+    },
+    {
+     "fy": "FY24",
+     "end": "2024-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 47061.0,
+     "np": 10631.0,
+     "equity": 24856.0,
+     "ca": 25997.0,
+     "cl": 25249.0,
+     "debt": 44522.0,
+     "capex": 2064.0,
+     "dps": 194.0,
+     "px": 62.26
+    },
+    {
+     "fy": "FY25",
+     "end": "2025-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 47941.0,
+     "np": 13107.0,
+     "equity": 32169.0,
+     "ca": 31044.0,
+     "cl": 21281.0,
+     "debt": 45492.0,
+     "capex": 2112.0,
+     "dps": 204.0,
+     "px": 69.91
     }
    ],
    "balance": {
@@ -3936,7 +9463,8 @@
     "margin": 28.65
    },
    "alerts": [
-    "All figures from Yahoo auto-scan (tier Y), not yet checked against filings. Ask Claude to verify KO to move them to tier A."
+    "SEC history fetch failed: HTTP Error 403: Forbidden",
+    "Quarterly figures from Yahoo auto-scan (tier Y), not yet checked against filings. Ask Claude to verify KO to move them to tier A."
    ],
    "provisional": true
   },
@@ -4002,28 +9530,234 @@
      "rev": 82006.0,
      "np": 14371.0,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY24",
      "rev": 84039.0,
      "np": 14595.0,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY25",
      "rev": 84284.0,
      "np": 15682.0,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY26",
      "rev": 87032.0,
      "np": 15754.0,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
+    }
+   ],
+   "history": [
+    {
+     "fy": "FY17",
+     "end": "2017-06-30",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 270.0,
+     "px": 87.15
+    },
+    {
+     "fy": "FY18",
+     "end": "2018-06-30",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 278.7,
+     "px": 78.06
+    },
+    {
+     "fy": "FY19",
+     "end": "2019-06-30",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 289.7,
+     "px": 109.65
+    },
+    {
+     "fy": "FY20",
+     "end": "2020-06-30",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 302.9,
+     "px": 119.57
+    },
+    {
+     "fy": "FY21",
+     "end": "2021-06-30",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 324.3,
+     "px": 134.93
+    },
+    {
+     "fy": "FY22",
+     "end": "2022-06-30",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 352.3,
+     "px": 143.79
+    },
+    {
+     "fy": "FY23",
+     "end": "2023-06-30",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 82006.0,
+     "np": 14371.0,
+     "equity": 46777.0,
+     "ca": 22648.0,
+     "cl": 35756.0,
+     "debt": 34607.0,
+     "capex": 3062.0,
+     "dps": 368.0,
+     "px": 151.74
+    },
+    {
+     "fy": "FY24",
+     "end": "2024-06-30",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 84039.0,
+     "np": 14595.0,
+     "equity": 50286.0,
+     "ca": 24709.0,
+     "cl": 33627.0,
+     "debt": 32460.0,
+     "capex": 3322.0,
+     "dps": 383.0,
+     "px": 164.92
+    },
+    {
+     "fy": "FY25",
+     "end": "2025-06-30",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 84284.0,
+     "np": 15682.0,
+     "equity": 52012.0,
+     "ca": 25392.0,
+     "cl": 36058.0,
+     "debt": 34507.0,
+     "capex": 3773.0,
+     "dps": 407.8,
+     "px": 159.32
+    },
+    {
+     "fy": "FY26",
+     "end": "2026-06-30",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 87032.0,
+     "np": 15754.0,
+     "equity": 54081.0,
+     "ca": 26208.0,
+     "cl": 38694.0,
+     "debt": 34139.0,
+     "capex": 4409.0,
+     "dps": 426.0,
+     "px": 146.64
     }
    ],
    "balance": {
@@ -4068,7 +9802,8 @@
     "margin": 17.9
    },
    "alerts": [
-    "All figures from Yahoo auto-scan (tier Y), not yet checked against filings. Ask Claude to verify PG to move them to tier A."
+    "SEC history fetch failed: HTTP Error 403: Forbidden",
+    "Quarterly figures from Yahoo auto-scan (tier Y), not yet checked against filings. Ask Claude to verify PG to move them to tier A."
    ],
    "provisional": true
   },
@@ -4134,28 +9869,234 @@
      "rev": 242290.0,
      "np": 6292.0,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY24",
      "rev": 254453.0,
      "np": 7367.0,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY25",
      "rev": 275235.0,
      "np": 8099.0,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY26",
      "rev": 303154.0,
      "np": 9226.0,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
+    }
+   ],
+   "history": [
+    {
+     "fy": "FY17",
+     "end": "2017-08-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 890.0,
+     "px": 156.74
+    },
+    {
+     "fy": "FY18",
+     "end": "2018-08-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 214.0,
+     "px": 233.13
+    },
+    {
+     "fy": "FY19",
+     "end": "2019-08-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 244.0,
+     "px": 294.76
+    },
+    {
+     "fy": "FY20",
+     "end": "2020-08-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 270.0,
+     "px": 347.66
+    },
+    {
+     "fy": "FY21",
+     "end": "2021-08-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 1298.0,
+     "px": 455.49
+    },
+    {
+     "fy": "FY22",
+     "end": "2022-08-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 338.0,
+     "px": 522.1
+    },
+    {
+     "fy": "FY23",
+     "end": "2023-08-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 242290.0,
+     "np": 6292.0,
+     "equity": 25058.0,
+     "ca": 35879.0,
+     "cl": 33583.0,
+     "debt": 6458.0,
+     "capex": 4323.0,
+     "dps": 384.0,
+     "px": 549.28
+    },
+    {
+     "fy": "FY24",
+     "end": "2024-08-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 254453.0,
+     "np": 7367.0,
+     "equity": 23622.0,
+     "ca": 34246.0,
+     "cl": 35464.0,
+     "debt": 5794.0,
+     "capex": 4710.0,
+     "dps": 1936.0,
+     "px": 892.38
+    },
+    {
+     "fy": "FY25",
+     "end": "2025-08-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 275235.0,
+     "np": 8099.0,
+     "equity": 29164.0,
+     "ca": 38380.0,
+     "cl": 37108.0,
+     "debt": 5788.0,
+     "capex": 5498.0,
+     "dps": 492.0,
+     "px": 943.32
+    },
+    {
+     "fy": "FY26",
+     "end": "2026-08-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 303154.0,
+     "np": 9226.0,
+     "equity": 35803.0,
+     "ca": 46582.0,
+     "cl": 43952.0,
+     "debt": 6162.0,
+     "capex": 6435.0,
+     "dps": 554.0,
+     "px": 943.89
     }
    ],
    "balance": {
@@ -4200,7 +10141,8 @@
     "margin": 3.04
    },
    "alerts": [
-    "All figures from Yahoo auto-scan (tier Y), not yet checked against filings. Ask Claude to verify COST to move them to tier A."
+    "SEC history fetch failed: HTTP Error 403: Forbidden",
+    "Quarterly figures from Yahoo auto-scan (tier Y), not yet checked against filings. Ask Claude to verify COST to move them to tier A."
    ],
    "provisional": true
   },
@@ -4266,28 +10208,234 @@
      "rev": 398675.0,
      "np": 55740.0,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY23",
      "rev": 334697.0,
      "np": 36010.0,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY24",
      "rev": 339247.0,
      "np": 33680.0,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY25",
      "rev": 323905.0,
      "np": 28844.0,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
+    }
+   ],
+   "history": [
+    {
+     "fy": "FY16",
+     "end": "2016-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 298.0,
+     "px": 90.26
+    },
+    {
+     "fy": "FY17",
+     "end": "2017-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 306.0,
+     "px": 83.64
+    },
+    {
+     "fy": "FY18",
+     "end": "2018-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 323.0,
+     "px": 68.19
+    },
+    {
+     "fy": "FY19",
+     "end": "2019-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 343.0,
+     "px": 69.78
+    },
+    {
+     "fy": "FY20",
+     "end": "2020-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 348.0,
+     "px": 41.22
+    },
+    {
+     "fy": "FY21",
+     "end": "2021-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 349.0,
+     "px": 61.19
+    },
+    {
+     "fy": "FY22",
+     "end": "2022-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 398675.0,
+     "np": 55740.0,
+     "equity": 195049.0,
+     "ca": 97631.0,
+     "cl": 69045.0,
+     "debt": 37894.0,
+     "capex": 18407.0,
+     "dps": 355.0,
+     "px": 110.3
+    },
+    {
+     "fy": "FY23",
+     "end": "2023-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 334697.0,
+     "np": 36010.0,
+     "equity": 204802.0,
+     "ca": 96609.0,
+     "cl": 65316.0,
+     "debt": 37735.0,
+     "capex": 21919.0,
+     "dps": 368.0,
+     "px": 99.98
+    },
+    {
+     "fy": "FY24",
+     "end": "2024-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 339247.0,
+     "np": 33680.0,
+     "equity": 263705.0,
+     "ca": 91990.0,
+     "cl": 70307.0,
+     "debt": 37759.0,
+     "capex": 24306.0,
+     "dps": 384.0,
+     "px": 107.57
+    },
+    {
+     "fy": "FY25",
+     "end": "2025-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 323905.0,
+     "np": 28844.0,
+     "equity": 259386.0,
+     "ca": 83382.0,
+     "cl": 72330.0,
+     "debt": 37224.0,
+     "capex": 28358.0,
+     "dps": 400.0,
+     "px": 120.34
     }
    ],
    "balance": {
@@ -4332,7 +10480,8 @@
     "margin": 10.46
    },
    "alerts": [
-    "All figures from Yahoo auto-scan (tier Y), not yet checked against filings. Ask Claude to verify XOM to move them to tier A."
+    "SEC history fetch failed: HTTP Error 403: Forbidden",
+    "Quarterly figures from Yahoo auto-scan (tier Y), not yet checked against filings. Ask Claude to verify XOM to move them to tier A."
    ],
    "provisional": true
   },
@@ -4398,28 +10547,234 @@
      "rev": 235717.0,
      "np": 35465.0,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY23",
      "rev": 196913.0,
      "np": 21369.0,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY24",
      "rev": 193414.0,
      "np": 17661.0,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
     },
     {
      "fy": "FY25",
      "rev": 184432.0,
      "np": 12299.0,
      "tier": "Y",
-     "src": "Yahoo auto-scan (annual)"
+     "src": "Yahoo annual statements"
+    }
+   ],
+   "history": [
+    {
+     "fy": "FY16",
+     "end": "2016-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 429.0,
+     "px": 117.7
+    },
+    {
+     "fy": "FY17",
+     "end": "2017-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 432.0,
+     "px": 125.19
+    },
+    {
+     "fy": "FY18",
+     "end": "2018-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 448.0,
+     "px": 108.79
+    },
+    {
+     "fy": "FY19",
+     "end": "2019-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 476.0,
+     "px": 120.51
+    },
+    {
+     "fy": "FY20",
+     "end": "2020-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 516.0,
+     "px": 84.45
+    },
+    {
+     "fy": "FY21",
+     "end": "2021-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 531.0,
+     "px": 117.35
+    },
+    {
+     "fy": "FY22",
+     "end": "2022-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 235717.0,
+     "np": 35465.0,
+     "equity": 159282.0,
+     "ca": 50343.0,
+     "cl": 34208.0,
+     "debt": 22891.0,
+     "capex": 11974.0,
+     "dps": 568.0,
+     "px": 179.49
+    },
+    {
+     "fy": "FY23",
+     "end": "2023-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 196913.0,
+     "np": 21369.0,
+     "equity": 160957.0,
+     "ca": 41128.0,
+     "cl": 32258.0,
+     "debt": 20202.0,
+     "capex": 15829.0,
+     "dps": 604.0,
+     "px": 149.16
+    },
+    {
+     "fy": "FY24",
+     "end": "2024-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 193414.0,
+     "np": 17661.0,
+     "equity": 152318.0,
+     "ca": 40911.0,
+     "cl": 38558.0,
+     "debt": 23937.0,
+     "capex": 16448.0,
+     "dps": 652.0,
+     "px": 144.84
+    },
+    {
+     "fy": "FY25",
+     "end": "2025-12-31",
+     "t": {
+      "rev": "Y",
+      "np": "Y",
+      "equity": "Y",
+      "ca": "Y",
+      "cl": "Y",
+      "debt": "Y",
+      "capex": "Y",
+      "dps": "Y"
+     },
+     "s": {
+      "rev": "Yahoo annual statements",
+      "np": "Yahoo annual statements",
+      "equity": "Yahoo annual statements",
+      "ca": "Yahoo annual statements",
+      "cl": "Yahoo annual statements",
+      "debt": "Yahoo annual statements",
+      "capex": "Yahoo annual statements",
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "rev": 184432.0,
+     "np": 12299.0,
+     "equity": 186450.0,
+     "ca": 38552.0,
+     "cl": 33387.0,
+     "debt": 39313.0,
+     "capex": 17347.0,
+     "dps": 684.0,
+     "px": 152.41
     }
    ],
    "balance": {
@@ -4464,7 +10819,8 @@
     "margin": 11.95
    },
    "alerts": [
-    "All figures from Yahoo auto-scan (tier Y), not yet checked against filings. Ask Claude to verify CVX to move them to tier A."
+    "SEC history fetch failed: HTTP Error 403: Forbidden",
+    "Quarterly figures from Yahoo auto-scan (tier Y), not yet checked against filings. Ask Claude to verify CVX to move them to tier A."
    ],
    "provisional": true
   }
