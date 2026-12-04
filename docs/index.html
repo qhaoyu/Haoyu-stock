@@ -36,9 +36,9 @@ h1{font-size:clamp(28px,4vw,44px)}h2{font-size:22px;margin:0 0 12px}
 .tile{display:block;text-decoration:none;color:inherit;border:1px solid var(--line);border-radius:12px;padding:18px 20px;background:var(--bg);transition:border-color .15s,transform .15s}
 .tile:hover,.tile:focus-visible{border-color:var(--band2);transform:translateY(-2px);outline:none}
 .tile h2{font-size:24px;margin:0 0 2px}.tile .s{font-size:14px;color:var(--mut)}.tile .big{font:700 clamp(26px,3vw,32px)/1.1 "Inter Tight";margin:12px 0 4px}
-.tile .row{display:flex;justify-content:space-between;gap:10px;font-size:14px;padding:4px 0;border-top:1px solid var(--line)}
+.tile .row b{white-space:nowrap}.tile .row{display:flex;justify-content:space-between;gap:10px;font-size:14px;padding:4px 0;border-top:1px solid var(--line)}
 .tile.empty{border-style:dashed}
-.bar{background:var(--soft)!important}.bar .px{background:var(--ink)!important}.bar .iv{background:var(--band2)!important}
+.bar{background:var(--soft)!important}.bar .px{background:var(--ink)!important}.bar .rg{background:color-mix(in srgb,var(--band2) 25%,transparent)!important;width:auto;margin:0;border-radius:3px}.bar .iv{background:var(--band2)!important}
 #vTiles .leg{color:var(--mut)}#vDetail>.scroll,#vDetail>.note{max-width:820px}
 @media(prefers-reduced-motion:reduce){.tile{transition:none}.tile:hover{transform:none}}
 table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:14px}
@@ -75,7 +75,7 @@ details{margin-top:16px;font-size:14px}summary{cursor:pointer;font-weight:600;pa
 <main>
 <section class="band" id="vTiles">
   <div class="tiles" id="tiles"></div>
-  <div class="leg" id="leg" hidden>Bar runs 0 to 2× price, price in the middle. <i style="background:var(--ink)"></i>price <i style="background:var(--band2)"></i>IV fixed 15 <i style="background:var(--coral)"></i>your TP</div>
+  <div class="leg" id="leg" hidden>Bar runs 0 to 2× price, price in the middle. <i style="background:var(--ink)"></i>price <i style="background:color-mix(in srgb,var(--band2) 25%,transparent)"></i>value range <i style="background:var(--band2)"></i>IV fixed 15 <i style="background:var(--coral)"></i>your TP</div>
 </section>
 
 <section class="band" id="vDetail" hidden>
@@ -225,10 +225,14 @@ const MARKETS = [
 ];
 let S = [], C = [];
 const mkt = s => MARKETS.find(m => m.country === (s.country || 'MY'));
-const ivPct = c => ok(c.g15) ? (c.g15 - c.price) / c.price * 100 : null;
+function ivRows(c) {
+  const L = [['IV fixed 15', c.g15], ['IV industry P/E', c.ivpe], ['IV follow P/E', c.gpe], ['IV 15 normalised', c.gN], ['Graham growth', c.ggr]];
+  return L.map(([n, v]) => `<div class="row"><span>${n}</span><b>${c.eps < 0 && n !== 'IV 15 normalised' ? RUGI : ok(v) ? rm(v) + ' ' + sg((v - c.price) / c.price * 100, 0) : NA}</b></div>`).join('');
+}
 function bar(c) {
   const mx = c.price * 2, pos = v => Math.max(1, Math.min(99, v / mx * 100));
-  return `<div class="bar"><i class="px" style="left:50%"></i>${ok(c.g15) ? `<i class="iv" style="left:${pos(c.g15)}%"></i>` : ''}${ok(c.tp) ? `<i class="tp" style="left:${pos(c.tp)}%"></i>` : ''}</div>`;
+  const band = c.nIv ? `<i class="rg" style="left:${pos(c.lo)}%;width:${Math.max(1, pos(c.hi) - pos(c.lo))}%"></i>` : '';
+  return `<div class="bar">${band}<i class="px" style="left:50%"></i>${ok(c.g15) ? `<i class="iv" style="left:${pos(c.g15)}%"></i>` : ''}${ok(c.tp) ? `<i class="tp" style="left:${pos(c.tp)}%"></i>` : ''}</div>`;
 }
 function crumb(parts) {
   $('crumb').innerHTML = parts.map((p, i) => i < parts.length - 1 ? `<a href="#${p[1]}">${esc(p[0])}</a><span>/</span>` : `<span style="color:#fff">${esc(p[0])}</span>`).join('');
@@ -255,12 +259,13 @@ function viewMarket(m) {
   $('sub').textContent = idx.length ? (under.length ? `${under.join(', ')} trades below its fixed-15 value.` : 'No stock here trades below its fixed-15 value.') + ' Tap a stock for its full sheet.' : '';
   $('leg').hidden = !idx.length;
   $('tiles').innerHTML = idx.length ? idx.map(i => {
-    const s = S[i], c = C[i]; setCur(s); const d = ivPct(c);
+    const s = S[i], c = C[i]; setCur(s);
     return `<a class="tile" href="#${m.id}-${esc(s.code)}"><h2>${esc(s.short)}</h2><div class="s">${esc(s.code)} · ${esc(s.sector)}</div>
       <div class="big">${rm(c.price)}</div><div class="s">${esc(s.price_date)}</div>
       ${bar(c)}
-      <div class="row"><span>IV fixed 15</span><b>${c.eps < 0 ? RUGI : rm(c.g15) + ' ' + sg(d, 0)}</b></div>
+      ${ivRows(c)}
       <div class="row"><span>Value range</span><b>${c.nIv ? rm(c.lo) + '–' + rm(c.hi) : RUGI}</b></div>
+      <div class="row"><span>Price implies g</span><b>${c.eps < 0 ? RUGI : ok(c.gImp) ? f(c.gImp, 1) + '%/yr' + (ok(c.gHist) ? ` <small class="na">(hist ${f(c.gHist, 0)}%)</small>` : '') : NA}</b></div>
       <div class="row"><span>Your TP</span><b>${ok(c.tp) ? rm(c.tp) + ' ' + tpd(c.price, c.tp) : '<span class="na">not set</span>'}</b></div></a>`;
   }).join('') : `<div class="tile empty"><h2>No ${esc(m.name)} stocks yet</h2><p class="s">Ask Claude to add a ticker. It researches the stock, writes its seed file from official filings${m.country === 'US' ? ' (SEC 10-Q/10-K as tier A)' : ''}, and adds it to stocks.json.</p></div>`;
 }
