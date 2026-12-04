@@ -162,6 +162,40 @@ const tpd = (p, tp) => !ok(tp) ? NA : p - tp < 0 ? '<span class="buy">BUY</span>
 const inp = (s, k, v, step, ph) => `<input type="number" inputmode="decimal" step="${step}" data-c="${esc(s.code)}" data-k="${k}" value="${ok(v) ? v : ''}" placeholder="${ph}" aria-label="${k} ${esc(s.short)}">`;
 const rat = r => r ? f(r.v) + tag(r.tier, r.src + ' (as of ' + r.asof + ')') + `<br><small class="na">${esc(r.asof)}</small>` : NA;
 
+// per-FY history from scan (seed/SEC filings, aggregator, Yahoo); each field has its own tier in h.t
+const fyN = h => +h.fy.slice(2);
+const tierOf = (...ts) => ts.includes('Y') ? 'Y' : ts.includes('B') ? 'B' : 'D';
+const hsrc = (rows, k) => [...new Set(rows.map(h => h.s && h.s[k]).filter(Boolean))].join('; ');
+// CAGR of field k over the longest span up to 5 yrs ending at the latest year that has it
+function hcagr(s, k) {
+  const h = (s.history || []).filter(r => r[k] > 0); if (h.length < 2) return NA;
+  const n = h[h.length - 1], o = h.find(r => fyN(n) - fyN(r) <= 5); const yrs = fyN(n) - fyN(o);
+  if (yrs < 2) return NA;
+  return sg((Math.pow(n[k] / o[k], 1 / yrs) - 1) * 100) + tag(tierOf(o.t[k], n.t[k]), hsrc([o, n], k)) + `<br><small class="na">${yrs}-yr, ${o.fy}–${n.fy}</small>`;
+}
+// average of fn over the last 5 FYs where fn is defined; ks = fields used (for tier/source)
+function havg(s, fn, ks, d = 1, suf = '%') {
+  const h = (s.history || []).slice(-5).filter(r => ok(fn(r))); if (!h.length) return NA;
+  const v = h.reduce((a, r) => a + fn(r), 0) / h.length;
+  return f(v, d) + suf + tag(tierOf(...h.flatMap(r => ks.map(k => r.t[k]))), ks.map(k => hsrc(h, k)).join('; ')) + `<br><small class="na">${h.length}-yr avg, ${h[0].fy}–${h[h.length - 1].fy}</small>`;
+}
+// latest DPS: seed figure (filing) if any, else latest FY in history
+function dpsLast(s) {
+  if (ok(s.dps_fy)) return {v: s.dps_fy, prev: s.dps_prev, t: s.unverified ? 'Y' : 'A', src: 'DPS last FY, seed'};
+  const h = (s.history || []).filter(r => ok(r.dps)); if (!h.length) return null;
+  const n = h[h.length - 1], p = h[h.length - 2];
+  return {v: n.dps, prev: p && fyN(n) - fyN(p) === 1 ? p.dps : null, t: n.t.dps, src: n.s.dps + ', ' + n.fy};
+}
+// ratio for the last 3 FYs (like the sheet's 2017–19 columns); seed ratio wins for the latest
+function h3(s, seedR, fn, ks) {
+  const h = (s.history || []).filter(r => ok(fn(r))).slice(-3);
+  if (!h.length && !seedR) return NA;
+  const head = seedR ? f(seedR.v) + tag(seedR.tier, seedR.src + ' (as of ' + seedR.asof + ')') + `<br><small class="na">${esc(seedR.asof)}</small>`
+    : (n => f(fn(n)) + tag(tierOf(...ks.map(k => n.t[k])), ks.map(k => n.s[k]).join('; ')) + `<br><small class="na">${n.fy}</small>`)(h[h.length - 1]);
+  const rest = (seedR ? h : h.slice(0, -1)).slice().reverse().map(r => `${r.fy} ${f(fn(r))}`).join(', ');
+  return head + (rest ? `<br><small class="na">${rest}</small>` : '');
+}
+
 const ROWS = [
   ['g', 'Basic earnings per share'],
   ['EPS TTM (sen)', 'last 4 quarters ÷ current shares', (s, c) => !ok(c.eps) ? '<span class="na">needs 4 quarters</span>' : f(c.eps) + tag(c.qt, 'Sum of last 4 quarters net profit ' + f(c.ttm) + 'm ÷ ' + f(c.sh, 1) + 'm shares')],
@@ -207,15 +241,15 @@ const ROWS = [
   ['Increment', '', (s, c) => s.naps_prev ? sg(grow(c.bv, s.naps_prev.naps)) : NA],
   ['g', 'Additional ratios'],
   ['Return TTM', 'ROE stand-in: TTM profit ÷ equity', (s, c) => ok(c.ttm) && c.bv > 0 && c.sh > 0 ? sg(c.ttm / (c.bv * c.sh) * 100) : NA],
-  ['Return 5-yr average', 'needs 5 yrs of equity', () => NA],
-  ['5-yr capital spending growth', 'needs cash-flow capex', () => NA],
-  ['5-yr sales growth, per year', 'CAGR, needs 6 yrs', (s, c) => { const a = c.ann; if (a.length < 6) return NA; const o = a[a.length - 6], n = a[a.length - 1]; return sg((Math.pow(n.rev / o.rev, 1 / 5) - 1) * 100) + tag('D', 'Revenue CAGR ' + o.fy + '–' + n.fy); }],
-  ['Dividend yield', 'last FY DPS ÷ price', (s, c) => ok(s.dps_fy) ? f(s.dps_fy / c.price, 1) + '%' + tag(c.unv ? 'Y' : 'A', s.dps_fy + ' (cents/sen) DPS last FY') : NA],
-  ['Dividend yield 5-yr avg', '', () => NA],
-  ['Dividend growth', 'last FY DPS vs year before', (s, c) => ok(s.dps_fy) && s.dps_prev > 0 ? sg(grow(s.dps_fy, s.dps_prev)) : NA],
-  ['Payout ratio', 'DPS ÷ last FY EPS', (s, c) => c.epsFY < 0 ? RUGI : ok(s.dps_fy) && c.epsFY > 0 ? f(s.dps_fy / c.epsFY * 100, 0) + '%' : NA],
-  ['Current ratio', 'current assets ÷ current liabilities', (s, c) => rat(s.ratios && s.ratios.current_ratio)],
-  ['Gearing (x)', 'borrowings ÷ equity', (s, c) => rat(s.ratios && s.ratios.gearing)],
+  ['Return 5-yr average', 'avg of yearly profit ÷ equity', (s, c) => havg(s, r => r.np != null && r.equity > 0 ? r.np / r.equity * 100 : null, ['np', 'equity'])],
+  ['5-yr capital spending growth', 'capex CAGR, per year', (s, c) => hcagr(s, 'capex')],
+  ['5-yr sales growth, per year', 'revenue CAGR', (s, c) => hcagr(s, 'rev')],
+  ['Dividend yield', 'last FY DPS ÷ price', (s, c) => { const d = dpsLast(s); return d ? f(d.v / c.price, 1) + '%' + tag(d.t, d.src + ': ' + f(d.v) + ' cents/sen') : NA; }],
+  ['Dividend yield 5-yr avg', 'avg of DPS ÷ FY-end price', (s, c) => havg(s, r => ok(r.dps) && r.px > 0 ? r.dps / r.px : null, ['dps'])],
+  ['Dividend growth', 'last FY DPS vs year before', (s, c) => { const d = dpsLast(s); return d && d.prev > 0 ? sg(grow(d.v, d.prev)) : NA; }],
+  ['Payout ratio', 'DPS ÷ last FY EPS', (s, c) => { const d = dpsLast(s); return c.epsFY < 0 ? RUGI : d && c.epsFY > 0 ? f(d.v / c.epsFY * 100, 0) + '%' + tag(tierOf(d.t, 'D'), d.src) : NA; }],
+  ['Current ratio', 'current assets ÷ current liabilities, last 3 FYs', (s, c) => h3(s, s.ratios && s.ratios.current_ratio, r => r.ca > 0 && r.cl > 0 ? r.ca / r.cl : null, ['ca', 'cl'])],
+  ['Gearing (x)', 'borrowings ÷ equity, last 3 FYs', (s, c) => h3(s, s.ratios && s.ratios.gearing, r => ok(r.debt) && r.equity > 0 ? r.debt / r.equity : null, ['debt', 'equity'])],
   ['g', 'Target price'],
   ['Your TP', 'your buy price', (s, c) => inp(s, 'tp', c.tp, 0.01, 'enter')],
   ['% Diff', 'BUY if price < TP, else (price − TP) ÷ price; outline = within 8%', (s, c) => tpd(c.price, c.tp)],

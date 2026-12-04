@@ -3,6 +3,7 @@ import math
 import sys
 import datetime as dt
 import pathlib
+import urllib.request
 
 import pandas as pd
 import yfinance as yf
@@ -31,6 +32,212 @@ def price_ago(hist, days):
     cutoff = hist.index[-1] - pd.Timedelta(days=days)
     sub = hist[hist.index <= cutoff]
     return round(float(sub.iloc[-1]), 3) if len(sub) else None
+
+
+SEC_UA = {"User-Agent": "Haoyu-stock dashboard github.com/qhaoyu/Haoyu-stock"}
+_SEC_MAP = None
+
+
+def sec_get(url):
+    req = urllib.request.Request(url, headers=SEC_UA)
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return json.loads(r.read())
+
+
+def sec_cik(ticker):
+    global _SEC_MAP
+    if _SEC_MAP is None:
+        d = sec_get("https://www.sec.gov/files/company_tickers.json")
+        _SEC_MAP = {v["ticker"].upper(): v["cik_str"] for v in d.values()}
+    return _SEC_MAP.get(ticker.upper().replace(".", "-"))
+
+
+def fy_end_dates(fye_month, n, last):
+    """FY end dates (last day of fye_month) for the n years up to `last` (a date)."""
+    out = []
+    y = last.year
+    while len(out) < n:
+        m1 = dt.date(y + (fye_month == 12), fye_month % 12 + 1, 1)
+        end = m1 - dt.timedelta(days=1)
+        if end <= last:
+            out.append(end)
+        y -= 1
+    return sorted(out)
+
+
+def sec_annual(cfg):
+    """Annual figures from SEC XBRL company facts (10-K, tier A). Values in millions; dps in cents."""
+    cik = sec_cik(cfg["code"])
+    if not cik:
+        raise RuntimeError("ticker not in SEC list")
+    facts = sec_get(f"https://data.sec.gov/api/xbrl/companyfacts/CIK{cik:010d}.json")["facts"].get("us-gaap", {})
+
+    def series(tags, unit="USD", duration=True):
+        for tag in tags:
+            units = facts.get(tag, {}).get("units", {})
+            rows = units.get(unit)
+            if not rows:
+                continue
+            got = {}
+            for r in rows:
+                if r.get("form") not in ("10-K", "10-K/A") or r.get("fp") != "FY":
+                    continue
+                if duration:
+                    if "start" not in r:
+                        continue
+                    days = (dt.date.fromisoformat(r["end"]) - dt.date.fromisoformat(r["start"])).days
+                    if not 350 <= days <= 380:
+                        continue
+                if r["end"] not in got or r["filed"] > got[r["end"]][1]:
+                    got[r["end"]] = (r["val"], r["filed"])
+            if got:
+                return {e: v for e, (v, _) in got.items()}, tag
+        return {}, None
+
+    want = {
+        "rev": (["Revenues", "RevenueFromContractWithCustomerExcludingAssessedTax", "SalesRevenueNet",
+                 "RevenuesNetOfInterestExpense"], "USD", True),
+        "np": (["NetIncomeLoss", "NetIncomeLossAvailableToCommonStockholdersBasic"], "USD", True),
+        "equity": (["StockholdersEquity",
+                    "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest"], "USD", False),
+        "ca": (["AssetsCurrent"], "USD", False),
+        "cl": (["LiabilitiesCurrent"], "USD", False),
+        "ltd": (["LongTermDebt", "LongTermDebtNoncurrent"], "USD", False),
+        "ltdc": (["LongTermDebtCurrent", "DebtCurrent"], "USD", False),
+        "stb": (["ShortTermBorrowings", "CommercialPaper"], "USD", False),
+        "capex": (["PaymentsToAcquirePropertyPlantAndEquipment", "PaymentsToAcquireProductiveAssets"], "USD", True),
+        "dps": (["CommonStockDividendsPerShareDeclared", "CommonStockDividendsPerShareCashPaid"], "USD/shares", True),
+    }
+    data, tags = {}, {}
+    for k, (tg, unit, dur) in want.items():
+        data[k], tags[k] = series(tg, unit, dur)
+    rows = {}
+    for end in sorted(set(data["np"]) | set(data["rev"])):
+        r = {"end": end}
+        for k in ("rev", "np", "equity", "ca", "cl", "capex"):
+            v = data[k].get(end)
+            if v is not None:
+                r[k] = round(abs(v) / 1e6, 2) if k == "capex" else round(v / 1e6, 2)
+        if end in data["ltd"] or end in data["stb"]:
+            ltd = data["ltd"].get(end, 0)
+            # LongTermDebt already includes current portion; LongTermDebtNoncurrent does not.
+            cur = data["ltdc"].get(end, 0) if tags["ltd"] == "LongTermDebtNoncurrent" else 0
+            r["debt"] = round((ltd + cur + data["stb"].get(end, 0)) / 1e6, 2)
+        if end in data["dps"]:
+            r["dps"] = round(data["dps"][end] * 100, 3)
+        rows[end] = r
+    src = "SEC 10-K XBRL (" + ", ".join(f"{k}: {v}" for k, v in tags.items() if v) + ")"
+    return rows, src
+
+
+def yahoo_history(t, cfg):
+    """Annual figures from Yahoo (tier Y), keyed by period end. Values in millions; dps in cents/sen."""
+    rows = {}
+
+    def put(end, k, v):
+        if v is not None:
+            rows.setdefault(end, {"end": end})[k] = round(v, 2)
+
+    try:
+        ai = t.income_stmt
+        for col in ai.columns:
+            e = col.strftime("%Y-%m-%d")
+            for k, names in (("rev", ["Total Revenue", "Operating Revenue"]),
+                             ("np", ["Net Income Common Stockholders", "Net Income"])):
+                v = num(ai, names, col)
+                put(e, k, v / 1e6 if v is not None else None)
+    except Exception:
+        pass
+    try:
+        ab = t.balance_sheet
+        for col in ab.columns:
+            e = col.strftime("%Y-%m-%d")
+            eq = num(ab, ["Stockholders Equity", "Common Stock Equity"], col)
+            ca = num(ab, ["Current Assets"], col)
+            cl = num(ab, ["Current Liabilities"], col)
+            debt = num(ab, ["Total Debt"], col)
+            lease = num(ab, ["Capital Lease Obligations"], col) or 0.0
+            put(e, "equity", eq / 1e6 if eq else None)
+            put(e, "ca", ca / 1e6 if ca else None)
+            put(e, "cl", cl / 1e6 if cl else None)
+            put(e, "debt", max(debt - lease, 0) / 1e6 if debt is not None else None)
+    except Exception:
+        pass
+    try:
+        cf = t.cashflow
+        for col in cf.columns:
+            e = col.strftime("%Y-%m-%d")
+            cx = num(cf, ["Capital Expenditure", "Purchase Of PPE"], col)
+            put(e, "capex", abs(cx) / 1e6 if cx is not None else None)
+    except Exception:
+        pass
+    return rows
+
+
+def build_history(t, cfg, seed, alerts):
+    """Per-FY history: rev, np, equity, current assets/liabilities, debt, capex, DPS, FY-end price.
+    Each field carries its own tier in row['t'] (A seed/SEC filing, B aggregator, Y Yahoo)."""
+    fm = cfg["fye_month"]
+    hist = {}
+
+    def merge(rows, tier, src, override=False):
+        for end, r in rows.items():
+            fy = fy_label(end, fm)
+            h = hist.setdefault(fy, {"fy": fy, "end": end, "t": {}, "s": {}})
+            if not h["end"]:
+                h["end"] = end
+            for k, v in r.items():
+                if k == "end" or v is None:
+                    continue
+                if override or k not in h["t"]:
+                    h[k], h["t"][k], h["s"][k] = v, tier, src
+
+    # 1. seed annual (filings / aggregator as tagged in seed) wins
+    for a in seed.get("annual", []):
+        end = a.get("end") or fy_end_dates(fm, 1, dt.date(2000 + int(a["fy"][2:]), fm, 28) + dt.timedelta(days=5))[0].isoformat()
+        h = hist.setdefault(a["fy"], {"fy": a["fy"], "end": end, "t": {}, "s": {}})
+        for k in ("rev", "np", "equity", "ca", "cl", "debt", "capex", "dps"):
+            if a.get(k) is not None:
+                h[k], h["t"][k], h["s"][k] = a[k], a.get("tier", "B"), a.get("src", "seed")
+    # 2. SEC filings for US stocks (tier A)
+    if cfg.get("country") == "US":
+        try:
+            rows, src = sec_annual(cfg)
+            merge(rows, "A", src)
+        except Exception as e:
+            alerts.append(f"SEC history fetch failed: {e}")
+    # 3. Yahoo statements (tier Y), only fills gaps
+    merge(yahoo_history(t, cfg), "Y", "Yahoo annual statements")
+
+    # 4. DPS per FY from Yahoo dividend history; FY-end price from monthly closes
+    today = dt.datetime.now(MYT).date()
+    ends = fy_end_dates(fm, 10, today)
+    try:
+        divs = t.dividends
+        if divs is not None and len(divs):
+            divs.index = divs.index.tz_localize(None) if divs.index.tz is not None else divs.index
+            first = divs.index[0].date()
+            for end in ends:
+                start = dt.date(end.year - 1, end.month, end.day) if not (end.month == 2 and end.day == 29) else dt.date(end.year - 1, 2, 28)
+                if end < first:
+                    continue
+                v = float(divs[(divs.index.date > start) & (divs.index.date <= end)].sum()) * 100
+                merge({end.isoformat(): {"dps": round(v, 3)}}, "Y", "Yahoo dividend history (by ex-date, sum over FY)")
+    except Exception as e:
+        alerts.append(f"Dividend history scan failed: {e}")
+    try:
+        mh = t.history(period="11y", interval="1mo", auto_adjust=False)["Close"].dropna()
+        mh.index = mh.index.tz_localize(None) if mh.index.tz is not None else mh.index
+        for fy, h in hist.items():
+            end = h.get("end") or ""
+            if not end:
+                continue
+            sub = mh[mh.index.date <= dt.date.fromisoformat(end)]
+            if len(sub):
+                h["px"] = round(float(sub.iloc[-1]), 3)
+    except Exception as e:
+        alerts.append(f"Price history scan failed: {e}")
+    return sorted(hist.values(), key=lambda h: h["fy"])[-11:]
 
 
 def scan(cfg, seed):
@@ -105,20 +312,14 @@ def scan(cfg, seed):
         raise RuntimeError("no balance sheet in seed or Yahoo")
 
     annual = {a["fy"]: a for a in seed.get("annual", [])}
+    history = build_history(t, cfg, seed, alerts)
+    for h in history:
+        if h["fy"] in annual or h.get("rev") is None or h.get("np") is None:
+            continue
+        tier = h["t"]["np"] if h["t"]["np"] == h["t"]["rev"] else "Y"
+        annual[h["fy"]] = {"fy": h["fy"], "rev": h["rev"], "np": h["np"], "tier": tier, "src": h["s"]["np"]}
     if unverified:
-        try:
-            ai = t.income_stmt
-            for col in ai.columns:
-                end = col.strftime("%Y-%m-%d")
-                rev = num(ai, ["Total Revenue", "Operating Revenue"], col)
-                npat = num(ai, ["Net Income Common Stockholders", "Net Income"], col)
-                fy = fy_label(end, cfg["fye_month"])
-                if rev is not None and npat is not None and fy not in annual:
-                    annual[fy] = {"fy": fy, "rev": round(rev / 1e6, 2), "np": round(npat / 1e6, 2),
-                                  "tier": "Y", "src": "Yahoo auto-scan (annual)"}
-        except Exception as e:
-            alerts.append(f"Annual statement scan failed: {e}")
-        alerts.append("All figures from Yahoo auto-scan (tier Y), not yet checked against filings. "
+        alerts.append("Quarterly figures from Yahoo auto-scan (tier Y), not yet checked against filings. "
                       f"Ask Claude to verify {cfg.get('short', cfg['code'])} to move them to tier A.")
     by_fy = {}
     for q in qs:
@@ -162,7 +363,8 @@ def scan(cfg, seed):
         "hi52": round(float(last_year.max()), 3),
         "lo52": round(float(last_year.min()), 3),
         "quarters": qs[-8:],
-        "annual": sorted(annual.values(), key=lambda a: a["fy"])[-10:],
+        "annual": sorted(annual.values(), key=lambda a: a["fy"])[-11:],
+        "history": history,
         "balance": bs,
         "price_tier": "B",
         "price_src": "Yahoo Finance daily close",
