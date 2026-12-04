@@ -77,14 +77,15 @@ def sec_annual(cfg):
     facts = sec_get(f"https://data.sec.gov/api/xbrl/companyfacts/CIK{cik:010d}.json")["facts"].get("us-gaap", {})
 
     def series(tags, unit="USD", duration=True):
+        """Union over tags: for each period end, the first tag (in priority order) that reports it."""
+        out, used = {}, []
         for tag in tags:
-            units = facts.get(tag, {}).get("units", {})
-            rows = units.get(unit)
+            rows = facts.get(tag, {}).get("units", {}).get(unit)
             if not rows:
                 continue
             got = {}
             for r in rows:
-                if r.get("form") not in ("10-K", "10-K/A") or r.get("fp") != "FY":
+                if not str(r.get("form", "")).startswith("10-K"):
                     continue
                 if duration:
                     if "start" not in r:
@@ -92,11 +93,15 @@ def sec_annual(cfg):
                     days = (dt.date.fromisoformat(r["end"]) - dt.date.fromisoformat(r["start"])).days
                     if not 350 <= days <= 380:
                         continue
+                elif r.get("fp") not in (None, "FY"):
+                    continue
                 if r["end"] not in got or r["filed"] > got[r["end"]][1]:
                     got[r["end"]] = (r["val"], r["filed"])
-            if got:
-                return {e: v for e, (v, _) in got.items()}, tag
-        return {}, None
+            new = {e: v for e, (v, _) in got.items() if e not in out}
+            if new:
+                out.update(new)
+                used.append(tag)
+        return out, "+".join(used) or None
 
     want = {
         "rev": (["Revenues", "RevenueFromContractWithCustomerExcludingAssessedTax", "SalesRevenueNet",
@@ -106,7 +111,8 @@ def sec_annual(cfg):
                     "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest"], "USD", False),
         "ca": (["AssetsCurrent"], "USD", False),
         "cl": (["LiabilitiesCurrent"], "USD", False),
-        "ltd": (["LongTermDebt", "LongTermDebtNoncurrent"], "USD", False),
+        "ltd": (["LongTermDebt"], "USD", False),
+        "ltdnc": (["LongTermDebtNoncurrent"], "USD", False),
         "ltdc": (["LongTermDebtCurrent", "DebtCurrent"], "USD", False),
         "stb": (["ShortTermBorrowings", "CommercialPaper"], "USD", False),
         "capex": (["PaymentsToAcquirePropertyPlantAndEquipment", "PaymentsToAcquireProductiveAssets"], "USD", True),
@@ -122,14 +128,19 @@ def sec_annual(cfg):
             v = data[k].get(end)
             if v is not None:
                 r[k] = round(abs(v) / 1e6, 2) if k == "capex" else round(v / 1e6, 2)
-        if end in data["ltd"] or end in data["stb"]:
-            ltd = data["ltd"].get(end, 0)
-            # LongTermDebt already includes current portion; LongTermDebtNoncurrent does not.
-            cur = data["ltdc"].get(end, 0) if tags["ltd"] == "LongTermDebtNoncurrent" else 0
-            r["debt"] = round((ltd + cur + data["stb"].get(end, 0)) / 1e6, 2)
+        if end in data["ltd"]:  # LongTermDebt includes the current portion
+            lt = data["ltd"][end]
+        elif end in data["ltdnc"]:
+            lt = data["ltdnc"][end] + data["ltdc"].get(end, 0)
+        else:
+            lt = None
+        if lt is not None or end in data["stb"]:
+            r["debt"] = round(((lt or 0) + data["stb"].get(end, 0)) / 1e6, 2)
         if end in data["dps"]:
             r["dps"] = round(data["dps"][end] * 100, 3)
         rows[end] = r
+    if not rows:
+        raise RuntimeError(f"no annual 10-K facts for CIK {cik}")
     src = "SEC 10-K XBRL (" + ", ".join(f"{k}: {v}" for k, v in tags.items() if v) + ")"
     return rows, src
 
