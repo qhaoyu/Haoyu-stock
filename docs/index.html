@@ -135,7 +135,8 @@ function ctx(s) {
     epsFY: last && sh > 0 ? last.np / sh * 100 : null,
     epsN: ann.length >= 5 && sh > 0 ? ann.reduce((a, r) => a + r.np, 0) / ann.length / sh * 100 : null,
     bv: bal.naps, tp: u.tp, unv: !!(s.unverified || s.provisional || bal.tier === 'Y' || q4.length < 4),
-    ipe: ok(u.ipe) ? u.ipe : s.industry_pe && s.industry_pe.v, ipeU: ok(u.ipe)};
+    ipeU: ok(u.ipe), ipeSrc: ok(u.ipe) ? 'U' : s.industry_pe && ok(s.industry_pe.v) ? 'B' : PEER[s.code] ? 'D' : null};
+  c.ipe = c.ipeSrc === 'U' ? u.ipe : c.ipeSrc === 'B' ? s.industry_pe.v : c.ipeSrc === 'D' ? PEER[s.code].m : null;
   c.pe = c.eps > 0 ? price / (c.eps / 100) : null;
   c.g15 = c.eps > 0 && c.bv > 0 ? Math.sqrt(15 * 1.5 * (c.eps / 100) * c.bv) : null;
   c.gpe = c.eps > 0 && c.bv > 0 && ok(c.ipe) ? Math.sqrt(c.ipe * 1.5 * (c.eps / 100) * c.bv) : null;
@@ -171,10 +172,13 @@ const ROWS = [
   ['ROI on TP (years)', 'your TP ÷ EPS', (s, c) => c.eps < 0 ? RUGI : ok(c.tp) ? f(c.tp / (c.eps / 100), 1) : NA],
   ['g', 'P/E and intrinsic value'],
   ['Stock P/E', 'price ÷ EPS TTM', (s, c) => c.eps < 0 ? RUGI : f(c.pe, 1) + 'x'],
-  ['Industry P/E', 'Simply Wall St industry average; type to override', (s, c) => { const x = s.industry_pe || {};
-    const top = c.ipeU ? `<b>${f(c.ipe, 1)}x</b>${tag('U', 'Your input')}` : ok(x.v) ? `<b>${f(x.v, 1)}x</b>${tag(x.tier, x.src)}` : NA;
-    return `${top}<br><small class="na">${c.ipeU ? 'your input' : esc(x.name || 'no source yet')}${!c.ipeU && x.date ? ', ' + esc(x.date) : ''}</small><br>` + inp(s, 'ipe', c.u.ipe, 0.5, 'override'); }],
-  ['Tracked peers median P/E', 'cross-check: stocks on this board in the same sector', (s, c) => { const v = PEER[s.code]; return v ? `${f(v.m, 1)}x<br><small class="na">${v.n} peers</small>` : '<span class="na">no peer on board yet</span>'; }],
+  ['Industry P/E', 'Simply Wall St industry avg, else median of board peers in sector; type to override', (s, c) => { const x = s.industry_pe || {};
+    const P = PEER[s.code];
+    const top = c.ipeSrc === 'U' ? `<b>${f(c.ipe, 1)}x</b>${tag('U', 'Your input')}` : c.ipeSrc === 'B' ? `<b>${f(x.v, 1)}x</b>${tag(x.tier, x.src)}`
+      : c.ipeSrc === 'D' ? `<b>${f(c.ipe, 1)}x</b>${tag('D', 'Median P/E of ' + P.n + ' profitable stocks on this board in ' + s.sector)}` : NA;
+    const note = c.ipeSrc === 'U' ? 'your input' : c.ipeSrc === 'B' ? esc(x.name || '') + (x.date ? ', ' + esc(x.date) : '') : c.ipeSrc === 'D' ? `fallback: board peer median, ${P.n} stocks` : 'no source yet';
+    return `${top}<br><small class="na">${note}</small><br>` + inp(s, 'ipe', c.u.ipe, 0.5, 'override'); }],
+  ['Tracked peers median P/E', 'cross-check: stocks on this board in the same sector', (s, c) => { const v = PEER[s.code]; return v ? `${f(v.m, 1)}x<br><small class="na">${v.n} peers</small>` : '<span class="na">needs 2+ profitable peers</span>'; }],
   ['Stock P/E − industry P/E', 'minus (green) = cheaper than industry', (s, c) => ok(c.pe) && ok(c.ipe) ? `<span class="${c.pe <= c.ipe ? 'up' : 'dn'}">${c.pe - c.ipe >= 0 ? '+' : ''}${f(c.pe - c.ipe, 1)}x</span>` : NA],
   ['Intrinsic value', 'industry P/E × EPS', (s, c) => c.eps < 0 ? RUGI : rm(c.ivpe)],
   ['Diff in value', 'IV − current price', (s, c) => diff(c.ivpe, c.price)],
@@ -313,12 +317,13 @@ function viewStock(m, i) {
     .map(r => `<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td><td>${esc(r[2])}</td></tr>`).join('');
 }
 function render() {
-  S = D.stocks; C = S.map(ctx);
-  PEER = {};
+  S = D.stocks; PEER = {}; C = S.map(ctx);
   S.forEach((s, i) => {
-    const pes = S.map((t, j) => j !== i && t.sector === s.sector && mkt(t) === mkt(s) && ok(C[j].pe) ? C[j].pe : null).filter(ok).sort((a, b) => a - b);
-    if (pes.length) PEER[s.code] = {n: pes.length, m: pes.length % 2 ? pes[pes.length >> 1] : (pes[pes.length / 2 - 1] + pes[pes.length / 2]) / 2};
+    // peers: same market + sector, profitable, P/E 1–100 (drops data glitches)
+    const pes = S.map((t, j) => j !== i && t.sector === s.sector && mkt(t) === mkt(s) && C[j].pe >= 1 && C[j].pe <= 100 ? C[j].pe : null).filter(ok).sort((a, b) => a - b);
+    if (pes.length >= 2) PEER[s.code] = {n: pes.length, m: pes.length % 2 ? pes[pes.length >> 1] : (pes[pes.length / 2 - 1] + pes[pes.length / 2]) / 2};
   });
+  C = S.map(ctx);
   $('meta').textContent = `Data ${D.generated}${D.preview ? ' · preview: prices from press, scan not live yet' : ''}`;
   const hsh = location.hash.slice(1), [mid, code] = hsh.split(/-(.+)/);
   const m = MARKETS.find(x => x.id === mid), sec = code && code.startsWith('s-') ? code.slice(2) : null;
