@@ -1,0 +1,97 @@
+{
+ "quarters": [
+  {
+   "end": "2025-09-30",
+   "rev": 197.06,
+   "np": 36.16,
+   "tier": "A",
+   "src": "3Q25 comparative, filing via The Edge 29 Oct 2026"
+  },
+  {
+   "end": "2025-12-31",
+   "rev": 154.27,
+   "np": 24.68,
+   "tier": "B",
+   "src": "MarketScreener (S&P Capital IQ), 25 Feb 2026"
+  },
+  {
+   "end": "2026-03-31",
+   "rev": 167.76,
+   "np": 30.98,
+   "tier": "D",
+   "src": "1H26 minus 2Q26, Bernama via The Star 20 Jul 2026"
+  },
+  {
+   "end": "2026-06-30",
+   "rev": 226.02,
+   "np": 55.21,
+   "tier": "A",
+   "src": "Filing via Bernama/The Star, 20 Jul 2026"
+  },
+  {
+   "end": "2026-09-30",
+   "rev": 256.04,
+   "np": 66.84,
+   "tier": "A",
+   "src": "Filing via The Edge, 29 Oct 2026"
+  }
+ ],
+ "balance": {
+  "asof": "2026-09-30",
+  "shares": 899.4,
+  "naps": 1.28,
+  "cash": null,
+  "debt": null,
+  "tier": "B",
+  "src": "NAPS: i3investor T4Q. Shares derived: market cap RM6.17bn / RM6.86 (The Edge, 29 Oct 2026). Verify vs filing."
+ },
+ "annual": [
+  {
+   "fy": "FY24",
+   "rev": 463.46,
+   "np": 72.57,
+   "src": "MarketScreener (S&P Capital IQ)"
+  },
+  {
+   "fy": "FY25",
+   "rev": 625.0,
+   "np": 93.79,
+   "src": "MarketScreener (S&P Capital IQ), 25 Feb 2026"
+  }
+ ],
+ "dps_fy": null,
+ "dps_prev": null,
+ "naps_prev": null,
+ "price_ref": {
+  "price": 5.65,
+  "date": "2026-12-03",
+  "tier": "B",
+  "src": "i3investor overview, undated, page items to 3 Dec 2026"
+ },
+ "ratios": {
+  "current_ratio": null,
+  "gearing": null,
+  "capex_growth_5y": null,
+  "roi_5ya": null,
+  "div_yield_5y": null
+ },
+ "analyst_tp": [
+  {
+   "house": "Apex Research",
+   "tp": 7.04,
+   "call": "Hold",
+   "date": "2026-11-02",
+   "src": "Quoted in The Star, 2 Nov 2026"
+  }
+ ],
+ "flags": [
+  [
+   "Mi Material spin-off",
+   "Semiconductor materials unit planning Singapore IPO; value may shift from parent."
+  ],
+  [
+   "Share count unverified",
+   "899.4m derived from market cap; i3investor shows 886m. Check latest filing."
+  ]
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "quarters": [
+  {
+   "end": "2025-09-30",
+   "rev": 169.5,
+   "np": 18.73,
+   "tier": "A",
+   "src": "Q2 FY26 comparative, filing via The Edge 17 Nov 2026"
+  },
+  {
+   "end": "2025-12-31",
+   "rev": 181.23,
+   "np": 21.03,
+   "tier": "D",
+   "src": "FY26 minus 1H FY26 minus Q4 FY26"
+  },
+  {
+   "end": "2026-03-31",
+   "rev": 268.66,
+   "np": 24.18,
+   "tier": "A",
+   "src": "Q4 FY26 interim report (Solarvest PDF), May 2026"
+  },
+  {
+   "end": "2026-06-30",
+   "rev": 155.94,
+   "np": 19.02,
+   "tier": "A",
+   "src": "Filing via The Star, 19 Aug 2026"
+  },
+  {
+   "end": "2026-09-30",
+   "rev": 255.16,
+   "np": 25.25,
+   "tier": "A",
+   "src": "Filing via The Edge, 17 Nov 2026"
+  }
+ ],
+ "balance": {
+  "asof": "2026-03-31",
+  "shares": 956.36,
+  "naps": 0.87,
+  "cash": 424.9,
+  "debt": 411.85,
+  "tier": "A",
+  "src": "Q4 FY26 interim report. Sep 2026 balance sheet not yet sourced."
+ },
+ "annual": [
+  {
+   "fy": "FY25",
+   "rev": 536.82,
+   "np": 51.94,
+   "src": "Q4 FY26 interim report comparative"
+  },
+  {
+   "fy": "FY26",
+   "rev": 757.09,
+   "np": 79.81,
+   "src": "Q4 FY26 interim report"
+  }
+ ],
+ "dps_fy": 0.0,
+ "dps_prev": 0.0,
+ "naps_prev": {
+  "asof": "2025-03-31",
+  "naps": 0.49,
+  "tier": "A",
+  "src": "Q4 FY26 interim report comparative"
+ },
+ "price_ref": {
+  "price": 3.5,
+  "date": "2026-11-17",
+  "tier": "B",
+  "src": "The Edge, 17 Nov 2026 midday (not a close)"
+ },
+ "ratios": {
+  "current_ratio": {
+   "v": 2.74,
+   "asof": "2026-03-31",
+   "tier": "D",
+   "src": "Current assets 1,045.7 / current liabilities 381.5, Q4 FY26 report"
+  },
+  "gearing": {
+   "v": 0.49,
+   "asof": "2026-03-31",
+   "tier": "D",
+   "src": "Borrowings 411.8 / total equity 832.2, Q4 FY26 report"
+  },
+  "capex_growth_5y": null,
+  "roi_5ya": null,
+  "div_yield_5y": null
+ },
+ "analyst_tp": [],
+ "flags": [
+  [
+   "Share base growing",
+   "Shares 739m (Mar 2025) to 956m (Mar 2026) from placements/warrants. EPS dilutes."
+  ],
+  [
+   "Order book",
+   "Unbilled EPCC order book RM2.18bn (Sep 2026)."
+  ]
+ ]
+}

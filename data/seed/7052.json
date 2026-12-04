@@ -1,0 +1,186 @@
+{
+ "quarters": [
+  {
+   "end": "2024-12-31",
+   "rev": 525.6,
+   "np": 64.3,
+   "tier": "B",
+   "src": "KLSE Screener"
+  },
+  {
+   "end": "2025-03-31",
+   "rev": 626.81,
+   "np": 71.97,
+   "tier": "A",
+   "src": "Filing via The Edge, 26 May 2026 (comparative)"
+  },
+  {
+   "end": "2025-06-30",
+   "rev": 392.1,
+   "np": 7.0,
+   "tier": "B",
+   "src": "KLSE Screener"
+  },
+  {
+   "end": "2025-09-30",
+   "rev": 401.07,
+   "np": 20.38,
+   "tier": "B",
+   "src": "KLSE Screener"
+  },
+  {
+   "end": "2025-12-31",
+   "rev": 484.0,
+   "np": 41.3,
+   "tier": "A",
+   "src": "Filing via Reuters/MarketScreener, 26 Feb 2026"
+  },
+  {
+   "end": "2026-03-31",
+   "rev": 624.45,
+   "np": 60.54,
+   "tier": "A",
+   "src": "Filing via The Edge, 26 May 2026"
+  },
+  {
+   "end": "2026-06-30",
+   "rev": 365.94,
+   "np": -9.62,
+   "tier": "D",
+   "src": "FY26 NP 112.60m minus 9M NP 122.24m"
+  },
+  {
+   "end": "2026-09-30",
+   "rev": 394.11,
+   "np": 6.43,
+   "tier": "A",
+   "src": "Filing via press, 26 Nov 2026"
+  }
+ ],
+ "balance": {
+  "asof": "2026-09-30",
+  "shares": 986.86,
+  "naps": 1.21,
+  "cash": 778.4,
+  "debt": 0,
+  "tier": "A",
+  "src": "Q1 FY27 filing via press; cash via CIMB note"
+ },
+ "annual": [
+  {
+   "fy": "FY17",
+   "rev": 1570.9,
+   "np": 157.39,
+   "src": "KLSE Screener"
+  },
+  {
+   "fy": "FY18",
+   "rev": 1678.79,
+   "np": 178.26,
+   "src": "KLSE Screener"
+  },
+  {
+   "fy": "FY19",
+   "rev": 1783.02,
+   "np": 160.26,
+   "src": "KLSE Screener"
+  },
+  {
+   "fy": "FY20",
+   "rev": 1354.68,
+   "np": 75.17,
+   "src": "KLSE Screener"
+  },
+  {
+   "fy": "FY21",
+   "rev": 1029.39,
+   "np": 54.05,
+   "src": "KLSE Screener"
+  },
+  {
+   "fy": "FY22",
+   "rev": 1319.1,
+   "np": 154.1,
+   "src": "KLSE Screener"
+  },
+  {
+   "fy": "FY23",
+   "rev": 1822.13,
+   "np": 222.69,
+   "src": "KLSE Screener"
+  },
+  {
+   "fy": "FY24",
+   "rev": 1918.85,
+   "np": 146.6,
+   "src": "KLSE Screener"
+  },
+  {
+   "fy": "FY25",
+   "rev": 1937.68,
+   "np": 154.79,
+   "src": "KLSE Screener"
+  },
+  {
+   "fy": "FY26",
+   "rev": 1875.45,
+   "np": 112.6,
+   "src": "Sum of 4 quarters / i3investor"
+  }
+ ],
+ "dps_fy": 9.2,
+ "flags": [
+  [
+   "Earnings falling",
+   "Q4 FY26 loss, Q1 FY27 NP -68% YoY. IV depends on EPS recovering."
+  ],
+  [
+   "Bonus 1:2, Dec 2024",
+   "All EPS rebased to 986.86m shares."
+  ],
+  [
+   "MACC freeze Apr-Jul 2026",
+   "Bank accounts frozen in probe on external parties; unfrozen Jul 2026."
+  ],
+  [
+   "Core vs reported",
+   "Q1 FY27 core NP RM6.0m vs reported RM6.43m. Dashboard uses reported."
+  ]
+ ],
+ "price_ref": {
+  "price": 1.14,
+  "date": "2026-11-26",
+  "tier": "B",
+  "src": "The Edge, 26 Nov 2026 close"
+ },
+ "dps_prev": null,
+ "naps_prev": null,
+ "ratios": {
+  "current_ratio": null,
+  "gearing": {
+   "v": 0.0,
+   "asof": "2026-09-30",
+   "tier": "A",
+   "src": "Zero borrowings, Q1 FY27 filing via press"
+  },
+  "capex_growth_5y": null,
+  "roi_5ya": null,
+  "div_yield_5y": null
+ },
+ "analyst_tp": [
+  {
+   "house": "TA Research",
+   "tp": 1.07,
+   "call": "Sell",
+   "date": "2026-11-27",
+   "src": "i3investor research page, TA Research 27 Nov 2026"
+  },
+  {
+   "house": "CIMB Securities",
+   "tp": 1.6,
+   "call": "Buy",
+   "date": "2026-11-27",
+   "src": "Quoted in The Edge, 27 Nov 2026"
+  }
+ ]
+}

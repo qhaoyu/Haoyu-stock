@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stock Valuation Board</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: newspaper graphics desk, plain and exact; numbers first.
+   IDEA: the user's 2020 spreadsheet turned sideways: one column per stock, rows grouped as the sheet's column groups.
+   PICTURE: value-vs-price strip per stock on top, then the board itself.
+   COLOUR and TYPE: deep green band, white, lime-white, coral for loss/trouble; Inter Tight + Inter.
+   LAYOUT: finding across the top, value strip, the board, fixes and sources at the foot. */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1513);--ink:light-dark(#14201c,#e7efe9);--mut:light-dark(#5b6b65,#9db0a8);--line:light-dark(#e2e8e5,#26322e);--band:#00463c;--lime:#e6f5c8;--coral:#ff6f59;--up:light-dark(#0b7a4b,#7fdcaa);--dn:light-dark(#c2412d,#ff8a76);--soft:light-dark(#f3f7f4,#17201d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Inter Tight",Inter,sans-serif;line-height:1.05;text-wrap:balance;margin:0}
+h1{font-size:clamp(28px,4vw,44px)}h2{font-size:22px;margin:0 0 12px}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}
+.top{background:var(--band);color:#fff}
+.top .meta{color:var(--lime);font-size:14px;margin-bottom:10px}
+.top p{max-width:70ch;color:#d5e6df;margin:12px 0 0}
+.strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:26px}
+.sc{background:rgba(255,255,255,.07);border-radius:10px;padding:14px 16px}
+.sc b{font-family:"Inter Tight";font-size:20px}.sc .s{font-size:13px;color:#cfe2da}
+.bar{position:relative;height:26px;margin:12px 0 4px;background:rgba(255,255,255,.08);border-radius:4px}
+.bar i{position:absolute;top:0;bottom:0;width:4px;border-radius:2px;margin-left:-2px}
+.bar .px{background:#fff}.bar .iv{background:var(--lime)}.bar .tp{background:var(--coral)}
+.leg{font-size:13px;color:#cfe2da;margin-top:18px}
+.leg i{display:inline-block;width:10px;height:10px;border-radius:2px;margin:0 4px 0 12px;vertical-align:-1px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:14px}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap;vertical-align:top}
+th:first-child,td:first-child{text-align:left;white-space:normal;min-width:200px;position:sticky;left:0;background:var(--bg);z-index:1}
+thead th{font-family:"Inter Tight";font-size:16px;border-bottom:2px solid var(--ink)}
+thead th small{display:block;font:400 12px Inter;color:var(--mut)}
+tr.g td{background:var(--soft);font-weight:600;font-size:13px;padding-top:14px}
+td.l small{color:var(--mut);font-size:12px;display:block}
+td small{font-size:12px}
+.t{font-size:10px;color:var(--mut);margin-left:3px;vertical-align:super;cursor:help}
+.up{color:var(--up)}.dn{color:var(--dn)}.na{color:var(--mut)}
+.buy{background:var(--coral);color:#1a0f0c;padding:1px 6px;border-radius:4px;font-weight:600}
+.near{outline:2px solid var(--coral);outline-offset:1px;border-radius:3px;padding:0 3px}
+input{font:16px Inter;width:88px;padding:6px 8px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);text-align:right;min-height:40px}
+input:focus-visible{outline:2px solid var(--coral)}
+.note{font-size:14px;color:var(--mut);max-width:80ch}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
+.cols h3{font:600 16px "Inter Tight";margin:0 0 6px}
+.cols ul{margin:0;padding-left:18px;font-size:14px}.cols li{margin:4px 0}
+details{margin-top:16px;font-size:14px}summary{cursor:pointer;font-weight:600;padding:8px 0}
+#trail td,#trail th{white-space:normal;text-align:left}
+@media(max-width:600px){table{font-size:13px}th:first-child,td:first-child{min-width:140px}}
+</style>
+</head>
+<body>
+<header class="band top">
+  <div class="meta" id="meta">Loading…</div>
+  <h1 id="finding">Stock valuation board</h1>
+  <p id="sub"></p>
+  <div class="strip" id="strip"></div>
+  <div class="leg">Bar runs 0 to 2× price, price in the middle. <i style="background:#fff"></i>price <i style="background:var(--lime)"></i>IV fixed 15 <i style="background:var(--coral)"></i>your TP</div>
+</header>
+
+<main>
+<section class="band">
+  <h2>Your sheet, one column per stock</h2>
+  <p class="note">Same groups and formulas as the 2020 sheet; sheet column letters shown under each measure. Type price, industry P/E and your TP in the boxes: everything recalculates and stays saved in this browser. Small letter after a number is its source tier; hover it for the source.</p>
+  <div class="scroll"><table id="board"></table></div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="cols">
+    <div><h3>Fixes to the original formulas</h3><ul id="fixes"></ul></div>
+    <div><h3>Flags</h3><ul id="flags"></ul></div>
+  </div>
+  <details><summary>Source trail, every figure</summary><div class="scroll"><table id="trail"></table></div></details>
+  <p class="note">Tier A = Bursa filing, or press directly quoting it · B = aggregator or analyst note · D = derived by calculation · Y = Yahoo auto-scan, unverified · U = your input. Not investment advice.</p>
+</section>
+</main>
+
+<script>
+{
+const PREVIEW = /*PREVIEW*/null/*END*/;
+const $ = id => document.getElementById(id);
+const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ok = v => v != null && isFinite(v);
+const f = (v, d = 2) => ok(v) ? v.toFixed(d) : '—';
+const rm = v => ok(v) ? 'RM ' + v.toFixed(2) : '<span class="na">—</span>';
+const NA = '<span class="na">—</span>';
+const sg = (v, d = 1, suf = '%') => ok(v) ? `<span class="${v >= 0 ? 'up' : 'dn'}">${v >= 0 ? '+' : ''}${v.toFixed(d)}${suf}</span>` : NA;
+// sheet growth formula: IF(old<0, -((new-old)/old)*100, ((new-old)/old)*100)
+const grow = (n, o) => ok(n) && ok(o) && o !== 0 ? (o < 0 ? -1 : 1) * (n - o) / o * 100 : null;
+const tag = (t, src) => t ? `<span class="t" title="${esc(src)}">${esc(t)}</span>` : '';
+const store = (() => { try { return JSON.parse(localStorage.getItem('svb') || '{}'); } catch { return {}; } })();
+const save = () => { try { localStorage.setItem('svb', JSON.stringify(store)); } catch {} };
+const RUGI = '<span class="dn">RUGI</span>';
+
+let D;
+function ctx(s) {
+  const u = store[s.code] || {};
+  const q4 = s.quarters.slice(-4), sh = s.balance.shares;
+  const ttm = q4.reduce((a, q) => a + q.np, 0);
+  const qt = q4.some(q => q.tier === 'Y') ? 'Y' : q4.some(q => q.tier === 'B') ? 'B' : 'D';
+  const ann = s.annual || [], last = ann[ann.length - 1];
+  const price = ok(u.price) ? u.price : s.price;
+  const c = {u, sh, ttm, qt, ann, last, price,
+    pt: ok(u.price) ? 'U' : (s.price_tier || 'B'),
+    psrc: ok(u.price) ? 'Your input' : (s.price_src || 'Yahoo daily close'),
+    eps: ttm / sh * 100,
+    epsFY: last ? last.np / sh * 100 : null,
+    epsN: ann.length >= 5 ? ann.reduce((a, r) => a + r.np, 0) / ann.length / sh * 100 : null,
+    bv: s.balance.naps, ipe: u.ipe, tp: u.tp};
+  c.pe = c.eps > 0 ? price / (c.eps / 100) : null;
+  c.g15 = c.eps > 0 && c.bv > 0 ? Math.sqrt(15 * 1.5 * (c.eps / 100) * c.bv) : null;
+  c.gpe = c.eps > 0 && c.bv > 0 && ok(c.ipe) ? Math.sqrt(c.ipe * 1.5 * (c.eps / 100) * c.bv) : null;
+  c.ivpe = ok(c.ipe) && c.eps > 0 ? c.ipe * c.eps / 100 : null;
+  c.gN = c.epsN > 0 && c.bv > 0 ? Math.sqrt(15 * 1.5 * (c.epsN / 100) * c.bv) : null;
+  return c;
+}
+const diff = (iv, p) => ok(iv) ? `${sg(iv - p, 2, '')}<br><small>${sg((iv - p) / p * 100)}</small>` : NA;
+// sheet BP: IF((price-TP)<0,"BUY",((price-TP)/price)*100); outline when within 8% (your PADINI note)
+const tpd = (p, tp) => !ok(tp) ? NA : p - tp < 0 ? '<span class="buy">BUY</span>'
+  : `<span class="${(p - tp) / p * 100 <= 8 ? 'near' : ''}">${f((p - tp) / p * 100, 1)}%</span>`;
+const inp = (s, k, v, step, ph) => `<input type="number" inputmode="decimal" step="${step}" data-c="${esc(s.code)}" data-k="${k}" value="${ok(v) ? v : ''}" placeholder="${ph}" aria-label="${k} ${esc(s.short)}">`;
+const rat = r => r ? f(r.v) + tag(r.tier, r.src + ' (as of ' + r.asof + ')') + `<br><small class="na">${esc(r.asof)}</small>` : NA;
+
+const ROWS = [
+  ['g', 'Basic earnings per share'],
+  ['EPS TTM (sen)', 'AB · last 4 quarters ÷ current shares', (s, c) => f(c.eps) + tag(c.qt, 'Sum of last 4 quarters net profit ' + f(c.ttm) + 'm ÷ ' + f(c.sh, 1) + 'm shares')],
+  ['EPS last FY (sen)', 'AA · rebased to current shares', (s, c) => c.last ? f(c.epsFY) + tag('D', c.last.fy + ' net profit ' + c.last.np + 'm ÷ current shares') + `<br><small class="na">${esc(c.last.fy)}</small>` : NA],
+  ['EPS change, TTM vs last FY', 'AC', (s, c) => sg(grow(c.eps, c.epsFY))],
+  ['Normalised EPS (sen)', 'new · average of annual profits, needs 5+ yrs', (s, c) => c.epsN != null ? f(c.epsN) + `<br><small class="na">${c.ann.length}-yr avg</small>` : NA],
+  ['ROI (years to earn back)', 'AD · price ÷ EPS', (s, c) => c.eps < 0 ? RUGI : f(c.price / (c.eps / 100), 1)],
+  ['ROI on TP (years)', 'AE · your TP ÷ EPS', (s, c) => c.eps < 0 ? RUGI : ok(c.tp) ? f(c.tp / (c.eps / 100), 1) : NA],
+  ['g', 'P/E and intrinsic value'],
+  ['Stock P/E', 'AF · price ÷ EPS TTM', (s, c) => c.eps < 0 ? RUGI : f(c.pe, 1) + 'x'],
+  ['Industry P/E', 'AG · your input, no verified source', (s, c) => inp(s, 'ipe', c.ipe, 0.5, 'enter')],
+  ['Stock P/E − industry P/E', 'new · plus = dearer than industry', (s, c) => ok(c.pe) && ok(c.ipe) ? sg(c.pe - c.ipe, 1, 'x') : NA],
+  ['Intrinsic value', 'AH · industry P/E × EPS (fixed)', (s, c) => c.eps < 0 ? RUGI : rm(c.ivpe)],
+  ['Diff in value', 'AI · IV − current price', (s, c) => diff(c.ivpe, c.price)],
+  ['IV fixed 15', 'AJ · √(15 × 1.5 × EPS × book value)', (s, c) => c.eps < 0 ? RUGI : rm(c.g15)],
+  ['IV follow P/E', 'AK · √(industry P/E × 1.5 × EPS × BV) (fixed)', (s, c) => c.eps < 0 ? RUGI : rm(c.gpe)],
+  ['Book value / share', 'AL', (s, c) => rm(c.bv) + tag(s.balance.tier, s.balance.src + ' (as of ' + s.balance.asof + ')')],
+  ['Diff in value, fixed 15', 'AM · IV fixed 15 − current price', (s, c) => diff(c.g15, c.price)],
+  ['Diff in value, follow P/E', 'AN · IV follow P/E − current price', (s, c) => diff(c.gpe, c.price)],
+  ['IV fixed 15 on normalised EPS', 'new · smooths one bad or good year', (s, c) => c.epsN < 0 ? RUGI : ok(c.gN) ? `${rm(c.gN)}<br><small>${sg((c.gN - c.price) / c.price * 100)}</small>` : NA],
+  ['g', 'Quote'],
+  ['Current price', 'AO · type to override', (s, c) => `<b>${rm(c.price)}</b>${tag(c.pt, c.psrc)}<br><small class="na">${ok(c.u.price) ? 'your input' : esc(s.price_date)}</small><br>` + inp(s, 'price', c.u.price, 0.01, 'override')],
+  ['3 months ago', 'AP', (s, c) => rm(s.p3m)],
+  ['6 months ago', 'AQ', (s, c) => rm(s.p6m)],
+  ['Drop from 6M', 'AR · (6M − now) ÷ 6M', (s, c) => ok(s.p6m) ? f((s.p6m - c.price) / s.p6m * 100, 1) + '%' : NA],
+  ['1 year ago', 'AS', (s, c) => rm(s.p1y)],
+  ['Drop from 1Y', 'AT · (1Y − now) ÷ 1Y (fixed)', (s, c) => ok(s.p1y) ? f((s.p1y - c.price) / s.p1y * 100, 1) + '%' : NA],
+  ['g', 'Net assets per share'],
+  ['NAPS latest', 'AU–AY', (s, c) => rm(c.bv) + `<br><small class="na">${esc(s.balance.asof)}</small>`],
+  ['NAPS earlier', 'AU–AY', (s, c) => s.naps_prev ? rm(s.naps_prev.naps) + tag(s.naps_prev.tier, s.naps_prev.src) + `<br><small class="na">${esc(s.naps_prev.asof)}</small>` : NA],
+  ['Increment', 'AW / AZ', (s, c) => s.naps_prev ? sg(grow(c.bv, s.naps_prev.naps)) : NA],
+  ['g', 'Additional, columns BA–BN'],
+  ['Return TTM', 'BA · ROE stand-in: TTM profit ÷ equity', (s, c) => sg(c.ttm / (c.bv * c.sh) * 100)],
+  ['Return 5-yr average', 'BB · needs 5 yrs of equity', () => NA],
+  ['5-yr capital spending growth', 'BC · needs cash-flow capex', () => NA],
+  ['5-yr sales growth, per year', 'BD · CAGR, needs 6 yrs', (s, c) => { const a = c.ann; if (a.length < 6) return NA; const o = a[a.length - 6], n = a[a.length - 1]; return sg((Math.pow(n.rev / o.rev, 1 / 5) - 1) * 100) + tag('D', 'Revenue CAGR ' + o.fy + '–' + n.fy); }],
+  ['Dividend yield', 'BE · last FY DPS ÷ price', (s, c) => ok(s.dps_fy) ? f(s.dps_fy / c.price, 1) + '%' + tag('A', s.dps_fy + ' sen DPS last FY') : NA],
+  ['Dividend yield 5-yr avg', 'BF', () => NA],
+  ['Dividend growth', 'BG · last FY DPS vs year before', (s, c) => ok(s.dps_fy) && s.dps_prev > 0 ? sg(grow(s.dps_fy, s.dps_prev)) : NA],
+  ['Payout ratio', 'BH · DPS ÷ last FY EPS', (s, c) => c.epsFY < 0 ? RUGI : ok(s.dps_fy) && c.epsFY > 0 ? f(s.dps_fy / c.epsFY * 100, 0) + '%' : NA],
+  ['Current ratio', 'BI–BK · current assets ÷ current liabilities', (s, c) => rat(s.ratios && s.ratios.current_ratio)],
+  ['Gearing (x)', 'BL–BN · borrowings ÷ equity', (s, c) => rat(s.ratios && s.ratios.gearing)],
+  ['g', 'Target price'],
+  ['Your TP', 'BO · your buy price', (s, c) => inp(s, 'tp', c.tp, 0.01, 'enter')],
+  ['% Diff', 'BP · BUY if price < TP, else (price − TP) ÷ price; outline = within 8%', (s, c) => tpd(c.price, c.tp)],
+  ['Analyst TP', 'reference only, % diff same formula', (s, c) => (s.analyst_tp || []).map(a => `${rm(a.tp)}${tag('B', a.src)} ${tpd(c.price, a.tp)}<br><small class="na">${esc(a.house)}, ${esc(a.call)}, ${esc(a.date)}</small>`).join('<br>') || '<span class="na">none found</span>'],
+];
+
+function render() {
+  const S = D.stocks, C = S.map(ctx);
+  $('meta').textContent = `${S.length} Bursa stocks · data ${D.generated}${D.preview ? ' · preview: prices from press, scan not live yet' : ''}`;
+  const under = S.filter((s, i) => ok(C[i].g15) && C[i].g15 > C[i].price).map(s => s.short);
+  const loss = S.filter((s, i) => C[i].eps < 0).map(s => s.short);
+  $('finding').textContent = (under.length ? `${under.join(', ')} trades below its fixed-15 value` : 'No stock trades below its fixed-15 value')
+    + (loss.length ? `; ${loss.join(', ')} is loss-making` : '');
+  $('sub').textContent = 'IV fixed 15 is your Graham-number formula. A price far above it means the market is paying for growth, not for today’s earnings and book value.';
+  $('strip').innerHTML = S.map((s, i) => {
+    const c = C[i], mx = c.price * 2, pos = v => Math.max(1, Math.min(99, v / mx * 100));
+    const iv = c.eps < 0 ? 'RUGI' : rm(c.g15);
+    return `<div class="sc"><b>${esc(s.short)}</b> <span class="s">${esc(s.code)}</span>
+      <div class="s">Price ${rm(c.price)} · IV15 ${iv}${ok(c.g15) ? ' (' + (c.g15 >= c.price ? '+' : '') + f((c.g15 - c.price) / c.price * 100, 0) + '%)' : ''}</div>
+      <div class="bar"><i class="px" style="left:50%"></i>${ok(c.g15) ? `<i class="iv" style="left:${pos(c.g15)}%"></i>` : ''}${ok(c.tp) ? `<i class="tp" style="left:${pos(c.tp)}%"></i>` : ''}</div>
+      <div class="s">TP ${ok(c.tp) ? rm(c.tp) + ' · ' + tpd(c.price, c.tp) : 'not set'}</div></div>`;
+  }).join('');
+  let h = '<thead><tr><th>Measure<small>sheet column · formula</small></th>' + S.map(s => `<th>${esc(s.short)}<small>${esc(s.code)} · ${esc(s.sector)}</small></th>`).join('') + '</tr></thead><tbody>';
+  for (const r of ROWS) {
+    if (r[0] === 'g') { h += `<tr class="g"><td colspan="${S.length + 1}">${esc(r[1])}</td></tr>`; continue; }
+    h += `<tr><td class="l">${esc(r[0])}<small>${esc(r[1])}</small></td>` + S.map((s, i) => `<td>${r[2](s, C[i])}</td>`).join('') + '</tr>';
+  }
+  $('board').innerHTML = h + '</tbody>';
+  $('flags').innerHTML = S.flatMap(s => (s.flags || []).map(x => `<li><b>${esc(s.short)}: ${esc(x[0])}.</b> ${esc(x[1])}</li>`)).join('');
+  $('trail').innerHTML = '<tr><th>Figure</th><th>Tier</th><th>Source</th></tr>' + S.flatMap(s =>
+    s.quarters.map(q => [`${s.short} quarter to ${q.end}: revenue ${q.rev}m, net profit ${q.np}m`, q.tier, q.src])
+      .concat([[`${s.short} balance ${s.balance.asof}: ${s.balance.shares}m shares, NAPS RM${s.balance.naps}`, s.balance.tier, s.balance.src],
+               [`${s.short} price RM${s.price} (${s.price_date})`, s.price_tier || 'B', s.price_src || 'Yahoo daily close']])
+      .concat((s.annual || []).map(a => [`${s.short} ${a.fy}: revenue ${a.rev}m, net profit ${a.np}m`, a.tier || 'B', a.src]))
+      .concat((s.analyst_tp || []).map(a => [`${s.short} analyst TP RM${a.tp} (${a.house}, ${a.call})`, 'B', a.src])))
+    .map(r => `<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td><td>${esc(r[2])}</td></tr>`).join('');
+}
+
+$('fixes').innerHTML = [
+  'Intrinsic value (AH) used the stock’s own P/E × EPS, which always equals the price. Now industry P/E × EPS.',
+  'IV follow P/E (AK) used stock P/E, same circle. Now industry P/E.',
+  '1Y price drop (AT) divided by the 6-month price. Now divides by the 1-year price.',
+  'PADINI tab’s diff in value subtracted the Sept 2019 price. All diffs now use current price.',
+  'Old EPS figures were pre-bonus. All EPS now rebased to the current share count.',
+  'Added normalised EPS (average of years on file) and IV fixed 15 on it, so one bad quarter does not swing the value.',
+  'IV fixed 15 kept exactly: √(15 × 1.5 × EPS × book value).'
+].map(x => `<li>${esc(x)}</li>`).join('');
+
+document.addEventListener('change', e => {
+  const t = e.target; if (!t.dataset || !t.dataset.k) return;
+  const v = parseFloat(t.value), st = store[t.dataset.c] ||= {};
+  if (ok(v) && v > 0) st[t.dataset.k] = v; else delete st[t.dataset.k];
+  save(); render();
+});
+
+const go = d => { D = d; render(); };
+fetch('data.json?' + Date.now()).then(r => { if (!r.ok) throw 0; return r.json(); }).then(go)
+  .catch(() => PREVIEW ? go(PREVIEW) : ($('meta').textContent = 'No data.json yet. Run the daily scan.'));
+}
+</script>
+</body>
+</html>

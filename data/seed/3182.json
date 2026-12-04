@@ -1,0 +1,108 @@
+{
+ "quarters": [
+  {
+   "end": "2025-09-30",
+   "rev": 7480.0,
+   "np": 30.3,
+   "tier": "A",
+   "src": "3Q25 comparative, filing via The Edge/The Star, 26-27 Nov 2026"
+  },
+  {
+   "end": "2025-12-31",
+   "rev": 6941.39,
+   "np": -289.97,
+   "tier": "A",
+   "src": "4Q25 quarterly report (Genting press release PDF), 26 Feb 2026"
+  },
+  {
+   "end": "2026-03-31",
+   "rev": 6664.6,
+   "np": 101.1,
+   "tier": "D",
+   "src": "1H26 minus 2Q26, 2Q26 quarterly report"
+  },
+  {
+   "end": "2026-06-30",
+   "rev": 7746.1,
+   "np": -27.1,
+   "tier": "A",
+   "src": "2Q26 quarterly report (Genting press release PDF), Aug 2026"
+  },
+  {
+   "end": "2026-09-30",
+   "rev": 8020.0,
+   "np": -161.4,
+   "tier": "A",
+   "src": "3Q26 filing via The Edge/The Star, 26-27 Nov 2026"
+  }
+ ],
+ "balance": {
+  "asof": "2026-06-30",
+  "shares": 3850.6,
+  "naps": 7.62,
+  "cash": 17642.7,
+  "debt": 45251.5,
+  "tier": "A",
+  "src": "2Q26 quarterly report: NAPS RM7.62; shares = weighted avg 3,850.6m (note 13b)"
+ },
+ "annual": [
+  {
+   "fy": "FY24",
+   "rev": 27717.02,
+   "np": 882.95,
+   "src": "FY25 4Q report comparative"
+  },
+  {
+   "fy": "FY25",
+   "rev": 27711.93,
+   "np": -11.56,
+   "src": "4Q25 quarterly report, 26 Feb 2026"
+  }
+ ],
+ "dps_fy": 5.0,
+ "dps_prev": 11.0,
+ "naps_prev": {
+  "asof": "2025-12-31",
+  "naps": 7.71,
+  "tier": "A",
+  "src": "4Q25 quarterly report"
+ },
+ "price_ref": {
+  "price": 1.35,
+  "date": "2026-11-26",
+  "tier": "B",
+  "src": "The Edge, 26 Nov 2026 close"
+ },
+ "ratios": {
+  "current_ratio": {
+   "v": 1.37,
+   "asof": "2026-06-30",
+   "tier": "D",
+   "src": "Current assets 24,255.8 / current liabilities 17,700.7, 2Q26 report"
+  },
+  "gearing": {
+   "v": 0.97,
+   "asof": "2026-06-30",
+   "tier": "D",
+   "src": "Borrowings 45,251.5 / total equity 46,477.9, 2Q26 report"
+  },
+  "capex_growth_5y": null,
+  "roi_5ya": null,
+  "div_yield_5y": null
+ },
+ "analyst_tp": [],
+ "flags": [
+  [
+   "Rights issue pending",
+   "Proposed RM1.25bn renounceable rights issue (announced Oct 2026, The Star 13 Oct 2026). Share count will rise; EPS and NAPS per share will dilute once done."
+  ],
+  [
+   "Loss-making TTM",
+   "4Q25, 2Q26 and 3Q26 losses. EPS-based values show RUGI, as in the original sheet."
+  ],
+  [
+   "Takeover of GENM failed",
+   "Genting fell short of 75% of Genting Malaysia; GENM stays listed (The Edge)."
+  ]
+ ]
+}

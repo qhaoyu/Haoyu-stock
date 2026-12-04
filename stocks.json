@@ -1,0 +1,46 @@
+[
+ {
+  "code": "7052",
+  "yahoo": "7052.KL",
+  "name": "Padini Holdings Bhd",
+  "short": "PADINI",
+  "sector": "Retail",
+  "fye": "30 Jun",
+  "fye_month": 6,
+  "fixed_pe": 15,
+  "peer_pe": null
+ },
+ {
+  "code": "3182",
+  "yahoo": "3182.KL",
+  "name": "Genting Bhd",
+  "short": "GENTING",
+  "sector": "Casino & leisure",
+  "fye": "31 Dec",
+  "fye_month": 12,
+  "fixed_pe": 15,
+  "peer_pe": null
+ },
+ {
+  "code": "5286",
+  "yahoo": "5286.KL",
+  "name": "Mi Technovation Bhd",
+  "short": "MI",
+  "sector": "Semiconductor",
+  "fye": "31 Dec",
+  "fye_month": 12,
+  "fixed_pe": 15,
+  "peer_pe": null
+ },
+ {
+  "code": "0215",
+  "yahoo": "0215.KL",
+  "name": "Solarvest Holdings Bhd",
+  "short": "SLVEST",
+  "sector": "Solar",
+  "fye": "31 Mar",
+  "fye_month": 3,
+  "fixed_pe": 15,
+  "peer_pe": null
+ }
+]
