@@ -50,7 +50,8 @@ def scan(cfg, seed):
         raise RuntimeError("no price data")
     last_year = hist[hist.index >= hist.index[-1] - pd.Timedelta(days=365)]
 
-    quarters = {q["end"]: dict(q) for q in seed["quarters"]}
+    unverified = seed.get("unverified", False)
+    quarters = {q["end"]: dict(q) for q in seed.get("quarters", [])}
     try:
         qi = t.quarterly_income_stmt
         for col in qi.columns:
@@ -70,13 +71,14 @@ def scan(cfg, seed):
                     "end": end, "rev": round(rev, 2), "np": round(npat, 2),
                     "tier": "Y", "src": "Yahoo auto-scan",
                 }
-                alerts.append(f"New quarter {end} found by auto-scan. Verify against Bursa filing, then add to seed.")
+                if not unverified:
+                    alerts.append(f"New quarter {end} found by auto-scan. Verify against the filing, then add to seed.")
     except Exception as e:
         alerts.append(f"Statement scan failed: {e}")
 
     qs = sorted(quarters.values(), key=lambda q: q["end"])
 
-    bs = dict(seed["balance"])
+    bs = dict(seed.get("balance") or {"asof": ""})
     try:
         qb = t.quarterly_balance_sheet
         col = qb.columns[0]
@@ -94,11 +96,30 @@ def scan(cfg, seed):
                     "cash": cash / 1e6, "debt": max(debt - lease, 0) / 1e6,
                     "tier": "Y", "src": "Yahoo auto-scan",
                 }
-                alerts.append(f"Balance sheet updated to {asof} by auto-scan. Verify against filing.")
+                if not unverified:
+                    alerts.append(f"Balance sheet updated to {asof} by auto-scan. Verify against filing.")
     except Exception as e:
         alerts.append(f"Balance sheet scan failed: {e}")
 
-    annual = {a["fy"]: a for a in seed["annual"]}
+    if "shares" not in bs:
+        raise RuntimeError("no balance sheet in seed or Yahoo")
+
+    annual = {a["fy"]: a for a in seed.get("annual", [])}
+    if unverified:
+        try:
+            ai = t.income_stmt
+            for col in ai.columns:
+                end = col.strftime("%Y-%m-%d")
+                rev = num(ai, ["Total Revenue", "Operating Revenue"], col)
+                npat = num(ai, ["Net Income Common Stockholders", "Net Income"], col)
+                fy = fy_label(end, cfg["fye_month"])
+                if rev is not None and npat is not None and fy not in annual:
+                    annual[fy] = {"fy": fy, "rev": round(rev / 1e6, 2), "np": round(npat / 1e6, 2),
+                                  "tier": "Y", "src": "Yahoo auto-scan (annual)"}
+        except Exception as e:
+            alerts.append(f"Annual statement scan failed: {e}")
+        alerts.append("All figures from Yahoo auto-scan (tier Y), not yet checked against filings. "
+                      f"Ask Claude to verify {cfg.get('short', cfg['code'])} to move them to tier A.")
     by_fy = {}
     for q in qs:
         by_fy.setdefault(fy_label(q["end"], cfg["fye_month"]), []).append(q)
@@ -108,6 +129,7 @@ def scan(cfg, seed):
                 "fy": fy,
                 "rev": round(sum(q["rev"] for q in lst), 2),
                 "np": round(sum(q["np"] for q in lst), 2),
+                "tier": "D" if all(q["tier"] != "Y" for q in lst) else "Y",
                 "src": "Sum of 4 quarters",
             }
 
@@ -151,6 +173,7 @@ def scan(cfg, seed):
         "analyst_tp": seed.get("analyst_tp", []),
         "industry_pe": seed.get("industry_pe"),
         "flags": seed.get("flags", []),
+        "unverified": unverified,
         "metrics": metrics,
         "alerts": alerts,
     }
@@ -181,7 +204,7 @@ def validate(s, prev, seed_shares):
         if not 85 <= gap <= 97:
             warn.append(f"Quarter gap {a['end']} -> {b['end']} ({gap} days). Missing or mislabelled quarter.")
 
-    if abs(s["balance"]["shares"] / seed_shares - 1) > 0.01:
+    if seed_shares and abs(s["balance"]["shares"] / seed_shares - 1) > 0.01:
         warn.append("Share count changed >1%. Bonus/split/placement? Rebase history before trusting EPS.")
 
     s["provisional"] = any(q["tier"] == "Y" for q in qs[-4:])
@@ -205,7 +228,7 @@ def main():
         seed = json.loads((ROOT / "data" / "seed" / f"{c['code']}.json").read_text())
         try:
             s = scan(c, seed)
-            out["stocks"].append(validate(s, prev_by.get(c["code"]), seed["balance"]["shares"]))
+            out["stocks"].append(validate(s, prev_by.get(c["code"]), (seed.get("balance") or {}).get("shares")))
         except Exception as e:
             CRITICAL.append(f"{c['code']}: scan failed: {e}")
             old = prev_by.get(c["code"])

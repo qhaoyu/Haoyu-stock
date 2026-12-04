@@ -1,0 +1,17 @@
+{
+ "unverified": true,
+ "quarters": [],
+ "balance": null,
+ "annual": [],
+ "dps_fy": null,
+ "dps_prev": null,
+ "ratios": {},
+ "analyst_tp": [],
+ "industry_pe": null,
+ "flags": [
+  [
+   "Unverified (tier Y)",
+   "Added to watchlist 4 Dec 2026. Quarters, balance sheet and annual figures come from Yahoo auto-scan until checked against the Bursa quarterly report."
+  ]
+ ]
+}
