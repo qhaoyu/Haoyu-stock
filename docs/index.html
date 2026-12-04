@@ -66,7 +66,7 @@ details{margin-top:16px;font-size:14px}summary{cursor:pointer;font-weight:600;pa
 <main>
 <section class="band">
   <h2>Your sheet, one column per stock</h2>
-  <p class="note">Same groups and formulas as the 2020 sheet; sheet column letters shown under each measure. Type price, industry P/E and your TP in the boxes: everything recalculates and stays saved in this browser. Small letter after a number is its source tier; hover it for the source.</p>
+  <p class="note">Same groups and formulas as your 2020 sheet; formula shown under each measure. Type price, industry P/E and your TP in the boxes: everything recalculates and stays saved in this browser. Small letter after a number is its source tier; hover it for the source.</p>
   <div class="scroll"><table id="board"></table></div>
 </section>
 
@@ -128,49 +128,49 @@ const rat = r => r ? f(r.v) + tag(r.tier, r.src + ' (as of ' + r.asof + ')') + `
 
 const ROWS = [
   ['g', 'Basic earnings per share'],
-  ['EPS TTM (sen)', 'AB · last 4 quarters ÷ current shares', (s, c) => f(c.eps) + tag(c.qt, 'Sum of last 4 quarters net profit ' + f(c.ttm) + 'm ÷ ' + f(c.sh, 1) + 'm shares')],
-  ['EPS last FY (sen)', 'AA · rebased to current shares', (s, c) => c.last ? f(c.epsFY) + tag('D', c.last.fy + ' net profit ' + c.last.np + 'm ÷ current shares') + `<br><small class="na">${esc(c.last.fy)}</small>` : NA],
-  ['EPS change, TTM vs last FY', 'AC', (s, c) => sg(grow(c.eps, c.epsFY))],
-  ['Normalised EPS (sen)', 'new · average of annual profits, needs 5+ yrs', (s, c) => c.epsN != null ? f(c.epsN) + `<br><small class="na">${c.ann.length}-yr avg</small>` : NA],
-  ['ROI (years to earn back)', 'AD · price ÷ EPS', (s, c) => c.eps < 0 ? RUGI : f(c.price / (c.eps / 100), 1)],
-  ['ROI on TP (years)', 'AE · your TP ÷ EPS', (s, c) => c.eps < 0 ? RUGI : ok(c.tp) ? f(c.tp / (c.eps / 100), 1) : NA],
+  ['EPS TTM (sen)', 'last 4 quarters ÷ current shares', (s, c) => f(c.eps) + tag(c.qt, 'Sum of last 4 quarters net profit ' + f(c.ttm) + 'm ÷ ' + f(c.sh, 1) + 'm shares')],
+  ['EPS last FY (sen)', 'rebased to current shares', (s, c) => c.last ? f(c.epsFY) + tag('D', c.last.fy + ' net profit ' + c.last.np + 'm ÷ current shares') + `<br><small class="na">${esc(c.last.fy)}</small>` : NA],
+  ['EPS change, TTM vs last FY', '', (s, c) => sg(grow(c.eps, c.epsFY))],
+  ['Normalised EPS (sen)', 'average of annual profits, needs 5+ yrs', (s, c) => c.epsN != null ? f(c.epsN) + `<br><small class="na">${c.ann.length}-yr avg</small>` : NA],
+  ['ROI (years to earn back)', 'price ÷ EPS', (s, c) => c.eps < 0 ? RUGI : f(c.price / (c.eps / 100), 1)],
+  ['ROI on TP (years)', 'your TP ÷ EPS', (s, c) => c.eps < 0 ? RUGI : ok(c.tp) ? f(c.tp / (c.eps / 100), 1) : NA],
   ['g', 'P/E and intrinsic value'],
-  ['Stock P/E', 'AF · price ÷ EPS TTM', (s, c) => c.eps < 0 ? RUGI : f(c.pe, 1) + 'x'],
-  ['Industry P/E', 'AG · your input, no verified source', (s, c) => inp(s, 'ipe', c.ipe, 0.5, 'enter')],
-  ['Stock P/E − industry P/E', 'new · plus = dearer than industry', (s, c) => ok(c.pe) && ok(c.ipe) ? sg(c.pe - c.ipe, 1, 'x') : NA],
-  ['Intrinsic value', 'AH · industry P/E × EPS (fixed)', (s, c) => c.eps < 0 ? RUGI : rm(c.ivpe)],
-  ['Diff in value', 'AI · IV − current price', (s, c) => diff(c.ivpe, c.price)],
-  ['IV fixed 15', 'AJ · √(15 × 1.5 × EPS × book value)', (s, c) => c.eps < 0 ? RUGI : rm(c.g15)],
-  ['IV follow P/E', 'AK · √(industry P/E × 1.5 × EPS × BV) (fixed)', (s, c) => c.eps < 0 ? RUGI : rm(c.gpe)],
-  ['Book value / share', 'AL', (s, c) => rm(c.bv) + tag(s.balance.tier, s.balance.src + ' (as of ' + s.balance.asof + ')')],
-  ['Diff in value, fixed 15', 'AM · IV fixed 15 − current price', (s, c) => diff(c.g15, c.price)],
-  ['Diff in value, follow P/E', 'AN · IV follow P/E − current price', (s, c) => diff(c.gpe, c.price)],
-  ['IV fixed 15 on normalised EPS', 'new · smooths one bad or good year', (s, c) => c.epsN < 0 ? RUGI : ok(c.gN) ? `${rm(c.gN)}<br><small>${sg((c.gN - c.price) / c.price * 100)}</small>` : NA],
+  ['Stock P/E', 'price ÷ EPS TTM', (s, c) => c.eps < 0 ? RUGI : f(c.pe, 1) + 'x'],
+  ['Industry P/E', 'your input, no verified source', (s, c) => inp(s, 'ipe', c.ipe, 0.5, 'enter')],
+  ['Stock P/E − industry P/E', 'plus = dearer than industry', (s, c) => ok(c.pe) && ok(c.ipe) ? sg(c.pe - c.ipe, 1, 'x') : NA],
+  ['Intrinsic value', 'industry P/E × EPS', (s, c) => c.eps < 0 ? RUGI : rm(c.ivpe)],
+  ['Diff in value', 'IV − current price', (s, c) => diff(c.ivpe, c.price)],
+  ['IV fixed 15', '√(15 × 1.5 × EPS × book value)', (s, c) => c.eps < 0 ? RUGI : rm(c.g15)],
+  ['IV follow P/E', '√(industry P/E × 1.5 × EPS × BV)', (s, c) => c.eps < 0 ? RUGI : rm(c.gpe)],
+  ['Book value / share', '', (s, c) => rm(c.bv) + tag(s.balance.tier, s.balance.src + ' (as of ' + s.balance.asof + ')')],
+  ['Diff in value, fixed 15', 'IV fixed 15 − current price', (s, c) => diff(c.g15, c.price)],
+  ['Diff in value, follow P/E', 'IV follow P/E − current price', (s, c) => diff(c.gpe, c.price)],
+  ['IV fixed 15 on normalised EPS', 'smooths one bad or good year', (s, c) => c.epsN < 0 ? RUGI : ok(c.gN) ? `${rm(c.gN)}<br><small>${sg((c.gN - c.price) / c.price * 100)}</small>` : NA],
   ['g', 'Quote'],
-  ['Current price', 'AO · type to override', (s, c) => `<b>${rm(c.price)}</b>${tag(c.pt, c.psrc)}<br><small class="na">${ok(c.u.price) ? 'your input' : esc(s.price_date)}</small><br>` + inp(s, 'price', c.u.price, 0.01, 'override')],
-  ['3 months ago', 'AP', (s, c) => rm(s.p3m)],
-  ['6 months ago', 'AQ', (s, c) => rm(s.p6m)],
-  ['Drop from 6M', 'AR · (6M − now) ÷ 6M', (s, c) => ok(s.p6m) ? f((s.p6m - c.price) / s.p6m * 100, 1) + '%' : NA],
-  ['1 year ago', 'AS', (s, c) => rm(s.p1y)],
-  ['Drop from 1Y', 'AT · (1Y − now) ÷ 1Y (fixed)', (s, c) => ok(s.p1y) ? f((s.p1y - c.price) / s.p1y * 100, 1) + '%' : NA],
+  ['Current price', 'type to override', (s, c) => `<b>${rm(c.price)}</b>${tag(c.pt, c.psrc)}<br><small class="na">${ok(c.u.price) ? 'your input' : esc(s.price_date)}</small><br>` + inp(s, 'price', c.u.price, 0.01, 'override')],
+  ['3 months ago', '', (s, c) => rm(s.p3m)],
+  ['6 months ago', '', (s, c) => rm(s.p6m)],
+  ['Drop from 6M', '(6M − now) ÷ 6M', (s, c) => ok(s.p6m) ? f((s.p6m - c.price) / s.p6m * 100, 1) + '%' : NA],
+  ['1 year ago', '', (s, c) => rm(s.p1y)],
+  ['Drop from 1Y', '(1Y − now) ÷ 1Y', (s, c) => ok(s.p1y) ? f((s.p1y - c.price) / s.p1y * 100, 1) + '%' : NA],
   ['g', 'Net assets per share'],
-  ['NAPS latest', 'AU–AY', (s, c) => rm(c.bv) + `<br><small class="na">${esc(s.balance.asof)}</small>`],
-  ['NAPS earlier', 'AU–AY', (s, c) => s.naps_prev ? rm(s.naps_prev.naps) + tag(s.naps_prev.tier, s.naps_prev.src) + `<br><small class="na">${esc(s.naps_prev.asof)}</small>` : NA],
-  ['Increment', 'AW / AZ', (s, c) => s.naps_prev ? sg(grow(c.bv, s.naps_prev.naps)) : NA],
-  ['g', 'Additional, columns BA–BN'],
-  ['Return TTM', 'BA · ROE stand-in: TTM profit ÷ equity', (s, c) => sg(c.ttm / (c.bv * c.sh) * 100)],
-  ['Return 5-yr average', 'BB · needs 5 yrs of equity', () => NA],
-  ['5-yr capital spending growth', 'BC · needs cash-flow capex', () => NA],
-  ['5-yr sales growth, per year', 'BD · CAGR, needs 6 yrs', (s, c) => { const a = c.ann; if (a.length < 6) return NA; const o = a[a.length - 6], n = a[a.length - 1]; return sg((Math.pow(n.rev / o.rev, 1 / 5) - 1) * 100) + tag('D', 'Revenue CAGR ' + o.fy + '–' + n.fy); }],
-  ['Dividend yield', 'BE · last FY DPS ÷ price', (s, c) => ok(s.dps_fy) ? f(s.dps_fy / c.price, 1) + '%' + tag('A', s.dps_fy + ' sen DPS last FY') : NA],
-  ['Dividend yield 5-yr avg', 'BF', () => NA],
-  ['Dividend growth', 'BG · last FY DPS vs year before', (s, c) => ok(s.dps_fy) && s.dps_prev > 0 ? sg(grow(s.dps_fy, s.dps_prev)) : NA],
-  ['Payout ratio', 'BH · DPS ÷ last FY EPS', (s, c) => c.epsFY < 0 ? RUGI : ok(s.dps_fy) && c.epsFY > 0 ? f(s.dps_fy / c.epsFY * 100, 0) + '%' : NA],
-  ['Current ratio', 'BI–BK · current assets ÷ current liabilities', (s, c) => rat(s.ratios && s.ratios.current_ratio)],
-  ['Gearing (x)', 'BL–BN · borrowings ÷ equity', (s, c) => rat(s.ratios && s.ratios.gearing)],
+  ['NAPS latest', '', (s, c) => rm(c.bv) + `<br><small class="na">${esc(s.balance.asof)}</small>`],
+  ['NAPS earlier', '', (s, c) => s.naps_prev ? rm(s.naps_prev.naps) + tag(s.naps_prev.tier, s.naps_prev.src) + `<br><small class="na">${esc(s.naps_prev.asof)}</small>` : NA],
+  ['Increment', '', (s, c) => s.naps_prev ? sg(grow(c.bv, s.naps_prev.naps)) : NA],
+  ['g', 'Additional ratios'],
+  ['Return TTM', 'ROE stand-in: TTM profit ÷ equity', (s, c) => sg(c.ttm / (c.bv * c.sh) * 100)],
+  ['Return 5-yr average', 'needs 5 yrs of equity', () => NA],
+  ['5-yr capital spending growth', 'needs cash-flow capex', () => NA],
+  ['5-yr sales growth, per year', 'CAGR, needs 6 yrs', (s, c) => { const a = c.ann; if (a.length < 6) return NA; const o = a[a.length - 6], n = a[a.length - 1]; return sg((Math.pow(n.rev / o.rev, 1 / 5) - 1) * 100) + tag('D', 'Revenue CAGR ' + o.fy + '–' + n.fy); }],
+  ['Dividend yield', 'last FY DPS ÷ price', (s, c) => ok(s.dps_fy) ? f(s.dps_fy / c.price, 1) + '%' + tag('A', s.dps_fy + ' sen DPS last FY') : NA],
+  ['Dividend yield 5-yr avg', '', () => NA],
+  ['Dividend growth', 'last FY DPS vs year before', (s, c) => ok(s.dps_fy) && s.dps_prev > 0 ? sg(grow(s.dps_fy, s.dps_prev)) : NA],
+  ['Payout ratio', 'DPS ÷ last FY EPS', (s, c) => c.epsFY < 0 ? RUGI : ok(s.dps_fy) && c.epsFY > 0 ? f(s.dps_fy / c.epsFY * 100, 0) + '%' : NA],
+  ['Current ratio', 'current assets ÷ current liabilities', (s, c) => rat(s.ratios && s.ratios.current_ratio)],
+  ['Gearing (x)', 'borrowings ÷ equity', (s, c) => rat(s.ratios && s.ratios.gearing)],
   ['g', 'Target price'],
-  ['Your TP', 'BO · your buy price', (s, c) => inp(s, 'tp', c.tp, 0.01, 'enter')],
-  ['% Diff', 'BP · BUY if price < TP, else (price − TP) ÷ price; outline = within 8%', (s, c) => tpd(c.price, c.tp)],
+  ['Your TP', 'your buy price', (s, c) => inp(s, 'tp', c.tp, 0.01, 'enter')],
+  ['% Diff', 'BUY if price < TP, else (price − TP) ÷ price; outline = within 8%', (s, c) => tpd(c.price, c.tp)],
   ['Analyst TP', 'reference only, % diff same formula', (s, c) => (s.analyst_tp || []).map(a => `${rm(a.tp)}${tag('B', a.src)} ${tpd(c.price, a.tp)}<br><small class="na">${esc(a.house)}, ${esc(a.call)}, ${esc(a.date)}</small>`).join('<br>') || '<span class="na">none found</span>'],
 ];
 
@@ -190,7 +190,7 @@ function render() {
       <div class="bar"><i class="px" style="left:50%"></i>${ok(c.g15) ? `<i class="iv" style="left:${pos(c.g15)}%"></i>` : ''}${ok(c.tp) ? `<i class="tp" style="left:${pos(c.tp)}%"></i>` : ''}</div>
       <div class="s">TP ${ok(c.tp) ? rm(c.tp) + ' · ' + tpd(c.price, c.tp) : 'not set'}</div></div>`;
   }).join('');
-  let h = '<thead><tr><th>Measure<small>sheet column · formula</small></th>' + S.map(s => `<th>${esc(s.short)}<small>${esc(s.code)} · ${esc(s.sector)}</small></th>`).join('') + '</tr></thead><tbody>';
+  let h = '<thead><tr><th>Measure<small>formula</small></th>' + S.map(s => `<th>${esc(s.short)}<small>${esc(s.code)} · ${esc(s.sector)}</small></th>`).join('') + '</tr></thead><tbody>';
   for (const r of ROWS) {
     if (r[0] === 'g') { h += `<tr class="g"><td colspan="${S.length + 1}">${esc(r[1])}</td></tr>`; continue; }
     h += `<tr><td class="l">${esc(r[0])}<small>${esc(r[1])}</small></td>` + S.map((s, i) => `<td>${r[2](s, C[i])}</td>`).join('') + '</tr>';
@@ -207,9 +207,9 @@ function render() {
 }
 
 $('fixes').innerHTML = [
-  'Intrinsic value (AH) used the stock’s own P/E × EPS, which always equals the price. Now industry P/E × EPS.',
-  'IV follow P/E (AK) used stock P/E, same circle. Now industry P/E.',
-  '1Y price drop (AT) divided by the 6-month price. Now divides by the 1-year price.',
+  'Intrinsic value used the stock’s own P/E × EPS, which always equals the price. Now industry P/E × EPS.',
+  'IV follow P/E used stock P/E, same circle. Now industry P/E.',
+  '1Y price drop divided by the 6-month price. Now divides by the 1-year price.',
   'PADINI tab’s diff in value subtracted the Sept 2019 price. All diffs now use current price.',
   'Old EPS figures were pre-bonus. All EPS now rebased to the current share count.',
   'Added normalised EPS (average of years on file) and IV fixed 15 on it, so one bad quarter does not swing the value.',
