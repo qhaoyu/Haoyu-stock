@@ -7,7 +7,13 @@
  "dps_prev": null,
  "ratios": {},
  "analyst_tp": [],
- "industry_pe": null,
+ "industry_pe": {
+  "v": 15.6,
+  "name": "Diversified Financial industry avg",
+  "date": "2026-07-16",
+  "tier": "B",
+  "src": "Simply Wall St valuation page, data 2026-07-16: https://simplywall.st/stocks/us/diversified-financials/nyse-v/visa/news/visa-v-stock-looks-pricey-despite-a-10-fair-value-gap"
+ },
  "flags": [
   [
    "Unverified (tier Y)",

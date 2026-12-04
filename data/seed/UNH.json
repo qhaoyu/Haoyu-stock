@@ -7,7 +7,13 @@
  "dps_prev": null,
  "ratios": {},
  "analyst_tp": [],
- "industry_pe": null,
+ "industry_pe": {
+  "v": 22.6,
+  "name": "US Healthcare",
+  "date": "2026-11-30",
+  "tier": "B",
+  "src": "Simply Wall St valuation page, data 2026-11-30: https://simplywall.st/stocks/us/healthcare/nyse-unh/unitedhealth-group"
+ },
  "flags": [
   [
    "Unverified (tier Y)",

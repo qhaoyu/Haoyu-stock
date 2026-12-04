@@ -7,7 +7,13 @@
  "dps_prev": null,
  "ratios": {},
  "analyst_tp": [],
- "industry_pe": null,
+ "industry_pe": {
+  "v": 11.5,
+  "name": "Asian Oil and Gas",
+  "date": "2026-10-17",
+  "tier": "B",
+  "src": "Simply Wall St valuation page, data 2026-10-17: https://simplywall.st/stocks/my/energy/klse-hibiscs/hibiscus-petroleum-berhad-shares/valuation"
+ },
  "flags": [
   [
    "Unverified (tier Y)",

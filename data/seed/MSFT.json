@@ -7,7 +7,13 @@
  "dps_prev": null,
  "ratios": {},
  "analyst_tp": [],
- "industry_pe": null,
+ "industry_pe": {
+  "v": 29.4,
+  "name": "US Software",
+  "date": "2026-12-03",
+  "tier": "B",
+  "src": "Simply Wall St valuation page, data 2026-12-03: https://simplywall.st/stocks/us/software/nasdaq-msft/microsoft"
+ },
  "flags": [
   [
    "Unverified (tier Y)",

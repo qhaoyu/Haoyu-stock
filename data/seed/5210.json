@@ -7,7 +7,13 @@
  "dps_prev": null,
  "ratios": {},
  "analyst_tp": [],
- "industry_pe": null,
+ "industry_pe": {
+  "v": 16.5,
+  "name": "Asian Energy Services",
+  "date": "2026-12-03",
+  "tier": "B",
+  "src": "Simply Wall St valuation page, data 2026-12-03: https://simplywall.st/stocks/my/energy/klse-armada/bumi-armada-berhad-shares/valuation"
+ },
  "flags": [
   [
    "Unverified (tier Y)",

@@ -7,7 +7,13 @@
  "dps_prev": null,
  "ratios": {},
  "analyst_tp": [],
- "industry_pe": null,
+ "industry_pe": {
+  "v": 15.4,
+  "name": "Asian Electric Utilities (stale)",
+  "date": "2025-02-15",
+  "tier": "B",
+  "src": "Simply Wall St valuation page, data 2025-02-15: https://simplywall.st/stocks/my/utilities/klse-tenaga/tenaga-nasional-berhad-shares/valuation"
+ },
  "flags": [
   [
    "Unverified (tier Y)",

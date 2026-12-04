@@ -7,7 +7,13 @@
  "dps_prev": null,
  "ratios": {},
  "analyst_tp": [],
- "industry_pe": null,
+ "industry_pe": {
+  "v": 23.4,
+  "name": "US Consumer Retailing (stale)",
+  "date": "2026-02-16",
+  "tier": "B",
+  "src": "Simply Wall St valuation page, data 2026-02-16: https://simplywall.st/stocks/us/consumer-retailing/nasdaq-cost/costco-wholesale/valuation"
+ },
  "flags": [
   [
    "Unverified (tier Y)",

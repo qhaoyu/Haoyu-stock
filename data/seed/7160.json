@@ -7,7 +7,13 @@
  "dps_prev": null,
  "ratios": {},
  "analyst_tp": [],
- "industry_pe": null,
+ "industry_pe": {
+  "v": 18.6,
+  "name": "MY Machinery (stale)",
+  "date": "2025-05-29",
+  "tier": "B",
+  "src": "Simply Wall St valuation page, data 2025-05-29: https://simplywall.st/stocks/my/capital-goods/klse-penta/pentamaster-corporation-berhad-shares/valuation"
+ },
  "flags": [
   [
    "Unverified (tier Y)",

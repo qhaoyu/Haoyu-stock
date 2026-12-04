@@ -7,7 +7,13 @@
  "dps_prev": null,
  "ratios": {},
  "analyst_tp": [],
- "industry_pe": null,
+ "industry_pe": {
+  "v": 9.5,
+  "name": "Asian Banks (from Maybank page; CIMB page blank)",
+  "date": "2026-12-02",
+  "tier": "B",
+  "src": "Simply Wall St valuation page, data 2026-12-02: https://simplywall.st/stocks/my/banks/klse-maybank/malayan-banking-berhad-shares/valuation"
+ },
  "flags": [
   [
    "Unverified (tier Y)",

@@ -7,7 +7,13 @@
  "dps_prev": null,
  "ratios": {},
  "analyst_tp": [],
- "industry_pe": null,
+ "industry_pe": {
+  "v": 17.2,
+  "name": "US Pharmaceuticals",
+  "date": "2026-12-03",
+  "tier": "B",
+  "src": "Simply Wall St valuation page, data 2026-12-03: https://simplywall.st/stocks/us/pharmaceuticals-biotech/nyse-jnj/johnson-johnson"
+ },
  "flags": [
   [
    "Unverified (tier Y)",

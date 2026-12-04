@@ -7,7 +7,13 @@
  "dps_prev": null,
  "ratios": {},
  "analyst_tp": [],
- "industry_pe": null,
+ "industry_pe": {
+  "v": 11.2,
+  "name": "US Banks",
+  "date": "2026-11-27",
+  "tier": "B",
+  "src": "Simply Wall St valuation page, data 2026-11-27: https://simplywall.st/stocks/us/banks/nyse-jpm/jpmorgan-chase/valuation"
+ },
  "flags": [
   [
    "Unverified (tier Y)",

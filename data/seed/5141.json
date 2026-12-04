@@ -7,7 +7,13 @@
  "dps_prev": null,
  "ratios": {},
  "analyst_tp": [],
- "industry_pe": null,
+ "industry_pe": {
+  "v": 14.9,
+  "name": "Asian Energy Services",
+  "date": "2026-10-23",
+  "tier": "B",
+  "src": "Simply Wall St valuation page, data 2026-10-23: https://simplywall.st/stocks/my/energy/klse-dayang/dayang-enterprise-holdings-bhd-shares/valuation"
+ },
  "flags": [
   [
    "Unverified (tier Y)",
