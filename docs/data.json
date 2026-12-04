@@ -1,0 +1,613 @@
+{
+ "generated": "2026-12-04 12:42 MYT",
+ "generated_iso": "2026-12-04T12:42:52.731467+08:00",
+ "stocks": [
+  {
+   "code": "7052",
+   "yahoo": "7052.KL",
+   "name": "Padini Holdings Bhd",
+   "short": "PADINI",
+   "sector": "Retail",
+   "fye": "30 Jun",
+   "fye_month": 6,
+   "fixed_pe": 15,
+   "peer_pe": null,
+   "price": 1.06,
+   "price_date": "2026-12-04",
+   "p3m": 1.08,
+   "p6m": 1.44,
+   "p1y": 1.85,
+   "hi52": 2.02,
+   "lo52": 0.995,
+   "quarters": [
+    {
+     "end": "2024-12-31",
+     "rev": 525.6,
+     "np": 64.3,
+     "tier": "B",
+     "src": "KLSE Screener"
+    },
+    {
+     "end": "2025-03-31",
+     "rev": 626.81,
+     "np": 71.97,
+     "tier": "A",
+     "src": "Filing via The Edge, 26 May 2026 (comparative)"
+    },
+    {
+     "end": "2025-06-30",
+     "rev": 392.1,
+     "np": 7.0,
+     "tier": "B",
+     "src": "KLSE Screener"
+    },
+    {
+     "end": "2025-09-30",
+     "rev": 401.07,
+     "np": 20.38,
+     "tier": "B",
+     "src": "KLSE Screener"
+    },
+    {
+     "end": "2025-12-31",
+     "rev": 484.0,
+     "np": 41.3,
+     "tier": "A",
+     "src": "Filing via Reuters/MarketScreener, 26 Feb 2026"
+    },
+    {
+     "end": "2026-03-31",
+     "rev": 624.45,
+     "np": 60.54,
+     "tier": "A",
+     "src": "Filing via The Edge, 26 May 2026"
+    },
+    {
+     "end": "2026-06-30",
+     "rev": 365.94,
+     "np": -9.62,
+     "tier": "D",
+     "src": "FY26 NP 112.60m minus 9M NP 122.24m"
+    },
+    {
+     "end": "2026-09-30",
+     "rev": 394.11,
+     "np": 6.43,
+     "tier": "A",
+     "src": "Filing via press, 26 Nov 2026"
+    }
+   ],
+   "annual": [
+    {
+     "fy": "FY17",
+     "rev": 1570.9,
+     "np": 157.39,
+     "src": "KLSE Screener"
+    },
+    {
+     "fy": "FY18",
+     "rev": 1678.79,
+     "np": 178.26,
+     "src": "KLSE Screener"
+    },
+    {
+     "fy": "FY19",
+     "rev": 1783.02,
+     "np": 160.26,
+     "src": "KLSE Screener"
+    },
+    {
+     "fy": "FY20",
+     "rev": 1354.68,
+     "np": 75.17,
+     "src": "KLSE Screener"
+    },
+    {
+     "fy": "FY21",
+     "rev": 1029.39,
+     "np": 54.05,
+     "src": "KLSE Screener"
+    },
+    {
+     "fy": "FY22",
+     "rev": 1319.1,
+     "np": 154.1,
+     "src": "KLSE Screener"
+    },
+    {
+     "fy": "FY23",
+     "rev": 1822.13,
+     "np": 222.69,
+     "src": "KLSE Screener"
+    },
+    {
+     "fy": "FY24",
+     "rev": 1918.85,
+     "np": 146.6,
+     "src": "KLSE Screener"
+    },
+    {
+     "fy": "FY25",
+     "rev": 1937.68,
+     "np": 154.79,
+     "src": "KLSE Screener"
+    },
+    {
+     "fy": "FY26",
+     "rev": 1875.45,
+     "np": 112.6,
+     "src": "Sum of 4 quarters / i3investor"
+    }
+   ],
+   "balance": {
+    "asof": "2026-09-30",
+    "shares": 986.86,
+    "naps": 1.21,
+    "cash": 778.4,
+    "debt": 0,
+    "tier": "A",
+    "src": "Q1 FY27 filing via press; cash via CIMB note"
+   },
+   "price_tier": "B",
+   "price_src": "Yahoo Finance daily close",
+   "dps_fy": 9.2,
+   "dps_prev": null,
+   "naps_prev": null,
+   "ratios": {
+    "current_ratio": null,
+    "gearing": {
+     "v": 0.0,
+     "asof": "2026-09-30",
+     "tier": "A",
+     "src": "Zero borrowings, Q1 FY27 filing via press"
+    },
+    "capex_growth_5y": null,
+    "roi_5ya": null,
+    "div_yield_5y": null
+   },
+   "analyst_tp": [
+    {
+     "house": "TA Research",
+     "tp": 1.07,
+     "call": "Sell",
+     "date": "2026-11-27",
+     "src": "i3investor research page, TA Research 27 Nov 2026"
+    },
+    {
+     "house": "CIMB Securities",
+     "tp": 1.6,
+     "call": "Buy",
+     "date": "2026-11-27",
+     "src": "Quoted in The Edge, 27 Nov 2026"
+    }
+   ],
+   "flags": [
+    [
+     "Earnings falling",
+     "Q4 FY26 loss, Q1 FY27 NP -68% YoY. IV depends on EPS recovering."
+    ],
+    [
+     "Bonus 1:2, Dec 2024",
+     "All EPS rebased to 986.86m shares."
+    ],
+    [
+     "MACC freeze Apr-Jul 2026",
+     "Bank accounts frozen in probe on external parties; unfrozen Jul 2026."
+    ],
+    [
+     "Core vs reported",
+     "Q1 FY27 core NP RM6.0m vs reported RM6.43m. Dashboard uses reported."
+    ]
+   ],
+   "metrics": {
+    "eps_ttm_sen": 9.996,
+    "ttm_np": 98.65,
+    "ttm_rev": 1868.5,
+    "naps": 1.21,
+    "net_cash": 778.4,
+    "net_cash_ps": 0.789,
+    "gearing": 0.0,
+    "roe": 8.26,
+    "margin": 5.28
+   },
+   "alerts": [],
+   "provisional": false
+  },
+  {
+   "code": "3182",
+   "yahoo": "3182.KL",
+   "name": "Genting Bhd",
+   "short": "GENTING",
+   "sector": "Casino & leisure",
+   "fye": "31 Dec",
+   "fye_month": 12,
+   "fixed_pe": 15,
+   "peer_pe": null,
+   "price": 1.33,
+   "price_date": "2026-12-04",
+   "p3m": 2.04,
+   "p6m": 2.31,
+   "p1y": 3.27,
+   "hi52": 3.27,
+   "lo52": 1.3,
+   "quarters": [
+    {
+     "end": "2025-06-30",
+     "rev": 6784.2,
+     "np": 243.5,
+     "tier": "Y",
+     "src": "Yahoo auto-scan"
+    },
+    {
+     "end": "2025-09-30",
+     "rev": 7480.0,
+     "np": 30.3,
+     "tier": "A",
+     "src": "3Q25 comparative, filing via The Edge/The Star, 26-27 Nov 2026"
+    },
+    {
+     "end": "2025-12-31",
+     "rev": 6941.39,
+     "np": -289.97,
+     "tier": "A",
+     "src": "4Q25 quarterly report (Genting press release PDF), 26 Feb 2026"
+    },
+    {
+     "end": "2026-03-31",
+     "rev": 6664.6,
+     "np": 101.1,
+     "tier": "D",
+     "src": "1H26 minus 2Q26, 2Q26 quarterly report"
+    },
+    {
+     "end": "2026-06-30",
+     "rev": 7746.1,
+     "np": -27.1,
+     "tier": "A",
+     "src": "2Q26 quarterly report (Genting press release PDF), Aug 2026"
+    },
+    {
+     "end": "2026-09-30",
+     "rev": 8020.0,
+     "np": -161.4,
+     "tier": "A",
+     "src": "3Q26 filing via The Edge/The Star, 26-27 Nov 2026"
+    }
+   ],
+   "annual": [
+    {
+     "fy": "FY24",
+     "rev": 27717.02,
+     "np": 882.95,
+     "src": "FY25 4Q report comparative"
+    },
+    {
+     "fy": "FY25",
+     "rev": 27711.93,
+     "np": -11.56,
+     "src": "4Q25 quarterly report, 26 Feb 2026"
+    }
+   ],
+   "balance": {
+    "asof": "2026-06-30",
+    "shares": 3850.6,
+    "naps": 7.62,
+    "cash": 17642.7,
+    "debt": 45251.5,
+    "tier": "A",
+    "src": "2Q26 quarterly report: NAPS RM7.62; shares = weighted avg 3,850.6m (note 13b)"
+   },
+   "price_tier": "B",
+   "price_src": "Yahoo Finance daily close",
+   "dps_fy": 5.0,
+   "dps_prev": 11.0,
+   "naps_prev": {
+    "asof": "2025-12-31",
+    "naps": 7.71,
+    "tier": "A",
+    "src": "4Q25 quarterly report"
+   },
+   "ratios": {
+    "current_ratio": {
+     "v": 1.37,
+     "asof": "2026-06-30",
+     "tier": "D",
+     "src": "Current assets 24,255.8 / current liabilities 17,700.7, 2Q26 report"
+    },
+    "gearing": {
+     "v": 0.97,
+     "asof": "2026-06-30",
+     "tier": "D",
+     "src": "Borrowings 45,251.5 / total equity 46,477.9, 2Q26 report"
+    },
+    "capex_growth_5y": null,
+    "roi_5ya": null,
+    "div_yield_5y": null
+   },
+   "analyst_tp": [],
+   "flags": [
+    [
+     "Rights issue pending",
+     "Proposed RM1.25bn renounceable rights issue (announced Oct 2026, The Star 13 Oct 2026). Share count will rise; EPS and NAPS per share will dilute once done."
+    ],
+    [
+     "Loss-making TTM",
+     "4Q25, 2Q26 and 3Q26 losses. EPS-based values show RUGI, as in the original sheet."
+    ],
+    [
+     "Takeover of GENM failed",
+     "Genting fell short of 75% of Genting Malaysia; GENM stays listed (The Edge)."
+    ]
+   ],
+   "metrics": {
+    "eps_ttm_sen": -9.8,
+    "ttm_np": -377.37,
+    "ttm_rev": 29372.09,
+    "naps": 7.62,
+    "net_cash": -27608.8,
+    "net_cash_ps": -7.17,
+    "gearing": 1.542,
+    "roe": -1.29,
+    "margin": -1.28
+   },
+   "alerts": [
+    "New quarter 2025-06-30 found by auto-scan. Verify against Bursa filing, then add to seed."
+   ],
+   "provisional": false
+  },
+  {
+   "code": "5286",
+   "yahoo": "5286.KL",
+   "name": "Mi Technovation Bhd",
+   "short": "MI",
+   "sector": "Semiconductor",
+   "fye": "31 Dec",
+   "fye_month": 12,
+   "fixed_pe": 15,
+   "peer_pe": null,
+   "price": 5.54,
+   "price_date": "2026-12-04",
+   "p3m": 5.7,
+   "p6m": 4.69,
+   "p1y": 2.828,
+   "hi52": 7.02,
+   "lo52": 2.522,
+   "quarters": [
+    {
+     "end": "2025-09-30",
+     "rev": 197.06,
+     "np": 36.16,
+     "tier": "A",
+     "src": "3Q25 comparative, filing via The Edge 29 Oct 2026"
+    },
+    {
+     "end": "2025-12-31",
+     "rev": 154.27,
+     "np": 24.68,
+     "tier": "B",
+     "src": "MarketScreener (S&P Capital IQ), 25 Feb 2026"
+    },
+    {
+     "end": "2026-03-31",
+     "rev": 167.76,
+     "np": 30.98,
+     "tier": "D",
+     "src": "1H26 minus 2Q26, Bernama via The Star 20 Jul 2026"
+    },
+    {
+     "end": "2026-06-30",
+     "rev": 226.02,
+     "np": 55.21,
+     "tier": "A",
+     "src": "Filing via Bernama/The Star, 20 Jul 2026"
+    },
+    {
+     "end": "2026-09-30",
+     "rev": 256.04,
+     "np": 66.84,
+     "tier": "A",
+     "src": "Filing via The Edge, 29 Oct 2026"
+    }
+   ],
+   "annual": [
+    {
+     "fy": "FY24",
+     "rev": 463.46,
+     "np": 72.57,
+     "src": "MarketScreener (S&P Capital IQ)"
+    },
+    {
+     "fy": "FY25",
+     "rev": 625.0,
+     "np": 93.79,
+     "src": "MarketScreener (S&P Capital IQ), 25 Feb 2026"
+    }
+   ],
+   "balance": {
+    "asof": "2026-09-30",
+    "shares": 899.4,
+    "naps": 1.28,
+    "cash": null,
+    "debt": null,
+    "tier": "B",
+    "src": "NAPS: i3investor T4Q. Shares derived: market cap RM6.17bn / RM6.86 (The Edge, 29 Oct 2026). Verify vs filing."
+   },
+   "price_tier": "B",
+   "price_src": "Yahoo Finance daily close",
+   "dps_fy": null,
+   "dps_prev": null,
+   "naps_prev": null,
+   "ratios": {
+    "current_ratio": null,
+    "gearing": null,
+    "capex_growth_5y": null,
+    "roi_5ya": null,
+    "div_yield_5y": null
+   },
+   "analyst_tp": [
+    {
+     "house": "Apex Research",
+     "tp": 7.04,
+     "call": "Hold",
+     "date": "2026-11-02",
+     "src": "Quoted in The Star, 2 Nov 2026"
+    }
+   ],
+   "flags": [
+    [
+     "Mi Material spin-off",
+     "Semiconductor materials unit planning Singapore IPO; value may shift from parent."
+    ],
+    [
+     "Share count unverified",
+     "899.4m derived from market cap; i3investor shows 886m. Check latest filing."
+    ]
+   ],
+   "metrics": {
+    "eps_ttm_sen": 19.759,
+    "ttm_np": 177.71,
+    "ttm_rev": 804.09,
+    "naps": 1.28,
+    "net_cash": null,
+    "net_cash_ps": null,
+    "gearing": null,
+    "roe": 15.44,
+    "margin": 22.1
+   },
+   "alerts": [],
+   "provisional": false
+  },
+  {
+   "code": "0215",
+   "yahoo": "0215.KL",
+   "name": "Solarvest Holdings Bhd",
+   "short": "SLVEST",
+   "sector": "Solar",
+   "fye": "31 Mar",
+   "fye_month": 3,
+   "fixed_pe": 15,
+   "peer_pe": null,
+   "price": 3.64,
+   "price_date": "2026-12-04",
+   "p3m": 3.17,
+   "p6m": 3.0,
+   "p1y": 2.93,
+   "hi52": 4.49,
+   "lo52": 1.83,
+   "quarters": [
+    {
+     "end": "2025-09-30",
+     "rev": 169.5,
+     "np": 18.73,
+     "tier": "A",
+     "src": "Q2 FY26 comparative, filing via The Edge 17 Nov 2026"
+    },
+    {
+     "end": "2025-12-31",
+     "rev": 181.23,
+     "np": 21.03,
+     "tier": "D",
+     "src": "FY26 minus 1H FY26 minus Q4 FY26"
+    },
+    {
+     "end": "2026-03-31",
+     "rev": 268.66,
+     "np": 24.18,
+     "tier": "A",
+     "src": "Q4 FY26 interim report (Solarvest PDF), May 2026"
+    },
+    {
+     "end": "2026-06-30",
+     "rev": 155.94,
+     "np": 19.02,
+     "tier": "A",
+     "src": "Filing via The Star, 19 Aug 2026"
+    },
+    {
+     "end": "2026-09-30",
+     "rev": 255.16,
+     "np": 25.25,
+     "tier": "A",
+     "src": "Filing via The Edge, 17 Nov 2026"
+    }
+   ],
+   "annual": [
+    {
+     "fy": "FY25",
+     "rev": 536.82,
+     "np": 51.94,
+     "src": "Q4 FY26 interim report comparative"
+    },
+    {
+     "fy": "FY26",
+     "rev": 757.09,
+     "np": 79.81,
+     "src": "Q4 FY26 interim report"
+    }
+   ],
+   "balance": {
+    "asof": "2026-09-30",
+    "shares": 978.35801,
+    "naps": 0.9270502114047188,
+    "cash": 129.008,
+    "debt": 629.334,
+    "tier": "Y",
+    "src": "Yahoo auto-scan"
+   },
+   "price_tier": "B",
+   "price_src": "Yahoo Finance daily close",
+   "dps_fy": 0.0,
+   "dps_prev": 0.0,
+   "naps_prev": {
+    "asof": "2025-03-31",
+    "naps": 0.49,
+    "tier": "A",
+    "src": "Q4 FY26 interim report comparative"
+   },
+   "ratios": {
+    "current_ratio": {
+     "v": 2.74,
+     "asof": "2026-03-31",
+     "tier": "D",
+     "src": "Current assets 1,045.7 / current liabilities 381.5, Q4 FY26 report"
+    },
+    "gearing": {
+     "v": 0.49,
+     "asof": "2026-03-31",
+     "tier": "D",
+     "src": "Borrowings 411.8 / total equity 832.2, Q4 FY26 report"
+    },
+    "capex_growth_5y": null,
+    "roi_5ya": null,
+    "div_yield_5y": null
+   },
+   "analyst_tp": [],
+   "flags": [
+    [
+     "Share base growing",
+     "Shares 739m (Mar 2025) to 956m (Mar 2026) from placements/warrants. EPS dilutes."
+    ],
+    [
+     "Order book",
+     "Unbilled EPCC order book RM2.18bn (Sep 2026)."
+    ]
+   ],
+   "metrics": {
+    "eps_ttm_sen": 9.146,
+    "ttm_np": 89.48,
+    "ttm_rev": 860.99,
+    "naps": 0.927,
+    "net_cash": -500.3,
+    "net_cash_ps": -0.511,
+    "gearing": 0.694,
+    "roe": 9.87,
+    "margin": 10.39
+   },
+   "alerts": [
+    "Balance sheet updated to 2026-09-30 by auto-scan. Verify against filing.",
+    "Share count changed >1%. Bonus/split/placement? Rebase history before trusting EPS."
+   ],
+   "provisional": false
+  }
+ ]
+}
