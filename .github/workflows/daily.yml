@@ -19,6 +19,8 @@ jobs:
       - run: pip install -r requirements.txt
       - id: scan
         run: python scan.py
+        env:
+          SEC_CONTACT_EMAIL: ${{ secrets.SEC_CONTACT_EMAIL }}
       - name: Commit data
         if: always()
         run: |

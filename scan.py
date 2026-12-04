@@ -1,4 +1,5 @@
 import json
+import os
 import math
 import sys
 import datetime as dt
@@ -34,7 +35,10 @@ def price_ago(hist, days):
     return round(float(sub.iloc[-1]), 3) if len(sub) else None
 
 
-SEC_UA = {"User-Agent": "Haoyu-stock scan-bot scan-bot@users.noreply.github.com", "Accept-Encoding": "identity"}
+# SEC asks automated clients to name a contact email; it comes from the SEC_CONTACT_EMAIL
+# Actions secret and is never stored in the repo. Without it, SEC history is skipped.
+SEC_CONTACT = os.environ.get("SEC_CONTACT_EMAIL", "").strip()
+SEC_UA = {"User-Agent": f"Haoyu-stock dashboard {SEC_CONTACT}", "Accept-Encoding": "identity"}
 _SEC_MAP = None
 
 
@@ -200,7 +204,7 @@ def build_history(t, cfg, seed, alerts):
             if a.get(k) is not None:
                 h[k], h["t"][k], h["s"][k] = a[k], a.get("tier", "B"), a.get("src", "seed")
     # 2. SEC filings for US stocks (tier A)
-    if cfg.get("country") == "US":
+    if cfg.get("country") == "US" and SEC_CONTACT:
         try:
             rows, src = sec_annual(cfg)
             merge(rows, "A", src)
