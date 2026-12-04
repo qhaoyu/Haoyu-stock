@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-04 13:42 MYT",
- "generated_iso": "2026-12-04T13:42:32.061540+08:00",
+ "generated": "2026-12-04 13:44 MYT",
+ "generated_iso": "2026-12-04T13:44:32.938400+08:00",
  "stocks": [
   {
    "code": "7052",
@@ -895,18 +895,58 @@
    ],
    "annual": [
     {
+     "fy": "FY18",
+     "end": "2018-12-31",
+     "rev": 160.39,
+     "np": 44.29,
+     "dps": 5.0,
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5286"
+    },
+    {
+     "fy": "FY19",
+     "end": "2019-12-31",
+     "rev": 191.13,
+     "np": 59.17,
+     "dps": 4.0,
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5286"
+    },
+    {
+     "fy": "FY20",
+     "end": "2020-12-31",
+     "rev": 229.0,
+     "np": 54.02,
+     "dps": 3.0,
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5286"
+    },
+    {
+     "fy": "FY21",
+     "end": "2021-12-31",
+     "rev": 375.48,
+     "np": 61.81,
+     "dps": 5.0,
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5286"
+    },
+    {
      "fy": "FY22",
+     "end": "2022-12-31",
      "rev": 389.48,
      "np": 68.86,
-     "tier": "Y",
-     "src": "Yahoo annual statements"
+     "dps": 4.0,
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5286"
     },
     {
      "fy": "FY23",
+     "end": "2023-12-31",
      "rev": 355.96,
-     "np": 55.11,
-     "tier": "Y",
-     "src": "Yahoo annual statements"
+     "np": 55.2,
+     "dps": 4.0,
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5286"
     },
     {
      "fy": "FY24",
@@ -926,114 +966,138 @@
      "fy": "FY18",
      "end": "2018-12-31",
      "t": {
-      "dps": "Y"
+      "rev": "B",
+      "np": "B",
+      "dps": "B"
      },
      "s": {
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5286",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5286",
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5286"
      },
-     "dps": 3.284,
+     "rev": 160.39,
+     "np": 44.29,
+     "dps": 5.0,
      "px": 1.471
     },
     {
      "fy": "FY19",
      "end": "2019-12-31",
      "t": {
-      "dps": "Y"
+      "rev": "B",
+      "np": "B",
+      "dps": "B"
      },
      "s": {
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5286",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5286",
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5286"
      },
-     "dps": 0.657,
+     "rev": 191.13,
+     "np": 59.17,
+     "dps": 4.0,
      "px": 1.882
     },
     {
      "fy": "FY20",
      "end": "2020-12-31",
      "t": {
-      "dps": "Y"
+      "rev": "B",
+      "np": "B",
+      "dps": "B"
      },
      "s": {
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5286",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5286",
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5286"
      },
-     "dps": 5.911,
+     "rev": 229.0,
+     "np": 54.02,
+     "dps": 3.0,
      "px": 3.882
     },
     {
      "fy": "FY21",
      "end": "2021-12-31",
      "t": {
-      "dps": "Y"
+      "rev": "B",
+      "np": "B",
+      "dps": "B"
      },
      "s": {
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5286",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5286",
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5286"
      },
-     "dps": 2.956,
+     "rev": 375.48,
+     "np": 61.81,
+     "dps": 5.0,
      "px": 3.33
     },
     {
      "fy": "FY22",
      "end": "2022-12-31",
      "t": {
-      "rev": "Y",
-      "np": "Y",
+      "rev": "B",
+      "np": "B",
+      "dps": "B",
       "equity": "Y",
       "ca": "Y",
       "cl": "Y",
       "debt": "Y",
-      "capex": "Y",
-      "dps": "Y"
+      "capex": "Y"
      },
      "s": {
-      "rev": "Yahoo annual statements",
-      "np": "Yahoo annual statements",
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5286",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5286",
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5286",
       "equity": "Yahoo annual statements",
       "ca": "Yahoo annual statements",
       "cl": "Yahoo annual statements",
       "debt": "Yahoo annual statements",
-      "capex": "Yahoo annual statements",
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+      "capex": "Yahoo annual statements"
      },
      "rev": 389.48,
      "np": 68.86,
+     "dps": 4.0,
      "equity": 1053.11,
      "ca": 715.45,
      "cl": 124.5,
      "debt": 82.52,
      "capex": 12.03,
-     "dps": 3.941,
      "px": 1.281
     },
     {
      "fy": "FY23",
      "end": "2023-12-31",
      "t": {
-      "rev": "Y",
-      "np": "Y",
+      "rev": "B",
+      "np": "B",
+      "dps": "B",
       "equity": "Y",
       "ca": "Y",
       "cl": "Y",
       "debt": "Y",
-      "capex": "Y",
-      "dps": "Y"
+      "capex": "Y"
      },
      "s": {
-      "rev": "Yahoo annual statements",
-      "np": "Yahoo annual statements",
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5286",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5286",
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5286",
       "equity": "Yahoo annual statements",
       "ca": "Yahoo annual statements",
       "cl": "Yahoo annual statements",
       "debt": "Yahoo annual statements",
-      "capex": "Yahoo annual statements",
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+      "capex": "Yahoo annual statements"
      },
      "rev": 355.96,
-     "np": 55.11,
+     "np": 55.2,
+     "dps": 4.0,
      "equity": 1082.57,
      "ca": 700.89,
      "cl": 90.25,
      "debt": 36.35,
      "capex": 8.86,
-     "dps": 3.941,
      "px": 1.823
     },
     {
@@ -1223,18 +1287,49 @@
    ],
    "annual": [
     {
+     "fy": "FY20",
+     "end": "2020-03-31",
+     "rev": 215.87,
+     "np": 11.45,
+     "dps": 0.0,
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/0215"
+    },
+    {
+     "fy": "FY21",
+     "end": "2021-03-31",
+     "rev": 224.29,
+     "np": 16.14,
+     "dps": 1.0,
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/0215"
+    },
+    {
+     "fy": "FY22",
+     "end": "2022-03-31",
+     "rev": 177.75,
+     "np": 6.91,
+     "dps": 0.0,
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/0215"
+    },
+    {
      "fy": "FY23",
+     "end": "2023-03-31",
      "rev": 365.54,
-     "np": 19.66,
-     "tier": "Y",
-     "src": "Yahoo annual statements"
+     "np": 19.77,
+     "dps": 0.0,
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/0215"
     },
     {
      "fy": "FY24",
-     "rev": 497.02,
-     "np": 32.63,
-     "tier": "Y",
-     "src": "Yahoo annual statements"
+     "end": "2024-03-31",
+     "rev": 492.6,
+     "np": 32.26,
+     "dps": 0.0,
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/0215"
     },
     {
      "fy": "FY25",
@@ -1251,26 +1346,56 @@
    ],
    "history": [
     {
+     "fy": "FY20",
+     "end": "2020-03-31",
+     "t": {
+      "rev": "B",
+      "np": "B",
+      "dps": "B"
+     },
+     "s": {
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/0215",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/0215",
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/0215"
+     },
+     "rev": 215.87,
+     "np": 11.45,
+     "dps": 0.0,
+     "px": 0.487
+    },
+    {
      "fy": "FY21",
      "end": "2021-03-31",
      "t": {
-      "dps": "Y"
+      "rev": "B",
+      "np": "B",
+      "dps": "B"
      },
      "s": {
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/0215",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/0215",
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/0215"
      },
-     "dps": 0.667,
+     "rev": 224.29,
+     "np": 16.14,
+     "dps": 1.0,
      "px": 1.53
     },
     {
      "fy": "FY22",
      "end": "2022-03-31",
      "t": {
-      "dps": "Y"
+      "rev": "B",
+      "np": "B",
+      "dps": "B"
      },
      "s": {
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/0215",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/0215",
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/0215"
      },
+     "rev": 177.75,
+     "np": 6.91,
      "dps": 0.0,
      "px": 0.795
     },
@@ -1278,66 +1403,66 @@
      "fy": "FY23",
      "end": "2023-03-31",
      "t": {
-      "rev": "Y",
-      "np": "Y",
+      "rev": "B",
+      "np": "B",
+      "dps": "B",
       "equity": "Y",
       "ca": "Y",
       "cl": "Y",
       "debt": "Y",
-      "capex": "Y",
-      "dps": "Y"
+      "capex": "Y"
      },
      "s": {
-      "rev": "Yahoo annual statements",
-      "np": "Yahoo annual statements",
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/0215",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/0215",
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/0215",
       "equity": "Yahoo annual statements",
       "ca": "Yahoo annual statements",
       "cl": "Yahoo annual statements",
       "debt": "Yahoo annual statements",
-      "capex": "Yahoo annual statements",
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+      "capex": "Yahoo annual statements"
      },
      "rev": 365.54,
-     "np": 19.66,
+     "np": 19.77,
+     "dps": 0.0,
      "equity": 193.29,
      "ca": 300.05,
      "cl": 164.96,
      "debt": 104.87,
      "capex": 136.98,
-     "dps": 0.0,
      "px": 0.85
     },
     {
      "fy": "FY24",
      "end": "2024-03-31",
      "t": {
-      "rev": "Y",
-      "np": "Y",
+      "rev": "B",
+      "np": "B",
+      "dps": "B",
       "equity": "Y",
       "ca": "Y",
       "cl": "Y",
       "debt": "Y",
-      "capex": "Y",
-      "dps": "Y"
+      "capex": "Y"
      },
      "s": {
-      "rev": "Yahoo annual statements",
-      "np": "Yahoo annual statements",
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/0215",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/0215",
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/0215",
       "equity": "Yahoo annual statements",
       "ca": "Yahoo annual statements",
       "cl": "Yahoo annual statements",
       "debt": "Yahoo annual statements",
-      "capex": "Yahoo annual statements",
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+      "capex": "Yahoo annual statements"
      },
-     "rev": 497.02,
-     "np": 32.63,
+     "rev": 492.6,
+     "np": 32.26,
+     "dps": 0.0,
      "equity": 230.78,
      "ca": 296.89,
      "cl": 104.95,
      "debt": 173.32,
      "capex": 53.27,
-     "dps": 0.0,
      "px": 1.55
     },
     {
@@ -1851,25 +1976,85 @@
    ],
    "annual": [
     {
+     "fy": "FY16",
+     "end": "2016-12-31",
+     "rev": 16065.25,
+     "np": 3564.19,
+     "dps": 20.0,
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1023"
+    },
+    {
+     "fy": "FY17",
+     "end": "2017-12-31",
+     "rev": 17626.5,
+     "np": 4475.18,
+     "dps": 25.0,
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1023"
+    },
+    {
+     "fy": "FY18",
+     "end": "2018-12-31",
+     "rev": 17381.97,
+     "np": 5583.51,
+     "dps": 25.0,
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1023"
+    },
+    {
+     "fy": "FY19",
+     "end": "2019-12-31",
+     "rev": 17795.88,
+     "np": 4559.66,
+     "dps": 26.0,
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1023"
+    },
+    {
+     "fy": "FY20",
+     "end": "2020-12-31",
+     "rev": 17189.0,
+     "np": 1194.42,
+     "dps": 4.81,
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1023"
+    },
+    {
+     "fy": "FY21",
+     "end": "2021-12-31",
+     "rev": 19609.71,
+     "np": 4295.33,
+     "dps": 22.99,
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1023"
+    },
+    {
      "fy": "FY22",
-     "rev": 19920.17,
+     "end": "2022-12-31",
+     "rev": 19837.52,
      "np": 5439.86,
-     "tier": "Y",
-     "src": "Yahoo annual statements"
+     "dps": 26.0,
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1023"
     },
     {
      "fy": "FY23",
-     "rev": 20923.58,
+     "end": "2023-12-31",
+     "rev": 21014.48,
      "np": 6980.96,
-     "tier": "Y",
-     "src": "Yahoo annual statements"
+     "dps": 43.0,
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1023"
     },
     {
      "fy": "FY24",
-     "rev": 22238.21,
+     "end": "2024-12-31",
+     "rev": 22301.15,
      "np": 7728.05,
-     "tier": "Y",
-     "src": "Yahoo annual statements"
+     "dps": 47.0,
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1023"
     },
     {
      "fy": "FY25",
@@ -1884,23 +2069,35 @@
      "fy": "FY16",
      "end": "2016-12-31",
      "t": {
-      "dps": "Y"
+      "rev": "B",
+      "np": "B",
+      "dps": "B"
      },
      "s": {
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1023",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1023",
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1023"
      },
-     "dps": 21.0,
+     "rev": 16065.25,
+     "np": 3564.19,
+     "dps": 20.0,
      "px": 4.51
     },
     {
      "fy": "FY17",
      "end": "2017-12-31",
      "t": {
-      "dps": "Y"
+      "rev": "B",
+      "np": "B",
+      "dps": "B"
      },
      "s": {
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1023",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1023",
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1023"
      },
+     "rev": 17626.5,
+     "np": 4475.18,
      "dps": 25.0,
      "px": 6.54
     },
@@ -1908,11 +2105,17 @@
      "fy": "FY18",
      "end": "2018-12-31",
      "t": {
-      "dps": "Y"
+      "rev": "B",
+      "np": "B",
+      "dps": "B"
      },
      "s": {
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1023",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1023",
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1023"
      },
+     "rev": 17381.97,
+     "np": 5583.51,
      "dps": 25.0,
      "px": 5.71
     },
@@ -1920,11 +2123,17 @@
      "fy": "FY19",
      "end": "2019-12-31",
      "t": {
-      "dps": "Y"
+      "rev": "B",
+      "np": "B",
+      "dps": "B"
      },
      "s": {
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1023",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1023",
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1023"
      },
+     "rev": 17795.88,
+     "np": 4559.66,
      "dps": 26.0,
      "px": 5.15
     },
@@ -1932,105 +2141,117 @@
      "fy": "FY20",
      "end": "2020-12-31",
      "t": {
-      "dps": "Y"
+      "rev": "B",
+      "np": "B",
+      "dps": "B"
      },
      "s": {
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1023",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1023",
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1023"
      },
-     "dps": 12.0,
+     "rev": 17189.0,
+     "np": 1194.42,
+     "dps": 4.81,
      "px": 4.3
     },
     {
      "fy": "FY21",
      "end": "2021-12-31",
      "t": {
-      "dps": "Y"
+      "rev": "B",
+      "np": "B",
+      "dps": "B"
      },
      "s": {
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1023",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1023",
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1023"
      },
-     "dps": 15.25,
+     "rev": 19609.71,
+     "np": 4295.33,
+     "dps": 22.99,
      "px": 5.45
     },
     {
      "fy": "FY22",
      "end": "2022-12-31",
      "t": {
-      "rev": "Y",
-      "np": "Y",
+      "rev": "B",
+      "np": "B",
+      "dps": "B",
       "equity": "Y",
       "debt": "Y",
-      "capex": "Y",
-      "dps": "Y"
+      "capex": "Y"
      },
      "s": {
-      "rev": "Yahoo annual statements",
-      "np": "Yahoo annual statements",
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1023",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1023",
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1023",
       "equity": "Yahoo annual statements",
       "debt": "Yahoo annual statements",
-      "capex": "Yahoo annual statements",
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+      "capex": "Yahoo annual statements"
      },
-     "rev": 19920.17,
+     "rev": 19837.52,
      "np": 5439.86,
+     "dps": 26.0,
      "equity": 62691.21,
      "debt": 30597.36,
      "capex": 907.6,
-     "dps": 25.55,
      "px": 5.8
     },
     {
      "fy": "FY23",
      "end": "2023-12-31",
      "t": {
-      "rev": "Y",
-      "np": "Y",
+      "rev": "B",
+      "np": "B",
+      "dps": "B",
       "equity": "Y",
       "debt": "Y",
-      "capex": "Y",
-      "dps": "Y"
+      "capex": "Y"
      },
      "s": {
-      "rev": "Yahoo annual statements",
-      "np": "Yahoo annual statements",
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1023",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1023",
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1023",
       "equity": "Yahoo annual statements",
       "debt": "Yahoo annual statements",
-      "capex": "Yahoo annual statements",
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+      "capex": "Yahoo annual statements"
      },
-     "rev": 20923.58,
+     "rev": 21014.48,
      "np": 6980.96,
+     "dps": 43.0,
      "equity": 68526.96,
      "debt": 35175.35,
      "capex": 1024.36,
-     "dps": 30.5,
      "px": 5.85
     },
     {
      "fy": "FY24",
      "end": "2024-12-31",
      "t": {
-      "rev": "Y",
-      "np": "Y",
+      "rev": "B",
+      "np": "B",
+      "dps": "B",
       "equity": "Y",
       "debt": "Y",
-      "capex": "Y",
-      "dps": "Y"
+      "capex": "Y"
      },
      "s": {
-      "rev": "Yahoo annual statements",
-      "np": "Yahoo annual statements",
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1023",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1023",
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1023",
       "equity": "Yahoo annual statements",
       "debt": "Yahoo annual statements",
-      "capex": "Yahoo annual statements",
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+      "capex": "Yahoo annual statements"
      },
-     "rev": 22238.21,
+     "rev": 22301.15,
      "np": 7728.05,
+     "dps": 47.0,
      "equity": 69443.8,
      "debt": 38438.96,
      "capex": 917.41,
-     "dps": 52.5,
      "px": 8.2
     },
     {
@@ -2165,25 +2386,85 @@
    ],
    "annual": [
     {
+     "fy": "FY16",
+     "end": "2016-12-31",
+     "rev": 3274.8,
+     "np": 201.41,
+     "dps": 3.0,
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1171"
+    },
+    {
+     "fy": "FY17",
+     "end": "2017-12-31",
+     "rev": 3259.76,
+     "np": 417.13,
+     "dps": 5.0,
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1171"
+    },
+    {
+     "fy": "FY18",
+     "end": "2018-12-31",
+     "rev": 3145.94,
+     "np": 642.4,
+     "dps": 5.0,
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1171"
+    },
+    {
+     "fy": "FY19",
+     "end": "2019-12-31",
+     "rev": 3199.76,
+     "np": 716.9,
+     "dps": 3.0,
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1171"
+    },
+    {
+     "fy": "FY20",
+     "end": "2020-12-31",
+     "rev": 3145.5,
+     "np": 269.32,
+     "dps": 2.0,
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1171"
+    },
+    {
+     "fy": "FY21",
+     "end": "2021-12-31",
+     "rev": 2624.7,
+     "np": 438.71,
+     "dps": 3.0,
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1171"
+    },
+    {
      "fy": "FY22",
-     "rev": 1520.38,
+     "end": "2022-12-31",
+     "rev": 2643.48,
      "np": 460.19,
-     "tier": "Y",
-     "src": "Yahoo annual statements"
+     "dps": 8.5,
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1171"
     },
     {
      "fy": "FY23",
-     "rev": 1037.34,
+     "end": "2023-12-31",
+     "rev": 2821.28,
      "np": 491.81,
-     "tier": "Y",
-     "src": "Yahoo annual statements"
+     "dps": 3.5,
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1171"
     },
     {
      "fy": "FY24",
-     "rev": 1648.2,
-     "np": 406.78,
-     "tier": "Y",
-     "src": "Yahoo annual statements"
+     "end": "2024-12-31",
+     "rev": 3706.81,
+     "np": 406.7,
+     "dps": 4.55,
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1171"
     },
     {
      "fy": "FY25",
@@ -2198,35 +2479,53 @@
      "fy": "FY16",
      "end": "2016-12-31",
      "t": {
-      "dps": "Y"
+      "rev": "B",
+      "np": "B",
+      "dps": "B"
      },
      "s": {
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1171",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1171",
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1171"
      },
-     "dps": 2.902,
+     "rev": 3274.8,
+     "np": 201.41,
+     "dps": 3.0,
      "px": 0.9
     },
     {
      "fy": "FY17",
      "end": "2017-12-31",
      "t": {
-      "dps": "Y"
+      "rev": "B",
+      "np": "B",
+      "dps": "B"
      },
      "s": {
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1171",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1171",
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1171"
      },
-     "dps": 3.0,
+     "rev": 3259.76,
+     "np": 417.13,
+     "dps": 5.0,
      "px": 1.04
     },
     {
      "fy": "FY18",
      "end": "2018-12-31",
      "t": {
-      "dps": "Y"
+      "rev": "B",
+      "np": "B",
+      "dps": "B"
      },
      "s": {
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1171",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1171",
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1171"
      },
+     "rev": 3145.94,
+     "np": 642.4,
      "dps": 5.0,
      "px": 0.92
     },
@@ -2234,117 +2533,135 @@
      "fy": "FY19",
      "end": "2019-12-31",
      "t": {
-      "dps": "Y"
+      "rev": "B",
+      "np": "B",
+      "dps": "B"
      },
      "s": {
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1171",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1171",
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1171"
      },
-     "dps": 5.0,
+     "rev": 3199.76,
+     "np": 716.9,
+     "dps": 3.0,
      "px": 0.83
     },
     {
      "fy": "FY20",
      "end": "2020-12-31",
      "t": {
-      "dps": "Y"
+      "rev": "B",
+      "np": "B",
+      "dps": "B"
      },
      "s": {
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1171",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1171",
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1171"
      },
-     "dps": 3.0,
+     "rev": 3145.5,
+     "np": 269.32,
+     "dps": 2.0,
      "px": 0.675
     },
     {
      "fy": "FY21",
      "end": "2021-12-31",
      "t": {
-      "dps": "Y"
+      "rev": "B",
+      "np": "B",
+      "dps": "B"
      },
      "s": {
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1171",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1171",
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1171"
      },
-     "dps": 5.0,
+     "rev": 2624.7,
+     "np": 438.71,
+     "dps": 3.0,
      "px": 0.535
     },
     {
      "fy": "FY22",
      "end": "2022-12-31",
      "t": {
-      "rev": "Y",
-      "np": "Y",
+      "rev": "B",
+      "np": "B",
+      "dps": "B",
       "equity": "Y",
       "debt": "Y",
-      "capex": "Y",
-      "dps": "Y"
+      "capex": "Y"
      },
      "s": {
-      "rev": "Yahoo annual statements",
-      "np": "Yahoo annual statements",
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1171",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1171",
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1171",
       "equity": "Yahoo annual statements",
       "debt": "Yahoo annual statements",
-      "capex": "Yahoo annual statements",
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+      "capex": "Yahoo annual statements"
      },
-     "rev": 1520.38,
+     "rev": 2643.48,
      "np": 460.19,
+     "dps": 8.5,
      "equity": 8959.19,
      "debt": 2458.05,
      "capex": 52.52,
-     "dps": 0.0,
      "px": 0.615
     },
     {
      "fy": "FY23",
      "end": "2023-12-31",
      "t": {
-      "rev": "Y",
-      "np": "Y",
+      "rev": "B",
+      "np": "B",
+      "dps": "B",
       "equity": "Y",
       "debt": "Y",
-      "capex": "Y",
-      "dps": "Y"
+      "capex": "Y"
      },
      "s": {
-      "rev": "Yahoo annual statements",
-      "np": "Yahoo annual statements",
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1171",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1171",
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1171",
       "equity": "Yahoo annual statements",
       "debt": "Yahoo annual statements",
-      "capex": "Yahoo annual statements",
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+      "capex": "Yahoo annual statements"
      },
-     "rev": 1037.34,
+     "rev": 2821.28,
      "np": 491.81,
+     "dps": 3.5,
      "equity": 9838.03,
      "debt": 2431.24,
      "capex": 83.09,
-     "dps": 8.5,
      "px": 0.71
     },
     {
      "fy": "FY24",
      "end": "2024-12-31",
      "t": {
-      "rev": "Y",
-      "np": "Y",
+      "rev": "B",
+      "np": "B",
+      "dps": "B",
       "equity": "Y",
       "debt": "Y",
-      "capex": "Y",
-      "dps": "Y"
+      "capex": "Y"
      },
      "s": {
-      "rev": "Yahoo annual statements",
-      "np": "Yahoo annual statements",
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1171",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1171",
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1171",
       "equity": "Yahoo annual statements",
       "debt": "Yahoo annual statements",
-      "capex": "Yahoo annual statements",
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+      "capex": "Yahoo annual statements"
      },
-     "rev": 1648.2,
-     "np": 406.78,
+     "rev": 3706.81,
+     "np": 406.7,
+     "dps": 4.55,
      "equity": 9777.85,
      "debt": 1533.16,
      "capex": 76.7,
-     "dps": 6.25,
      "px": 0.74
     },
     {
@@ -2817,25 +3134,76 @@
    ],
    "annual": [
     {
+     "fy": "FY18",
+     "end": "2018-04-30",
+     "rev": 5660.59,
+     "np": 230.45,
+     "dps": 16.0,
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1562"
+    },
+    {
+     "fy": "FY19",
+     "end": "2019-04-30",
+     "rev": 4214.88,
+     "np": 206.25,
+     "dps": 11.5,
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1562"
+    },
+    {
+     "fy": "FY20",
+     "end": "2020-06-30",
+     "rev": 4653.47,
+     "np": 134.24,
+     "dps": 8.0,
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1562"
+    },
+    {
+     "fy": "FY21",
+     "end": "2021-06-30",
+     "rev": 4829.15,
+     "np": 182.06,
+     "dps": 8.0,
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1562"
+    },
+    {
+     "fy": "FY22",
+     "end": "2022-06-30",
+     "rev": 5232.51,
+     "np": 161.57,
+     "dps": 7.0,
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1562"
+    },
+    {
      "fy": "FY23",
+     "end": "2023-06-30",
      "rev": 6099.66,
-     "np": 225.33,
-     "tier": "Y",
-     "src": "Yahoo annual statements"
+     "np": 221.92,
+     "dps": 9.0,
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1562"
     },
     {
      "fy": "FY24",
-     "rev": 6356.11,
-     "np": 217.98,
-     "tier": "Y",
-     "src": "Yahoo annual statements"
+     "end": "2024-06-30",
+     "rev": 6307.75,
+     "np": 220.43,
+     "dps": 7.0,
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1562"
     },
     {
      "fy": "FY25",
+     "end": "2025-06-30",
      "rev": 6461.03,
      "np": 237.01,
-     "tier": "Y",
-     "src": "Yahoo annual statements"
+     "dps": 8.0,
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1562"
     },
     {
      "fy": "FY26",
@@ -2860,161 +3228,191 @@
     },
     {
      "fy": "FY18",
-     "end": "2018-06-30",
+     "end": "2018-04-30",
      "t": {
-      "dps": "Y"
+      "rev": "B",
+      "np": "B",
+      "dps": "B"
      },
      "s": {
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1562",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1562",
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1562"
      },
-     "dps": 14.44,
-     "px": 2.359
+     "rev": 5660.59,
+     "np": 230.45,
+     "dps": 16.0,
+     "px": 2.022
     },
     {
      "fy": "FY19",
-     "end": "2019-06-30",
+     "end": "2019-04-30",
      "t": {
-      "dps": "Y"
+      "rev": "B",
+      "np": "B",
+      "dps": "B"
      },
      "s": {
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1562",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1562",
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1562"
      },
-     "dps": 14.921,
-     "px": 2.657
+     "rev": 4214.88,
+     "np": 206.25,
+     "dps": 11.5,
+     "px": 2.532
     },
     {
      "fy": "FY20",
      "end": "2020-06-30",
      "t": {
-      "dps": "Y"
+      "rev": "B",
+      "np": "B",
+      "dps": "B"
      },
      "s": {
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1562",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1562",
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1562"
      },
-     "dps": 12.033,
+     "rev": 4653.47,
+     "np": 134.24,
+     "dps": 8.0,
      "px": 2.118
     },
     {
      "fy": "FY21",
      "end": "2021-06-30",
      "t": {
-      "dps": "Y"
+      "rev": "B",
+      "np": "B",
+      "dps": "B"
      },
      "s": {
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1562",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1562",
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1562"
      },
-     "dps": 7.778,
+     "rev": 4829.15,
+     "np": 182.06,
+     "dps": 8.0,
      "px": 1.925
     },
     {
      "fy": "FY22",
      "end": "2022-06-30",
      "t": {
-      "dps": "Y"
+      "rev": "B",
+      "np": "B",
+      "dps": "B"
      },
      "s": {
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1562",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1562",
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1562"
      },
-     "dps": 3.889,
+     "rev": 5232.51,
+     "np": 161.57,
+     "dps": 7.0,
      "px": 1.779
     },
     {
      "fy": "FY23",
      "end": "2023-06-30",
      "t": {
-      "rev": "Y",
-      "np": "Y",
+      "rev": "B",
+      "np": "B",
+      "dps": "B",
       "equity": "Y",
       "ca": "Y",
       "cl": "Y",
       "debt": "Y",
-      "capex": "Y",
-      "dps": "Y"
+      "capex": "Y"
      },
      "s": {
-      "rev": "Yahoo annual statements",
-      "np": "Yahoo annual statements",
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1562",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1562",
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1562",
       "equity": "Yahoo annual statements",
       "ca": "Yahoo annual statements",
       "cl": "Yahoo annual statements",
       "debt": "Yahoo annual statements",
-      "capex": "Yahoo annual statements",
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+      "capex": "Yahoo annual statements"
      },
      "rev": 6099.66,
-     "np": 225.33,
+     "np": 221.92,
+     "dps": 9.0,
      "equity": 1072.11,
      "ca": 1922.3,
      "cl": 1553.92,
      "debt": 1518.21,
      "capex": 185.19,
-     "dps": 9.314,
      "px": 1.304
     },
     {
      "fy": "FY24",
      "end": "2024-06-30",
      "t": {
-      "rev": "Y",
-      "np": "Y",
+      "rev": "B",
+      "np": "B",
+      "dps": "B",
       "equity": "Y",
       "ca": "Y",
       "cl": "Y",
       "debt": "Y",
-      "capex": "Y",
-      "dps": "Y"
+      "capex": "Y"
      },
      "s": {
-      "rev": "Yahoo annual statements",
-      "np": "Yahoo annual statements",
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1562",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1562",
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1562",
       "equity": "Yahoo annual statements",
       "ca": "Yahoo annual statements",
       "cl": "Yahoo annual statements",
       "debt": "Yahoo annual statements",
-      "capex": "Yahoo annual statements",
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+      "capex": "Yahoo annual statements"
      },
-     "rev": 6356.11,
-     "np": 217.98,
+     "rev": 6307.75,
+     "np": 220.43,
+     "dps": 7.0,
      "equity": 1155.85,
      "ca": 1929.87,
      "cl": 1652.94,
      "debt": 1442.04,
      "capex": 38.49,
-     "dps": 7.451,
      "px": 1.55
     },
     {
      "fy": "FY25",
      "end": "2025-06-30",
      "t": {
-      "rev": "Y",
-      "np": "Y",
+      "rev": "B",
+      "np": "B",
+      "dps": "B",
       "equity": "Y",
       "ca": "Y",
       "cl": "Y",
       "debt": "Y",
-      "capex": "Y",
-      "dps": "Y"
+      "capex": "Y"
      },
      "s": {
-      "rev": "Yahoo annual statements",
-      "np": "Yahoo annual statements",
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1562",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1562",
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1562",
       "equity": "Yahoo annual statements",
       "ca": "Yahoo annual statements",
       "cl": "Yahoo annual statements",
       "debt": "Yahoo annual statements",
-      "capex": "Yahoo annual statements",
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+      "capex": "Yahoo annual statements"
      },
      "rev": 6461.03,
      "np": 237.01,
+     "dps": 8.0,
      "equity": 1170.94,
      "ca": 1912.9,
      "cl": 1614.66,
      "debt": 1499.73,
      "capex": 100.57,
-     "dps": 8.0,
      "px": 1.3
     },
     {
@@ -3821,25 +4219,67 @@
    ],
    "annual": [
     {
+     "fy": "FY19",
+     "end": "2019-07-31",
+     "rev": 85.22,
+     "np": 18.9,
+     "dps": 3.0,
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5292"
+    },
+    {
+     "fy": "FY20",
+     "end": "2020-07-31",
+     "rev": 219.05,
+     "np": 57.77,
+     "dps": 2.0,
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5292"
+    },
+    {
+     "fy": "FY21",
+     "end": "2021-07-31",
+     "rev": 285.02,
+     "np": 91.54,
+     "dps": 1.67,
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5292"
+    },
+    {
+     "fy": "FY22",
+     "end": "2022-07-31",
+     "rev": 345.63,
+     "np": 106.94,
+     "dps": 2.91,
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5292"
+    },
+    {
      "fy": "FY23",
+     "end": "2023-07-31",
      "rev": 271.74,
      "np": 55.02,
-     "tier": "Y",
-     "src": "Yahoo annual statements"
+     "dps": 0.0,
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5292"
     },
     {
      "fy": "FY24",
-     "rev": 248.4,
-     "np": 15.55,
-     "tier": "Y",
-     "src": "Yahoo annual statements"
+     "end": "2024-07-31",
+     "rev": 248.69,
+     "np": 15.24,
+     "dps": 0.0,
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5292"
     },
     {
      "fy": "FY25",
+     "end": "2025-07-31",
      "rev": 386.18,
-     "np": 40.51,
-     "tier": "Y",
-     "src": "Yahoo annual statements"
+     "np": 40.6,
+     "dps": 0.0,
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5292"
     },
     {
      "fy": "FY26",
@@ -3851,138 +4291,173 @@
    ],
    "history": [
     {
+     "fy": "FY19",
+     "end": "2019-07-31",
+     "t": {
+      "rev": "B",
+      "np": "B",
+      "dps": "B"
+     },
+     "s": {
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5292",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5292",
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5292"
+     },
+     "rev": 85.22,
+     "np": 18.9,
+     "dps": 3.0
+    },
+    {
      "fy": "FY20",
      "end": "2020-07-31",
      "t": {
-      "dps": "Y"
+      "rev": "B",
+      "np": "B",
+      "dps": "B"
      },
      "s": {
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5292",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5292",
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5292"
      },
-     "dps": 1.0,
+     "rev": 219.05,
+     "np": 57.77,
+     "dps": 2.0,
      "px": 2.275
     },
     {
      "fy": "FY21",
      "end": "2021-07-31",
      "t": {
-      "dps": "Y"
+      "rev": "B",
+      "np": "B",
+      "dps": "B"
      },
      "s": {
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5292",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5292",
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5292"
      },
-     "dps": 1.0,
+     "rev": 285.02,
+     "np": 91.54,
+     "dps": 1.67,
      "px": 5.74
     },
     {
      "fy": "FY22",
      "end": "2022-07-31",
      "t": {
-      "dps": "Y"
+      "rev": "B",
+      "np": "B",
+      "dps": "B"
      },
      "s": {
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5292",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5292",
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5292"
      },
-     "dps": 1.67,
+     "rev": 345.63,
+     "np": 106.94,
+     "dps": 2.91,
      "px": 3.98
     },
     {
      "fy": "FY23",
      "end": "2023-07-31",
      "t": {
-      "rev": "Y",
-      "np": "Y",
+      "rev": "B",
+      "np": "B",
+      "dps": "B",
       "equity": "Y",
       "ca": "Y",
       "cl": "Y",
       "debt": "Y",
-      "capex": "Y",
-      "dps": "Y"
+      "capex": "Y"
      },
      "s": {
-      "rev": "Yahoo annual statements",
-      "np": "Yahoo annual statements",
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5292",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5292",
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5292",
       "equity": "Yahoo annual statements",
       "ca": "Yahoo annual statements",
       "cl": "Yahoo annual statements",
       "debt": "Yahoo annual statements",
-      "capex": "Yahoo annual statements",
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+      "capex": "Yahoo annual statements"
      },
      "rev": 271.74,
      "np": 55.02,
+     "dps": 0.0,
      "equity": 420.06,
      "ca": 288.2,
      "cl": 27.87,
      "debt": 1.0,
      "capex": 31.36,
-     "dps": 2.91,
      "px": 3.36
     },
     {
      "fy": "FY24",
      "end": "2024-07-31",
      "t": {
-      "rev": "Y",
-      "np": "Y",
+      "rev": "B",
+      "np": "B",
+      "dps": "B",
       "equity": "Y",
       "ca": "Y",
       "cl": "Y",
       "debt": "Y",
-      "capex": "Y",
-      "dps": "Y"
+      "capex": "Y"
      },
      "s": {
-      "rev": "Yahoo annual statements",
-      "np": "Yahoo annual statements",
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5292",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5292",
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5292",
       "equity": "Yahoo annual statements",
       "ca": "Yahoo annual statements",
       "cl": "Yahoo annual statements",
       "debt": "Yahoo annual statements",
-      "capex": "Yahoo annual statements",
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+      "capex": "Yahoo annual statements"
      },
-     "rev": 248.4,
-     "np": 15.55,
+     "rev": 248.69,
+     "np": 15.24,
+     "dps": 0.0,
      "equity": 435.27,
      "ca": 319.02,
      "cl": 46.34,
      "debt": 0.0,
      "capex": 32.4,
-     "dps": 0.0,
      "px": 2.88
     },
     {
      "fy": "FY25",
      "end": "2025-07-31",
      "t": {
-      "rev": "Y",
-      "np": "Y",
+      "rev": "B",
+      "np": "B",
+      "dps": "B",
       "equity": "Y",
       "ca": "Y",
       "cl": "Y",
       "debt": "Y",
-      "capex": "Y",
-      "dps": "Y"
+      "capex": "Y"
      },
      "s": {
-      "rev": "Yahoo annual statements",
-      "np": "Yahoo annual statements",
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5292",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5292",
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5292",
       "equity": "Yahoo annual statements",
       "ca": "Yahoo annual statements",
       "cl": "Yahoo annual statements",
       "debt": "Yahoo annual statements",
-      "capex": "Yahoo annual statements",
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+      "capex": "Yahoo annual statements"
      },
      "rev": 386.18,
-     "np": 40.51,
+     "np": 40.6,
+     "dps": 0.0,
      "equity": 477.5,
      "ca": 354.17,
      "cl": 119.56,
      "debt": 42.58,
      "capex": 107.08,
-     "dps": 0.0,
      "px": 2.34
     },
     {
@@ -4793,32 +5268,94 @@
    ],
    "annual": [
     {
+     "fy": "FY16",
+     "end": "2016-12-31",
+     "rev": 694.65,
+     "np": 54.93,
+     "dps": 0.0,
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5141"
+    },
+    {
+     "fy": "FY17",
+     "end": "2017-12-31",
+     "rev": 695.49,
+     "np": -143.81,
+     "dps": 0.0,
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5141"
+    },
+    {
+     "fy": "FY18",
+     "end": "2018-12-31",
+     "rev": 937.64,
+     "np": 164.02,
+     "dps": 0.0,
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5141"
+    },
+    {
+     "fy": "FY19",
+     "end": "2019-12-31",
+     "rev": 1046.18,
+     "np": 236.28,
+     "dps": 0.0,
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5141"
+    },
+    {
+     "fy": "FY20",
+     "end": "2020-12-31",
+     "rev": 731.44,
+     "np": 57.59,
+     "dps": 0.0,
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5141"
+    },
+    {
+     "fy": "FY21",
+     "end": "2021-12-31",
+     "rev": 667.74,
+     "np": -318.93,
+     "dps": 1.5,
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5141"
+    },
+    {
      "fy": "FY22",
+     "end": "2022-12-31",
      "rev": 984.18,
-     "np": 121.2,
-     "tier": "Y",
-     "src": "Yahoo annual statements"
+     "np": 124.24,
+     "dps": 3.0,
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5141"
     },
     {
      "fy": "FY23",
+     "end": "2023-12-31",
      "rev": 1112.99,
-     "np": 218.98,
-     "tier": "Y",
-     "src": "Yahoo annual statements"
+     "np": 218.92,
+     "dps": 4.5,
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5141"
     },
     {
      "fy": "FY24",
+     "end": "2024-12-31",
      "rev": 1468.14,
-     "np": 311.14,
-     "tier": "Y",
-     "src": "Yahoo annual statements"
+     "np": 311.08,
+     "dps": 10.0,
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5141"
     },
     {
      "fy": "FY25",
+     "end": "2025-12-31",
      "rev": 938.07,
      "np": 206.15,
-     "tier": "Y",
-     "src": "Yahoo annual statements"
+     "dps": 14.0,
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5141"
     }
    ],
    "history": [
@@ -4826,11 +5363,17 @@
      "fy": "FY16",
      "end": "2016-12-31",
      "t": {
-      "dps": "Y"
+      "rev": "B",
+      "np": "B",
+      "dps": "B"
      },
      "s": {
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5141",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5141",
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5141"
      },
+     "rev": 694.65,
+     "np": 54.93,
      "dps": 0.0,
      "px": 0.407
     },
@@ -4838,11 +5381,17 @@
      "fy": "FY17",
      "end": "2017-12-31",
      "t": {
-      "dps": "Y"
+      "rev": "B",
+      "np": "B",
+      "dps": "B"
      },
      "s": {
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5141",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5141",
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5141"
      },
+     "rev": 695.49,
+     "np": -143.81,
      "dps": 0.0,
      "px": 0.647
     },
@@ -4850,11 +5399,17 @@
      "fy": "FY18",
      "end": "2018-12-31",
      "t": {
-      "dps": "Y"
+      "rev": "B",
+      "np": "B",
+      "dps": "B"
      },
      "s": {
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5141",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5141",
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5141"
      },
+     "rev": 937.64,
+     "np": 164.02,
      "dps": 0.0,
      "px": 0.514
     },
@@ -4862,11 +5417,17 @@
      "fy": "FY19",
      "end": "2019-12-31",
      "t": {
-      "dps": "Y"
+      "rev": "B",
+      "np": "B",
+      "dps": "B"
      },
      "s": {
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5141",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5141",
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5141"
      },
+     "rev": 1046.18,
+     "np": 236.28,
      "dps": 0.0,
      "px": 2.51
     },
@@ -4874,11 +5435,17 @@
      "fy": "FY20",
      "end": "2020-12-31",
      "t": {
-      "dps": "Y"
+      "rev": "B",
+      "np": "B",
+      "dps": "B"
      },
      "s": {
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5141",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5141",
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5141"
      },
+     "rev": 731.44,
+     "np": 57.59,
      "dps": 0.0,
      "px": 1.18
     },
@@ -4886,11 +5453,17 @@
      "fy": "FY21",
      "end": "2021-12-31",
      "t": {
-      "dps": "Y"
+      "rev": "B",
+      "np": "B",
+      "dps": "B"
      },
      "s": {
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5141",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5141",
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5141"
      },
+     "rev": 667.74,
+     "np": -318.93,
      "dps": 1.5,
      "px": 0.805
     },
@@ -4898,132 +5471,132 @@
      "fy": "FY22",
      "end": "2022-12-31",
      "t": {
-      "rev": "Y",
-      "np": "Y",
+      "rev": "B",
+      "np": "B",
+      "dps": "B",
       "equity": "Y",
       "ca": "Y",
       "cl": "Y",
       "debt": "Y",
-      "capex": "Y",
-      "dps": "Y"
+      "capex": "Y"
      },
      "s": {
-      "rev": "Yahoo annual statements",
-      "np": "Yahoo annual statements",
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5141",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5141",
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5141",
       "equity": "Yahoo annual statements",
       "ca": "Yahoo annual statements",
       "cl": "Yahoo annual statements",
       "debt": "Yahoo annual statements",
-      "capex": "Yahoo annual statements",
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+      "capex": "Yahoo annual statements"
      },
      "rev": 984.18,
-     "np": 121.2,
+     "np": 124.24,
+     "dps": 3.0,
      "equity": 1445.97,
      "ca": 856.93,
      "cl": 373.47,
      "debt": 403.0,
      "capex": 27.69,
-     "dps": 1.5,
      "px": 1.31
     },
     {
      "fy": "FY23",
      "end": "2023-12-31",
      "t": {
-      "rev": "Y",
-      "np": "Y",
+      "rev": "B",
+      "np": "B",
+      "dps": "B",
       "equity": "Y",
       "ca": "Y",
       "cl": "Y",
       "debt": "Y",
-      "capex": "Y",
-      "dps": "Y"
+      "capex": "Y"
      },
      "s": {
-      "rev": "Yahoo annual statements",
-      "np": "Yahoo annual statements",
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5141",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5141",
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5141",
       "equity": "Yahoo annual statements",
       "ca": "Yahoo annual statements",
       "cl": "Yahoo annual statements",
       "debt": "Yahoo annual statements",
-      "capex": "Yahoo annual statements",
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+      "capex": "Yahoo annual statements"
      },
      "rev": 1112.99,
-     "np": 218.98,
+     "np": 218.92,
+     "dps": 4.5,
      "equity": 1652.54,
      "ca": 1007.09,
      "cl": 424.65,
      "debt": 238.26,
      "capex": 34.83,
-     "dps": 3.0,
      "px": 1.6
     },
     {
      "fy": "FY24",
      "end": "2024-12-31",
      "t": {
-      "rev": "Y",
-      "np": "Y",
+      "rev": "B",
+      "np": "B",
+      "dps": "B",
       "equity": "Y",
       "ca": "Y",
       "cl": "Y",
       "debt": "Y",
-      "capex": "Y",
-      "dps": "Y"
+      "capex": "Y"
      },
      "s": {
-      "rev": "Yahoo annual statements",
-      "np": "Yahoo annual statements",
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5141",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5141",
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5141",
       "equity": "Yahoo annual statements",
       "ca": "Yahoo annual statements",
       "cl": "Yahoo annual statements",
       "debt": "Yahoo annual statements",
-      "capex": "Yahoo annual statements",
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+      "capex": "Yahoo annual statements"
      },
      "rev": 1468.14,
-     "np": 311.14,
+     "np": 311.08,
+     "dps": 10.0,
      "equity": 1874.87,
      "ca": 1271.81,
      "cl": 487.69,
      "debt": 117.19,
      "capex": 71.1,
-     "dps": 6.0,
      "px": 2.09
     },
     {
      "fy": "FY25",
      "end": "2025-12-31",
      "t": {
-      "rev": "Y",
-      "np": "Y",
+      "rev": "B",
+      "np": "B",
+      "dps": "B",
       "equity": "Y",
       "ca": "Y",
       "cl": "Y",
       "debt": "Y",
-      "capex": "Y",
-      "dps": "Y"
+      "capex": "Y"
      },
      "s": {
-      "rev": "Yahoo annual statements",
-      "np": "Yahoo annual statements",
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5141",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5141",
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5141",
       "equity": "Yahoo annual statements",
       "ca": "Yahoo annual statements",
       "cl": "Yahoo annual statements",
       "debt": "Yahoo annual statements",
-      "capex": "Yahoo annual statements",
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+      "capex": "Yahoo annual statements"
      },
      "rev": 938.07,
      "np": 206.15,
+     "dps": 14.0,
      "equity": 1880.57,
      "ca": 1122.18,
      "cl": 221.2,
      "debt": 32.19,
      "capex": 54.48,
-     "dps": 14.0,
      "px": 1.69
     }
    ],
@@ -5131,6 +5704,60 @@
    ],
    "annual": [
     {
+     "fy": "FY16",
+     "end": "2016-12-31",
+     "rev": 8365.33,
+     "np": 335.27,
+     "dps": 0.0,
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/4324"
+    },
+    {
+     "fy": "FY17",
+     "end": "2017-12-31",
+     "rev": 11583.47,
+     "np": 909.22,
+     "dps": 2.0,
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/4324"
+    },
+    {
+     "fy": "FY18",
+     "end": "2018-12-31",
+     "rev": 11241.24,
+     "np": 30.84,
+     "dps": 0.0,
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/4324"
+    },
+    {
+     "fy": "FY19",
+     "end": "2019-12-31",
+     "rev": 12637.32,
+     "np": 34.98,
+     "dps": 0.0,
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/4324"
+    },
+    {
+     "fy": "FY20",
+     "end": "2020-12-31",
+     "rev": 7176.15,
+     "np": 250.98,
+     "dps": 4.0,
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/4324"
+    },
+    {
+     "fy": "FY21",
+     "end": "2021-12-31",
+     "rev": 12006.04,
+     "np": 82.67,
+     "dps": 0.0,
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/4324"
+    },
+    {
      "fy": "FY22",
      "rev": 21142.29,
      "np": -157.64,
@@ -5139,17 +5766,21 @@
     },
     {
      "fy": "FY23",
+     "end": "2023-12-31",
      "rev": 15399.24,
      "np": -488.57,
-     "tier": "Y",
-     "src": "Yahoo annual statements"
+     "dps": 0.0,
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/4324"
     },
     {
      "fy": "FY24",
+     "end": "2024-12-31",
      "rev": 17211.7,
      "np": -357.56,
-     "tier": "Y",
-     "src": "Yahoo annual statements"
+     "dps": 0.0,
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/4324"
     },
     {
      "fy": "FY25",
@@ -5164,11 +5795,17 @@
      "fy": "FY16",
      "end": "2016-12-31",
      "t": {
-      "dps": "Y"
+      "rev": "B",
+      "np": "B",
+      "dps": "B"
      },
      "s": {
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/4324",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/4324",
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/4324"
      },
+     "rev": 8365.33,
+     "np": 335.27,
      "dps": 0.0,
      "px": 2.03
     },
@@ -5176,35 +5813,53 @@
      "fy": "FY17",
      "end": "2017-12-31",
      "t": {
-      "dps": "Y"
+      "rev": "B",
+      "np": "B",
+      "dps": "B"
      },
      "s": {
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/4324",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/4324",
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/4324"
      },
-     "dps": 0.0,
+     "rev": 11583.47,
+     "np": 909.22,
+     "dps": 2.0,
      "px": 16.3
     },
     {
      "fy": "FY18",
      "end": "2018-12-31",
      "t": {
-      "dps": "Y"
+      "rev": "B",
+      "np": "B",
+      "dps": "B"
      },
      "s": {
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/4324",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/4324",
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/4324"
      },
-     "dps": 1.696,
+     "rev": 11241.24,
+     "np": 30.84,
+     "dps": 0.0,
      "px": 4.66
     },
     {
      "fy": "FY19",
      "end": "2019-12-31",
      "t": {
-      "dps": "Y"
+      "rev": "B",
+      "np": "B",
+      "dps": "B"
      },
      "s": {
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/4324",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/4324",
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/4324"
      },
+     "rev": 12637.32,
+     "np": 34.98,
      "dps": 0.0,
      "px": 4.22
     },
@@ -5212,24 +5867,36 @@
      "fy": "FY20",
      "end": "2020-12-31",
      "t": {
-      "dps": "Y"
+      "rev": "B",
+      "np": "B",
+      "dps": "B"
      },
      "s": {
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/4324",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/4324",
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/4324"
      },
-     "dps": 0.0,
+     "rev": 7176.15,
+     "np": 250.98,
+     "dps": 4.0,
      "px": 5.99
     },
     {
      "fy": "FY21",
      "end": "2021-12-31",
      "t": {
-      "dps": "Y"
+      "rev": "B",
+      "np": "B",
+      "dps": "B"
      },
      "s": {
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/4324",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/4324",
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/4324"
      },
-     "dps": 3.393,
+     "rev": 12006.04,
+     "np": 82.67,
+     "dps": 0.0,
      "px": 3.87
     },
     {
@@ -5269,66 +5936,66 @@
      "fy": "FY23",
      "end": "2023-12-31",
      "t": {
-      "rev": "Y",
-      "np": "Y",
+      "rev": "B",
+      "np": "B",
+      "dps": "B",
       "equity": "Y",
       "ca": "Y",
       "cl": "Y",
       "debt": "Y",
-      "capex": "Y",
-      "dps": "Y"
+      "capex": "Y"
      },
      "s": {
-      "rev": "Yahoo annual statements",
-      "np": "Yahoo annual statements",
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/4324",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/4324",
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/4324",
       "equity": "Yahoo annual statements",
       "ca": "Yahoo annual statements",
       "cl": "Yahoo annual statements",
       "debt": "Yahoo annual statements",
-      "capex": "Yahoo annual statements",
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+      "capex": "Yahoo annual statements"
      },
      "rev": 15399.24,
      "np": -488.57,
+     "dps": 0.0,
      "equity": 1402.57,
      "ca": 3294.85,
      "cl": 3730.62,
      "debt": 1720.88,
      "capex": 244.61,
-     "dps": 0.0,
      "px": 3.07
     },
     {
      "fy": "FY24",
      "end": "2024-12-31",
      "t": {
-      "rev": "Y",
-      "np": "Y",
+      "rev": "B",
+      "np": "B",
+      "dps": "B",
       "equity": "Y",
       "ca": "Y",
       "cl": "Y",
       "debt": "Y",
-      "capex": "Y",
-      "dps": "Y"
+      "capex": "Y"
      },
      "s": {
-      "rev": "Yahoo annual statements",
-      "np": "Yahoo annual statements",
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/4324",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/4324",
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/4324",
       "equity": "Yahoo annual statements",
       "ca": "Yahoo annual statements",
       "cl": "Yahoo annual statements",
       "debt": "Yahoo annual statements",
-      "capex": "Yahoo annual statements",
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+      "capex": "Yahoo annual statements"
      },
      "rev": 17211.7,
      "np": -357.56,
+     "dps": 0.0,
      "equity": 1150.18,
      "ca": 1559.98,
      "cl": 2251.64,
      "debt": 1433.74,
      "capex": 98.51,
-     "dps": 0.0,
      "px": 2.15
     },
     {
@@ -5759,32 +6426,84 @@
    ],
    "annual": [
     {
+     "fy": "FY17",
+     "end": "2017-08-31",
+     "rev": 47416.9,
+     "np": 6904.0,
+     "dps": 61.0,
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5347"
+    },
+    {
+     "fy": "FY18",
+     "end": "2018-12-31",
+     "rev": 50392.5,
+     "np": 3723.7,
+     "dps": 53.27,
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5347"
+    },
+    {
+     "fy": "FY19",
+     "end": "2019-12-31",
+     "rev": 50939.7,
+     "np": 4529.2,
+     "dps": 100.0,
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5347"
+    },
+    {
+     "fy": "FY20",
+     "end": "2020-12-31",
+     "rev": 43976.0,
+     "np": 3592.7,
+     "dps": 80.0,
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5347"
+    },
+    {
+     "fy": "FY21",
+     "end": "2021-12-31",
+     "rev": 52629.5,
+     "np": 3661.8,
+     "dps": 40.0,
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5347"
+    },
+    {
      "fy": "FY22",
-     "rev": 50867.7,
+     "end": "2022-12-31",
+     "rev": 66785.3,
      "np": 3463.3,
-     "tier": "Y",
-     "src": "Yahoo annual statements"
+     "dps": 46.0,
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5347"
     },
     {
      "fy": "FY23",
+     "end": "2023-12-31",
      "rev": 53066.9,
      "np": 2770.3,
-     "tier": "Y",
-     "src": "Yahoo annual statements"
+     "dps": 46.0,
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5347"
     },
     {
      "fy": "FY24",
+     "end": "2024-12-31",
      "rev": 56737.1,
-     "np": 3978.2,
-     "tier": "Y",
-     "src": "Yahoo annual statements"
+     "np": 4698.6,
+     "dps": 51.0,
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5347"
     },
     {
      "fy": "FY25",
+     "end": "2025-12-31",
      "rev": 67723.1,
      "np": 4768.1,
-     "tier": "Y",
-     "src": "Yahoo annual statements"
+     "tier": "B",
+     "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5347"
     }
    ],
    "history": [
@@ -5802,169 +6521,199 @@
     },
     {
      "fy": "FY17",
-     "end": "2017-12-31",
+     "end": "2017-08-31",
      "t": {
-      "dps": "Y"
+      "rev": "B",
+      "np": "B",
+      "dps": "B"
      },
      "s": {
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5347",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5347",
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5347"
      },
+     "rev": 47416.9,
+     "np": 6904.0,
      "dps": 61.0,
-     "px": 15.26
+     "px": 14.28
     },
     {
      "fy": "FY18",
      "end": "2018-12-31",
      "t": {
-      "dps": "Y"
+      "rev": "B",
+      "np": "B",
+      "dps": "B"
      },
      "s": {
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5347",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5347",
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5347"
      },
-     "dps": 51.68,
+     "rev": 50392.5,
+     "np": 3723.7,
+     "dps": 53.27,
      "px": 13.6
     },
     {
      "fy": "FY19",
      "end": "2019-12-31",
      "t": {
-      "dps": "Y"
+      "rev": "B",
+      "np": "B",
+      "dps": "B"
      },
      "s": {
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5347",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5347",
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5347"
      },
-     "dps": 53.0,
+     "rev": 50939.7,
+     "np": 4529.2,
+     "dps": 100.0,
      "px": 13.26
     },
     {
      "fy": "FY20",
      "end": "2020-12-31",
      "t": {
-      "dps": "Y"
+      "rev": "B",
+      "np": "B",
+      "dps": "B"
      },
      "s": {
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5347",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5347",
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5347"
      },
-     "dps": 92.0,
+     "rev": 43976.0,
+     "np": 3592.7,
+     "dps": 80.0,
      "px": 10.42
     },
     {
      "fy": "FY21",
      "end": "2021-12-31",
      "t": {
-      "dps": "Y"
+      "rev": "B",
+      "np": "B",
+      "dps": "B"
      },
      "s": {
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5347",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5347",
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5347"
      },
-     "dps": 80.0,
+     "rev": 52629.5,
+     "np": 3661.8,
+     "dps": 40.0,
      "px": 9.34
     },
     {
      "fy": "FY22",
      "end": "2022-12-31",
      "t": {
-      "rev": "Y",
-      "np": "Y",
+      "rev": "B",
+      "np": "B",
+      "dps": "B",
       "equity": "Y",
       "ca": "Y",
       "cl": "Y",
       "debt": "Y",
-      "capex": "Y",
-      "dps": "Y"
+      "capex": "Y"
      },
      "s": {
-      "rev": "Yahoo annual statements",
-      "np": "Yahoo annual statements",
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5347",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5347",
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5347",
       "equity": "Yahoo annual statements",
       "ca": "Yahoo annual statements",
       "cl": "Yahoo annual statements",
       "debt": "Yahoo annual statements",
-      "capex": "Yahoo annual statements",
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+      "capex": "Yahoo annual statements"
      },
-     "rev": 50867.7,
+     "rev": 66785.3,
      "np": 3463.3,
+     "dps": 46.0,
      "equity": 58517.1,
      "ca": 45056.2,
      "cl": 37597.3,
      "debt": 63882.2,
      "capex": 8574.7,
-     "dps": 38.0,
      "px": 9.63
     },
     {
      "fy": "FY23",
      "end": "2023-12-31",
      "t": {
-      "rev": "Y",
-      "np": "Y",
+      "rev": "B",
+      "np": "B",
+      "dps": "B",
       "equity": "Y",
       "ca": "Y",
       "cl": "Y",
       "debt": "Y",
-      "capex": "Y",
-      "dps": "Y"
+      "capex": "Y"
      },
      "s": {
-      "rev": "Yahoo annual statements",
-      "np": "Yahoo annual statements",
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5347",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5347",
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5347",
       "equity": "Yahoo annual statements",
       "ca": "Yahoo annual statements",
       "cl": "Yahoo annual statements",
       "debt": "Yahoo annual statements",
-      "capex": "Yahoo annual statements",
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+      "capex": "Yahoo annual statements"
      },
      "rev": 53066.9,
      "np": 2770.3,
+     "dps": 46.0,
      "equity": 48987.8,
      "ca": 39550.9,
      "cl": 38056.9,
      "debt": 61770.2,
      "capex": 10599.2,
-     "dps": 44.0,
      "px": 10.04
     },
     {
      "fy": "FY24",
      "end": "2024-12-31",
      "t": {
-      "rev": "Y",
-      "np": "Y",
+      "rev": "B",
+      "np": "B",
+      "dps": "B",
       "equity": "Y",
       "ca": "Y",
       "cl": "Y",
       "debt": "Y",
-      "capex": "Y",
-      "dps": "Y"
+      "capex": "Y"
      },
      "s": {
-      "rev": "Yahoo annual statements",
-      "np": "Yahoo annual statements",
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5347",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5347",
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5347",
       "equity": "Yahoo annual statements",
       "ca": "Yahoo annual statements",
       "cl": "Yahoo annual statements",
       "debt": "Yahoo annual statements",
-      "capex": "Yahoo annual statements",
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+      "capex": "Yahoo annual statements"
      },
      "rev": 56737.1,
-     "np": 3978.2,
+     "np": 4698.6,
+     "dps": 51.0,
      "equity": 49812.7,
      "ca": 39154.9,
      "cl": 39805.6,
      "debt": 57406.6,
      "capex": 11184.2,
-     "dps": 53.0,
      "px": 14.94
     },
     {
      "fy": "FY25",
      "end": "2025-12-31",
      "t": {
-      "rev": "Y",
-      "np": "Y",
+      "rev": "B",
+      "np": "B",
       "equity": "Y",
       "ca": "Y",
       "cl": "Y",
@@ -5973,8 +6722,8 @@
       "dps": "Y"
      },
      "s": {
-      "rev": "Yahoo annual statements",
-      "np": "Yahoo annual statements",
+      "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5347",
+      "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5347",
       "equity": "Yahoo annual statements",
       "ca": "Yahoo annual statements",
       "cl": "Yahoo annual statements",
