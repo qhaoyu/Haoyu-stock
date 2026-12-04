@@ -413,7 +413,8 @@
   "fixed_pe": 15,
   "currency": "USD",
   "country": "US",
-  "exchange": "NYSE"
+  "exchange": "NYSE",
+  "sec_cik": 34088
  },
  {
   "code": "CVX",

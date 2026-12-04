@@ -71,7 +71,7 @@ def fy_end_dates(fye_month, n, last):
 
 def sec_annual(cfg):
     """Annual figures from SEC XBRL company facts (10-K, tier A). Values in millions; dps in cents."""
-    cik = sec_cik(cfg["code"])
+    cik = cfg.get("sec_cik") or sec_cik(cfg["code"])
     if not cik:
         raise RuntimeError("ticker not in SEC list")
     facts = sec_get(f"https://data.sec.gov/api/xbrl/companyfacts/CIK{cik:010d}.json")["facts"].get("us-gaap", {})
@@ -112,8 +112,8 @@ def sec_annual(cfg):
         "ca": (["AssetsCurrent"], "USD", False),
         "cl": (["LiabilitiesCurrent"], "USD", False),
         "ltd": (["LongTermDebt"], "USD", False),
-        "ltdnc": (["LongTermDebtNoncurrent"], "USD", False),
-        "ltdc": (["LongTermDebtCurrent", "DebtCurrent"], "USD", False),
+        "ltdnc": (["LongTermDebtNoncurrent", "LongTermDebtAndCapitalLeaseObligations"], "USD", False),
+        "ltdc": (["LongTermDebtCurrent", "DebtCurrent", "LongTermDebtAndCapitalLeaseObligationsCurrent"], "USD", False),
         "stb": (["ShortTermBorrowings", "CommercialPaper"], "USD", False),
         "capex": (["PaymentsToAcquirePropertyPlantAndEquipment", "PaymentsToAcquireProductiveAssets"], "USD", True),
         "dps": (["CommonStockDividendsPerShareDeclared", "CommonStockDividendsPerShareCashPaid"], "USD/shares", True),
