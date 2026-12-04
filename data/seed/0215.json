@@ -100,5 +100,12 @@
    "Order book",
    "Unbilled EPCC order book RM2.18bn (Sep 2026)."
   ]
- ]
+ ],
+ "industry_pe": {
+  "v": 28.7,
+  "name": "Asian Electrical",
+  "date": "2026-10-06",
+  "tier": "B",
+  "src": "Simply Wall St valuation page, data 2026-10-06: https://simplywall.st/stocks/my/capital-goods/klse-slvest/solarvest-holdings-berhad-shares/valuation"
+ }
 }

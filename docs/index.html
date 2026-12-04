@@ -76,7 +76,7 @@ details{margin-top:16px;font-size:14px}summary{cursor:pointer;font-weight:600;pa
     <div><h3>Flags</h3><ul id="flags"></ul></div>
   </div>
   <details><summary>Source trail, every figure</summary><div class="scroll"><table id="trail"></table></div></details>
-  <p class="note">Tier A = Bursa filing, or press directly quoting it · B = aggregator or analyst note · D = derived by calculation · Y = Yahoo auto-scan, unverified · U = your input. Not investment advice.</p>
+  <p class="note">Tier A = exchange filing (Bursa, SEC 10-Q/10-K…), or press directly quoting it · B = aggregator or analyst note · D = derived by calculation · Y = Yahoo auto-scan, unverified · U = your input. Not investment advice.</p>
 </section>
 </main>
 
@@ -87,7 +87,10 @@ const $ = id => document.getElementById(id);
 const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const ok = v => v != null && isFinite(v);
 const f = (v, d = 2) => ok(v) ? v.toFixed(d) : '—';
-const rm = v => ok(v) ? 'RM ' + v.toFixed(2) : '<span class="na">—</span>';
+const SYM = {MYR: 'RM ', USD: '$', SGD: 'S$', HKD: 'HK$', EUR: '€', GBP: '£', JPY: '¥'};
+let CUR = 'RM ';
+const setCur = s => CUR = SYM[s.currency] ?? ((s.currency || 'RM') + ' ');
+const rm = v => ok(v) ? CUR + v.toFixed(2) : '<span class="na">—</span>';
 const NA = '<span class="na">—</span>';
 const sg = (v, d = 1, suf = '%') => ok(v) ? `<span class="${v >= 0 ? 'up' : 'dn'}">${v >= 0 ? '+' : ''}${v.toFixed(d)}${suf}</span>` : NA;
 // sheet growth formula: IF(old<0, -((new-old)/old)*100, ((new-old)/old)*100)
@@ -111,7 +114,8 @@ function ctx(s) {
     eps: ttm / sh * 100,
     epsFY: last ? last.np / sh * 100 : null,
     epsN: ann.length >= 5 ? ann.reduce((a, r) => a + r.np, 0) / ann.length / sh * 100 : null,
-    bv: s.balance.naps, ipe: u.ipe, tp: u.tp};
+    bv: s.balance.naps, tp: u.tp,
+    ipe: ok(u.ipe) ? u.ipe : s.industry_pe && s.industry_pe.v, ipeU: ok(u.ipe)};
   c.pe = c.eps > 0 ? price / (c.eps / 100) : null;
   c.g15 = c.eps > 0 && c.bv > 0 ? Math.sqrt(15 * 1.5 * (c.eps / 100) * c.bv) : null;
   c.gpe = c.eps > 0 && c.bv > 0 && ok(c.ipe) ? Math.sqrt(c.ipe * 1.5 * (c.eps / 100) * c.bv) : null;
@@ -136,8 +140,11 @@ const ROWS = [
   ['ROI on TP (years)', 'your TP ÷ EPS', (s, c) => c.eps < 0 ? RUGI : ok(c.tp) ? f(c.tp / (c.eps / 100), 1) : NA],
   ['g', 'P/E and intrinsic value'],
   ['Stock P/E', 'price ÷ EPS TTM', (s, c) => c.eps < 0 ? RUGI : f(c.pe, 1) + 'x'],
-  ['Industry P/E', 'your input, no verified source', (s, c) => inp(s, 'ipe', c.ipe, 0.5, 'enter')],
-  ['Stock P/E − industry P/E', 'plus = dearer than industry', (s, c) => ok(c.pe) && ok(c.ipe) ? sg(c.pe - c.ipe, 1, 'x') : NA],
+  ['Industry P/E', 'Simply Wall St industry average; type to override', (s, c) => { const x = s.industry_pe || {};
+    const top = c.ipeU ? `<b>${f(c.ipe, 1)}x</b>${tag('U', 'Your input')}` : ok(x.v) ? `<b>${f(x.v, 1)}x</b>${tag(x.tier, x.src)}` : NA;
+    return `${top}<br><small class="na">${c.ipeU ? 'your input' : esc(x.name || 'no source yet')}${!c.ipeU && x.date ? ', ' + esc(x.date) : ''}</small><br>` + inp(s, 'ipe', c.u.ipe, 0.5, 'override'); }],
+  ['Tracked peers median P/E', 'cross-check: stocks on this board in the same sector', (s, c) => { const v = PEER[s.code]; return v ? `${f(v.m, 1)}x<br><small class="na">${v.n} peers</small>` : '<span class="na">no peer on board yet</span>'; }],
+  ['Stock P/E − industry P/E', 'minus (green) = cheaper than industry', (s, c) => ok(c.pe) && ok(c.ipe) ? `<span class="${c.pe <= c.ipe ? 'up' : 'dn'}">${c.pe - c.ipe >= 0 ? '+' : ''}${f(c.pe - c.ipe, 1)}x</span>` : NA],
   ['Intrinsic value', 'industry P/E × EPS', (s, c) => c.eps < 0 ? RUGI : rm(c.ivpe)],
   ['Diff in value', 'IV − current price', (s, c) => diff(c.ivpe, c.price)],
   ['IV fixed 15', '√(15 × 1.5 × EPS × book value)', (s, c) => c.eps < 0 ? RUGI : rm(c.g15)],
@@ -174,35 +181,42 @@ const ROWS = [
   ['Analyst TP', 'reference only, % diff same formula', (s, c) => (s.analyst_tp || []).map(a => `${rm(a.tp)}${tag('B', a.src)} ${tpd(c.price, a.tp)}<br><small class="na">${esc(a.house)}, ${esc(a.call)}, ${esc(a.date)}</small>`).join('<br>') || '<span class="na">none found</span>'],
 ];
 
+let PEER = {};
 function render() {
   const S = D.stocks, C = S.map(ctx);
-  $('meta').textContent = `${S.length} Bursa stocks · data ${D.generated}${D.preview ? ' · preview: prices from press, scan not live yet' : ''}`;
+  PEER = {};
+  S.forEach((s, i) => {
+    const pes = S.map((t, j) => j !== i && t.sector === s.sector && ok(C[j].pe) ? C[j].pe : null).filter(ok).sort((a, b) => a - b);
+    if (pes.length) PEER[s.code] = {n: pes.length, m: pes.length % 2 ? pes[pes.length >> 1] : (pes[pes.length / 2 - 1] + pes[pes.length / 2]) / 2};
+  });
+  $('meta').textContent = `${S.length} stocks · data ${D.generated}${D.preview ? ' · preview: prices from press, scan not live yet' : ''}`;
   const under = S.filter((s, i) => ok(C[i].g15) && C[i].g15 > C[i].price).map(s => s.short);
   const loss = S.filter((s, i) => C[i].eps < 0).map(s => s.short);
   $('finding').textContent = (under.length ? `${under.join(', ')} trades below its fixed-15 value` : 'No stock trades below its fixed-15 value')
     + (loss.length ? `; ${loss.join(', ')} is loss-making` : '');
   $('sub').textContent = 'IV fixed 15 is your Graham-number formula. A price far above it means the market is paying for growth, not for today’s earnings and book value.';
   $('strip').innerHTML = S.map((s, i) => {
-    const c = C[i], mx = c.price * 2, pos = v => Math.max(1, Math.min(99, v / mx * 100));
+    setCur(s); const c = C[i], mx = c.price * 2, pos = v => Math.max(1, Math.min(99, v / mx * 100));
     const iv = c.eps < 0 ? 'RUGI' : rm(c.g15);
     return `<div class="sc"><b>${esc(s.short)}</b> <span class="s">${esc(s.code)}</span>
       <div class="s">Price ${rm(c.price)} · IV15 ${iv}${ok(c.g15) ? ' (' + (c.g15 >= c.price ? '+' : '') + f((c.g15 - c.price) / c.price * 100, 0) + '%)' : ''}</div>
       <div class="bar"><i class="px" style="left:50%"></i>${ok(c.g15) ? `<i class="iv" style="left:${pos(c.g15)}%"></i>` : ''}${ok(c.tp) ? `<i class="tp" style="left:${pos(c.tp)}%"></i>` : ''}</div>
       <div class="s">TP ${ok(c.tp) ? rm(c.tp) + ' · ' + tpd(c.price, c.tp) : 'not set'}</div></div>`;
   }).join('');
-  let h = '<thead><tr><th>Measure<small>formula</small></th>' + S.map(s => `<th>${esc(s.short)}<small>${esc(s.code)} · ${esc(s.sector)}</small></th>`).join('') + '</tr></thead><tbody>';
+  let h = '<thead><tr><th>Measure<small>formula</small></th>' + S.map(s => `<th>${esc(s.short)}<small>${esc(s.market || '')} ${esc(s.code)} · ${esc(s.sector)}</small></th>`).join('') + '</tr></thead><tbody>';
   for (const r of ROWS) {
     if (r[0] === 'g') { h += `<tr class="g"><td colspan="${S.length + 1}">${esc(r[1])}</td></tr>`; continue; }
-    h += `<tr><td class="l">${esc(r[0])}<small>${esc(r[1])}</small></td>` + S.map((s, i) => `<td>${r[2](s, C[i])}</td>`).join('') + '</tr>';
+    h += `<tr><td class="l">${esc(r[0])}<small>${esc(r[1])}</small></td>` + S.map((s, i) => { setCur(s); return `<td>${r[2](s, C[i])}</td>`; }).join('') + '</tr>';
   }
   $('board').innerHTML = h + '</tbody>';
   $('flags').innerHTML = S.flatMap(s => (s.flags || []).map(x => `<li><b>${esc(s.short)}: ${esc(x[0])}.</b> ${esc(x[1])}</li>`)).join('');
   $('trail').innerHTML = '<tr><th>Figure</th><th>Tier</th><th>Source</th></tr>' + S.flatMap(s =>
     s.quarters.map(q => [`${s.short} quarter to ${q.end}: revenue ${q.rev}m, net profit ${q.np}m`, q.tier, q.src])
-      .concat([[`${s.short} balance ${s.balance.asof}: ${s.balance.shares}m shares, NAPS RM${s.balance.naps}`, s.balance.tier, s.balance.src],
-               [`${s.short} price RM${s.price} (${s.price_date})`, s.price_tier || 'B', s.price_src || 'Yahoo daily close']])
+      .concat([[`${s.short} balance ${s.balance.asof}: ${s.balance.shares}m shares, NAPS ${s.balance.naps}`, s.balance.tier, s.balance.src],
+               [`${s.short} price ${s.price} ${s.currency || ''} (${s.price_date})`, s.price_tier || 'B', s.price_src || 'Yahoo daily close']])
       .concat((s.annual || []).map(a => [`${s.short} ${a.fy}: revenue ${a.rev}m, net profit ${a.np}m`, a.tier || 'B', a.src]))
-      .concat((s.analyst_tp || []).map(a => [`${s.short} analyst TP RM${a.tp} (${a.house}, ${a.call})`, 'B', a.src])))
+      .concat(s.industry_pe ? [[`${s.short} industry P/E ${s.industry_pe.v ?? 'n/a'} (${s.industry_pe.name})`, s.industry_pe.tier, s.industry_pe.src]] : [])
+      .concat((s.analyst_tp || []).map(a => [`${s.short} analyst TP ${a.tp} (${a.house}, ${a.call})`, 'B', a.src])))
     .map(r => `<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td><td>${esc(r[2])}</td></tr>`).join('');
 }
 

@@ -39,8 +39,9 @@ def scan(cfg, seed):
 
     try:
         cur = t.fast_info["currency"]
-        if cur and cur != "MYR":
-            raise RuntimeError(f"price currency {cur}, expected MYR")
+        want = cfg.get("currency", "MYR")
+        if cur and cur != want:
+            raise RuntimeError(f"price currency {cur}, expected {want}")
     except KeyError:
         pass
 
@@ -148,6 +149,7 @@ def scan(cfg, seed):
         "naps_prev": seed.get("naps_prev"),
         "ratios": seed.get("ratios", {}),
         "analyst_tp": seed.get("analyst_tp", []),
+        "industry_pe": seed.get("industry_pe"),
         "flags": seed.get("flags", []),
         "metrics": metrics,
         "alerts": alerts,

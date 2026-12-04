@@ -104,5 +104,12 @@
    "Takeover of GENM failed",
    "Genting fell short of 75% of Genting Malaysia; GENM stays listed (The Edge)."
   ]
- ]
+ ],
+ "industry_pe": {
+  "v": null,
+  "name": "loss-making, SWS uses P/S",
+  "date": "2026-10-20",
+  "tier": "B",
+  "src": "Simply Wall St valuation page, data 2026-10-20: https://simplywall.st/stocks/my/consumer-services/klse-genting/genting-berhad-shares/valuation"
+ }
 }

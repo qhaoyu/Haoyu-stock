@@ -8,7 +8,8 @@
   "fye": "30 Jun",
   "fye_month": 6,
   "fixed_pe": 15,
-  "peer_pe": null
+  "currency": "MYR",
+  "market": "Bursa"
  },
  {
   "code": "3182",
@@ -19,7 +20,8 @@
   "fye": "31 Dec",
   "fye_month": 12,
   "fixed_pe": 15,
-  "peer_pe": null
+  "currency": "MYR",
+  "market": "Bursa"
  },
  {
   "code": "5286",
@@ -30,7 +32,8 @@
   "fye": "31 Dec",
   "fye_month": 12,
   "fixed_pe": 15,
-  "peer_pe": null
+  "currency": "MYR",
+  "market": "Bursa"
  },
  {
   "code": "0215",
@@ -41,6 +44,7 @@
   "fye": "31 Mar",
   "fye_month": 3,
   "fixed_pe": 15,
-  "peer_pe": null
+  "currency": "MYR",
+  "market": "Bursa"
  }
 ]

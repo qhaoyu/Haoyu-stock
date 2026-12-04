@@ -182,5 +182,12 @@
    "date": "2026-11-27",
    "src": "Quoted in The Edge, 27 Nov 2026"
   }
- ]
+ ],
+ "industry_pe": {
+  "v": 13.9,
+  "name": "Asian Specialty Retail",
+  "date": "2026-10-02",
+  "tier": "B",
+  "src": "Simply Wall St valuation page, data 2026-10-02: https://simplywall.st/stocks/my/retail/klse-padini/padini-holdings-berhad-shares/valuation"
+ }
 }
