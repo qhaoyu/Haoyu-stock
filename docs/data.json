@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-04 12:42 MYT",
- "generated_iso": "2026-12-04T12:42:52.731467+08:00",
+ "generated": "2026-12-04 13:14 MYT",
+ "generated_iso": "2026-12-04T13:14:55.515518+08:00",
  "stocks": [
   {
    "code": "7052",
@@ -11,7 +11,9 @@
    "fye": "30 Jun",
    "fye_month": 6,
    "fixed_pe": 15,
-   "peer_pe": null,
+   "currency": "MYR",
+   "country": "MY",
+   "exchange": "Bursa",
    "price": 1.06,
    "price_date": "2026-12-04",
    "p3m": 1.08,
@@ -181,6 +183,13 @@
      "src": "Quoted in The Edge, 27 Nov 2026"
     }
    ],
+   "industry_pe": {
+    "v": 13.9,
+    "name": "Asian Specialty Retail",
+    "date": "2026-10-02",
+    "tier": "B",
+    "src": "Simply Wall St valuation page, data 2026-10-02: https://simplywall.st/stocks/my/retail/klse-padini/padini-holdings-berhad-shares/valuation"
+   },
    "flags": [
     [
      "Earnings falling",
@@ -222,7 +231,9 @@
    "fye": "31 Dec",
    "fye_month": 12,
    "fixed_pe": 15,
-   "peer_pe": null,
+   "currency": "MYR",
+   "country": "MY",
+   "exchange": "Bursa",
    "price": 1.33,
    "price_date": "2026-12-04",
    "p3m": 2.04,
@@ -325,6 +336,13 @@
     "div_yield_5y": null
    },
    "analyst_tp": [],
+   "industry_pe": {
+    "v": null,
+    "name": "loss-making, SWS uses P/S",
+    "date": "2026-10-20",
+    "tier": "B",
+    "src": "Simply Wall St valuation page, data 2026-10-20: https://simplywall.st/stocks/my/consumer-services/klse-genting/genting-berhad-shares/valuation"
+   },
    "flags": [
     [
      "Rights issue pending",
@@ -364,8 +382,10 @@
    "fye": "31 Dec",
    "fye_month": 12,
    "fixed_pe": 15,
-   "peer_pe": null,
-   "price": 5.54,
+   "currency": "MYR",
+   "country": "MY",
+   "exchange": "Bursa",
+   "price": 5.55,
    "price_date": "2026-12-04",
    "p3m": 5.7,
    "p6m": 4.69,
@@ -453,6 +473,13 @@
      "src": "Quoted in The Star, 2 Nov 2026"
     }
    ],
+   "industry_pe": {
+    "v": 50.9,
+    "name": "Asian Semiconductor",
+    "date": "2026-06-04",
+    "tier": "B",
+    "src": "Simply Wall St valuation page, data 2026-06-04: https://simplywall.st/stocks/my/semiconductors/klse-mi/mi-technovation-berhad-shares/valuation"
+   },
    "flags": [
     [
      "Mi Material spin-off",
@@ -486,8 +513,10 @@
    "fye": "31 Mar",
    "fye_month": 3,
    "fixed_pe": 15,
-   "peer_pe": null,
-   "price": 3.64,
+   "currency": "MYR",
+   "country": "MY",
+   "exchange": "Bursa",
+   "price": 3.63,
    "price_date": "2026-12-04",
    "p3m": 3.17,
    "p6m": 3.0,
@@ -582,6 +611,13 @@
     "div_yield_5y": null
    },
    "analyst_tp": [],
+   "industry_pe": {
+    "v": 28.7,
+    "name": "Asian Electrical",
+    "date": "2026-10-06",
+    "tier": "B",
+    "src": "Simply Wall St valuation page, data 2026-10-06: https://simplywall.st/stocks/my/capital-goods/klse-slvest/solarvest-holdings-berhad-shares/valuation"
+   },
    "flags": [
     [
      "Share base growing",
