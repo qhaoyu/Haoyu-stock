@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-04 13:30 MYT",
- "generated_iso": "2026-12-04T13:30:49.578241+08:00",
+ "generated": "2026-12-04 13:36 MYT",
+ "generated_iso": "2026-12-04T13:36:02.329676+08:00",
  "stocks": [
   {
    "code": "7052",
@@ -751,7 +751,13 @@
    "naps_prev": null,
    "ratios": {},
    "analyst_tp": [],
-   "industry_pe": null,
+   "industry_pe": {
+    "v": 9.5,
+    "name": "Asian Banks",
+    "date": "2026-12-02",
+    "tier": "B",
+    "src": "Simply Wall St valuation page, data 2026-12-02: https://simplywall.st/stocks/my/banks/klse-maybank/malayan-banking-berhad-shares/valuation"
+   },
    "flags": [
     [
      "Unverified (tier Y)",
@@ -877,7 +883,13 @@
    "naps_prev": null,
    "ratios": {},
    "analyst_tp": [],
-   "industry_pe": null,
+   "industry_pe": {
+    "v": 9.5,
+    "name": "Asian Banks (from Maybank page; CIMB page blank)",
+    "date": "2026-12-02",
+    "tier": "B",
+    "src": "Simply Wall St valuation page, data 2026-12-02: https://simplywall.st/stocks/my/banks/klse-maybank/malayan-banking-berhad-shares/valuation"
+   },
    "flags": [
     [
      "Unverified (tier Y)",
@@ -1003,7 +1015,13 @@
    "naps_prev": null,
    "ratios": {},
    "analyst_tp": [],
-   "industry_pe": null,
+   "industry_pe": {
+    "v": 10.5,
+    "name": "Asian Banks",
+    "date": "2026-09-09",
+    "tier": "B",
+    "src": "Simply Wall St valuation page, data 2026-09-09: https://simplywall.st/stocks/my/banks/klse-mbsb/mbsb-berhad-shares/valuation"
+   },
    "flags": [
     [
      "Unverified (tier Y)",
@@ -1129,7 +1147,13 @@
    "naps_prev": null,
    "ratios": {},
    "analyst_tp": [],
-   "industry_pe": null,
+   "industry_pe": {
+    "v": 21.4,
+    "name": "Asian Hospitality (stale)",
+    "date": "2024-12-25",
+    "tier": "B",
+    "src": "Simply Wall St valuation page, data 2024-12-25: https://simplywall.st/stocks/my/consumer-services/klse-magnum/magnum-berhad-shares/valuation"
+   },
    "flags": [
     [
      "Unverified (tier Y)",
@@ -1255,7 +1279,13 @@
    "naps_prev": null,
    "ratios": {},
    "analyst_tp": [],
-   "industry_pe": null,
+   "industry_pe": {
+    "v": 21.4,
+    "name": "Asian Hospitality (from Magnum page, stale)",
+    "date": "2024-12-25",
+    "tier": "B",
+    "src": "Simply Wall St valuation page, data 2024-12-25: https://simplywall.st/stocks/my/consumer-services/klse-magnum/magnum-berhad-shares/valuation"
+   },
    "flags": [
     [
      "Unverified (tier Y)",
@@ -1381,7 +1411,13 @@
    "naps_prev": null,
    "ratios": {},
    "analyst_tp": [],
-   "industry_pe": null,
+   "industry_pe": {
+    "v": 18.6,
+    "name": "MY Machinery (stale)",
+    "date": "2025-05-29",
+    "tier": "B",
+    "src": "Simply Wall St valuation page, data 2025-05-29: https://simplywall.st/stocks/my/capital-goods/klse-penta/pentamaster-corporation-berhad-shares/valuation"
+   },
    "flags": [
     [
      "Unverified (tier Y)",
@@ -1635,7 +1671,13 @@
    "naps_prev": null,
    "ratios": {},
    "analyst_tp": [],
-   "industry_pe": null,
+   "industry_pe": {
+    "v": 20.2,
+    "name": "MY Machinery (stale)",
+    "date": "2025-06-13",
+    "tier": "B",
+    "src": "Simply Wall St valuation page, data 2025-06-13: https://simplywall.st/stocks/my/capital-goods/klse-uwc/uwc-berhad-shares/valuation"
+   },
    "flags": [
     [
      "Unverified (tier Y)",
@@ -1887,7 +1929,13 @@
    "naps_prev": null,
    "ratios": {},
    "analyst_tp": [],
-   "industry_pe": null,
+   "industry_pe": {
+    "v": 16.5,
+    "name": "Asian Energy Services",
+    "date": "2026-12-03",
+    "tier": "B",
+    "src": "Simply Wall St valuation page, data 2026-12-03: https://simplywall.st/stocks/my/energy/klse-armada/bumi-armada-berhad-shares/valuation"
+   },
    "flags": [
     [
      "Unverified (tier Y)",
@@ -2013,7 +2061,13 @@
    "naps_prev": null,
    "ratios": {},
    "analyst_tp": [],
-   "industry_pe": null,
+   "industry_pe": {
+    "v": 14.9,
+    "name": "Asian Energy Services",
+    "date": "2026-10-23",
+    "tier": "B",
+    "src": "Simply Wall St valuation page, data 2026-10-23: https://simplywall.st/stocks/my/energy/klse-dayang/dayang-enterprise-holdings-bhd-shares/valuation"
+   },
    "flags": [
     [
      "Unverified (tier Y)",
@@ -2139,7 +2193,13 @@
    "naps_prev": null,
    "ratios": {},
    "analyst_tp": [],
-   "industry_pe": null,
+   "industry_pe": {
+    "v": 9.7,
+    "name": "Asian Oil and Gas",
+    "date": "2026-11-27",
+    "tier": "B",
+    "src": "Simply Wall St valuation page, data 2026-11-27: https://simplywall.st/stocks/my/energy/klse-hengyuan/hengyuan-refining-company-berhad-shares/valuation"
+   },
    "flags": [
     [
      "Unverified (tier Y)",
@@ -2265,7 +2325,13 @@
    "naps_prev": null,
    "ratios": {},
    "analyst_tp": [],
-   "industry_pe": null,
+   "industry_pe": {
+    "v": 11.5,
+    "name": "Asian Oil and Gas",
+    "date": "2026-10-17",
+    "tier": "B",
+    "src": "Simply Wall St valuation page, data 2026-10-17: https://simplywall.st/stocks/my/energy/klse-hibiscs/hibiscus-petroleum-berhad-shares/valuation"
+   },
    "flags": [
     [
      "Unverified (tier Y)",
@@ -2391,7 +2457,13 @@
    "naps_prev": null,
    "ratios": {},
    "analyst_tp": [],
-   "industry_pe": null,
+   "industry_pe": {
+    "v": 15.4,
+    "name": "Asian Electric Utilities (stale)",
+    "date": "2025-02-15",
+    "tier": "B",
+    "src": "Simply Wall St valuation page, data 2025-02-15: https://simplywall.st/stocks/my/utilities/klse-tenaga/tenaga-nasional-berhad-shares/valuation"
+   },
    "flags": [
     [
      "Unverified (tier Y)",
@@ -2517,7 +2589,13 @@
    "naps_prev": null,
    "ratios": {},
    "analyst_tp": [],
-   "industry_pe": null,
+   "industry_pe": {
+    "v": 10.4,
+    "name": "MY Food",
+    "date": "2026-12-03",
+    "tier": "B",
+    "src": "Simply Wall St valuation page, data 2026-12-03: https://simplywall.st/stocks/my/food-beverage-tobacco/klse-cck/cck-consolidated-holdings-berhad-shares/valuation"
+   },
    "flags": [
     [
      "Unverified (tier Y)",
@@ -2643,7 +2721,13 @@
    "naps_prev": null,
    "ratios": {},
    "analyst_tp": [],
-   "industry_pe": null,
+   "industry_pe": {
+    "v": 29.4,
+    "name": "US Software",
+    "date": "2026-12-03",
+    "tier": "B",
+    "src": "Simply Wall St valuation page, data 2026-12-03: https://simplywall.st/stocks/us/software/nasdaq-msft/microsoft"
+   },
    "flags": [
     [
      "Unverified (tier Y)",
@@ -2769,7 +2853,13 @@
    "naps_prev": null,
    "ratios": {},
    "analyst_tp": [],
-   "industry_pe": null,
+   "industry_pe": {
+    "v": 10.9,
+    "name": "US Interactive Media and Services",
+    "date": "2026-12-01",
+    "tier": "B",
+    "src": "Simply Wall St valuation page, data 2026-12-01: https://simplywall.st/stocks/us/media/nasdaq-googl/alphabet"
+   },
    "flags": [
     [
      "Unverified (tier Y)",
@@ -2895,7 +2985,13 @@
    "naps_prev": null,
    "ratios": {},
    "analyst_tp": [],
-   "industry_pe": null,
+   "industry_pe": {
+    "v": 10.9,
+    "name": "US Interactive Media and Services",
+    "date": "2026-12-01",
+    "tier": "B",
+    "src": "Simply Wall St valuation page, data 2026-12-01: https://simplywall.st/stocks/us/media/nasdaq-meta/meta-platforms/valuation"
+   },
    "flags": [
     [
      "Unverified (tier Y)",
@@ -3021,7 +3117,13 @@
    "naps_prev": null,
    "ratios": {},
    "analyst_tp": [],
-   "industry_pe": null,
+   "industry_pe": {
+    "v": 11.2,
+    "name": "US Banks",
+    "date": "2026-11-27",
+    "tier": "B",
+    "src": "Simply Wall St valuation page, data 2026-11-27: https://simplywall.st/stocks/us/banks/nyse-jpm/jpmorgan-chase/valuation"
+   },
    "flags": [
     [
      "Unverified (tier Y)",
@@ -3147,7 +3249,13 @@
    "naps_prev": null,
    "ratios": {},
    "analyst_tp": [],
-   "industry_pe": null,
+   "industry_pe": {
+    "v": 14.6,
+    "name": "US Diversified Financial",
+    "date": "2026-12-02",
+    "tier": "B",
+    "src": "Simply Wall St valuation page, data 2026-12-02: https://simplywall.st/stocks/us/diversified-financials/nyse-brk.b/berkshire-hathaway/valuation"
+   },
    "flags": [
     [
      "Unverified (tier Y)",
@@ -3274,7 +3382,13 @@
    "naps_prev": null,
    "ratios": {},
    "analyst_tp": [],
-   "industry_pe": null,
+   "industry_pe": {
+    "v": 15.6,
+    "name": "Diversified Financial industry avg",
+    "date": "2026-07-16",
+    "tier": "B",
+    "src": "Simply Wall St valuation page, data 2026-07-16: https://simplywall.st/stocks/us/diversified-financials/nyse-v/visa/news/visa-v-stock-looks-pricey-despite-a-10-fair-value-gap"
+   },
    "flags": [
     [
      "Unverified (tier Y)",
@@ -3400,7 +3514,13 @@
    "naps_prev": null,
    "ratios": {},
    "analyst_tp": [],
-   "industry_pe": null,
+   "industry_pe": {
+    "v": 17.2,
+    "name": "US Pharmaceuticals",
+    "date": "2026-12-03",
+    "tier": "B",
+    "src": "Simply Wall St valuation page, data 2026-12-03: https://simplywall.st/stocks/us/pharmaceuticals-biotech/nyse-jnj/johnson-johnson"
+   },
    "flags": [
     [
      "Unverified (tier Y)",
@@ -3526,7 +3646,13 @@
    "naps_prev": null,
    "ratios": {},
    "analyst_tp": [],
-   "industry_pe": null,
+   "industry_pe": {
+    "v": 19.1,
+    "name": "US Biotechs",
+    "date": "2026-12-02",
+    "tier": "B",
+    "src": "Simply Wall St valuation page, data 2026-12-02: https://simplywall.st/stocks/us/pharmaceuticals-biotech/nyse-abbv/abbvie"
+   },
    "flags": [
     [
      "Unverified (tier Y)",
@@ -3652,7 +3778,13 @@
    "naps_prev": null,
    "ratios": {},
    "analyst_tp": [],
-   "industry_pe": null,
+   "industry_pe": {
+    "v": 22.6,
+    "name": "US Healthcare",
+    "date": "2026-11-30",
+    "tier": "B",
+    "src": "Simply Wall St valuation page, data 2026-11-30: https://simplywall.st/stocks/us/healthcare/nyse-unh/unitedhealth-group"
+   },
    "flags": [
     [
      "Unverified (tier Y)",
@@ -3778,7 +3910,13 @@
    "naps_prev": null,
    "ratios": {},
    "analyst_tp": [],
-   "industry_pe": null,
+   "industry_pe": {
+    "v": 17.2,
+    "name": "Global Beverage",
+    "date": "2026-12-01",
+    "tier": "B",
+    "src": "Simply Wall St valuation page, data 2026-12-01: https://simplywall.st/stocks/us/food-beverage-tobacco/nyse-ko/coca-cola"
+   },
    "flags": [
     [
      "Unverified (tier Y)",
@@ -3904,7 +4042,13 @@
    "naps_prev": null,
    "ratios": {},
    "analyst_tp": [],
-   "industry_pe": null,
+   "industry_pe": {
+    "v": 17.6,
+    "name": "Global Household Products",
+    "date": "2026-11-27",
+    "tier": "B",
+    "src": "Simply Wall St valuation page, data 2026-11-27: https://simplywall.st/stocks/us/household/nyse-pg/procter-gamble"
+   },
    "flags": [
     [
      "Unverified (tier Y)",
@@ -4030,7 +4174,13 @@
    "naps_prev": null,
    "ratios": {},
    "analyst_tp": [],
-   "industry_pe": null,
+   "industry_pe": {
+    "v": 23.4,
+    "name": "US Consumer Retailing (stale)",
+    "date": "2026-02-16",
+    "tier": "B",
+    "src": "Simply Wall St valuation page, data 2026-02-16: https://simplywall.st/stocks/us/consumer-retailing/nasdaq-cost/costco-wholesale/valuation"
+   },
    "flags": [
     [
      "Unverified (tier Y)",
@@ -4156,7 +4306,13 @@
    "naps_prev": null,
    "ratios": {},
    "analyst_tp": [],
-   "industry_pe": null,
+   "industry_pe": {
+    "v": 10.0,
+    "name": "US Oil and Gas",
+    "date": "2026-11-23",
+    "tier": "B",
+    "src": "Simply Wall St valuation page, data 2026-11-23: https://simplywall.st/stocks/us/energy/nyse-xom/exxon-mobil"
+   },
    "flags": [
     [
      "Unverified (tier Y)",
@@ -4282,7 +4438,13 @@
    "naps_prev": null,
    "ratios": {},
    "analyst_tp": [],
-   "industry_pe": null,
+   "industry_pe": {
+    "v": 9.9,
+    "name": "US Oil and Gas",
+    "date": "2026-12-01",
+    "tier": "B",
+    "src": "Simply Wall St valuation page, data 2026-12-01: https://simplywall.st/stocks/us/energy/nyse-cvx/chevron"
+   },
    "flags": [
     [
      "Unverified (tier Y)",
