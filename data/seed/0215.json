@@ -47,6 +47,51 @@
  },
  "annual": [
   {
+   "fy": "FY20",
+   "end": "2020-03-31",
+   "rev": 215.87,
+   "np": 11.45,
+   "dps": 0.0,
+   "tier": "B",
+   "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/0215"
+  },
+  {
+   "fy": "FY21",
+   "end": "2021-03-31",
+   "rev": 224.29,
+   "np": 16.14,
+   "dps": 1.0,
+   "tier": "B",
+   "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/0215"
+  },
+  {
+   "fy": "FY22",
+   "end": "2022-03-31",
+   "rev": 177.75,
+   "np": 6.91,
+   "dps": 0.0,
+   "tier": "B",
+   "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/0215"
+  },
+  {
+   "fy": "FY23",
+   "end": "2023-03-31",
+   "rev": 365.54,
+   "np": 19.77,
+   "dps": 0.0,
+   "tier": "B",
+   "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/0215"
+  },
+  {
+   "fy": "FY24",
+   "end": "2024-03-31",
+   "rev": 492.6,
+   "np": 32.26,
+   "dps": 0.0,
+   "tier": "B",
+   "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/0215"
+  },
+  {
    "fy": "FY25",
    "rev": 536.82,
    "np": 51.94,

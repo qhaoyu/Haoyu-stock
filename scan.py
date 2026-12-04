@@ -34,7 +34,7 @@ def price_ago(hist, days):
     return round(float(sub.iloc[-1]), 3) if len(sub) else None
 
 
-SEC_UA = {"User-Agent": "Haoyu-stock dashboard github.com/qhaoyu/Haoyu-stock"}
+SEC_UA = {"User-Agent": "Haoyu-stock scan-bot scan-bot@users.noreply.github.com", "Accept-Encoding": "identity"}
 _SEC_MAP = None
 
 

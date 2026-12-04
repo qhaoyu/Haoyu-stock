@@ -2,7 +2,80 @@
  "unverified": true,
  "quarters": [],
  "balance": null,
- "annual": [],
+ "annual": [
+  {
+   "fy": "FY18",
+   "end": "2018-04-30",
+   "rev": 5660.59,
+   "np": 230.45,
+   "dps": 16.0,
+   "tier": "B",
+   "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1562"
+  },
+  {
+   "fy": "FY19",
+   "end": "2019-04-30",
+   "rev": 4214.88,
+   "np": 206.25,
+   "dps": 11.5,
+   "tier": "B",
+   "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1562"
+  },
+  {
+   "fy": "FY20",
+   "end": "2020-06-30",
+   "rev": 4653.47,
+   "np": 134.24,
+   "dps": 8.0,
+   "tier": "B",
+   "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1562"
+  },
+  {
+   "fy": "FY21",
+   "end": "2021-06-30",
+   "rev": 4829.15,
+   "np": 182.06,
+   "dps": 8.0,
+   "tier": "B",
+   "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1562"
+  },
+  {
+   "fy": "FY22",
+   "end": "2022-06-30",
+   "rev": 5232.51,
+   "np": 161.57,
+   "dps": 7.0,
+   "tier": "B",
+   "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1562"
+  },
+  {
+   "fy": "FY23",
+   "end": "2023-06-30",
+   "rev": 6099.66,
+   "np": 221.92,
+   "dps": 9.0,
+   "tier": "B",
+   "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1562"
+  },
+  {
+   "fy": "FY24",
+   "end": "2024-06-30",
+   "rev": 6307.75,
+   "np": 220.43,
+   "dps": 7.0,
+   "tier": "B",
+   "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1562"
+  },
+  {
+   "fy": "FY25",
+   "end": "2025-06-30",
+   "rev": 6461.03,
+   "np": 237.01,
+   "dps": 8.0,
+   "tier": "B",
+   "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/1562"
+  }
+ ],
  "dps_fy": null,
  "dps_prev": null,
  "ratios": {},

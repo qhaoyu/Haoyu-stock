@@ -2,7 +2,71 @@
  "unverified": true,
  "quarters": [],
  "balance": null,
- "annual": [],
+ "annual": [
+  {
+   "fy": "FY19",
+   "end": "2019-07-31",
+   "rev": 85.22,
+   "np": 18.9,
+   "dps": 3.0,
+   "tier": "B",
+   "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5292"
+  },
+  {
+   "fy": "FY20",
+   "end": "2020-07-31",
+   "rev": 219.05,
+   "np": 57.77,
+   "dps": 2.0,
+   "tier": "B",
+   "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5292"
+  },
+  {
+   "fy": "FY21",
+   "end": "2021-07-31",
+   "rev": 285.02,
+   "np": 91.54,
+   "dps": 1.67,
+   "tier": "B",
+   "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5292"
+  },
+  {
+   "fy": "FY22",
+   "end": "2022-07-31",
+   "rev": 345.63,
+   "np": 106.94,
+   "dps": 2.91,
+   "tier": "B",
+   "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5292"
+  },
+  {
+   "fy": "FY23",
+   "end": "2023-07-31",
+   "rev": 271.74,
+   "np": 55.02,
+   "dps": 0.0,
+   "tier": "B",
+   "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5292"
+  },
+  {
+   "fy": "FY24",
+   "end": "2024-07-31",
+   "rev": 248.69,
+   "np": 15.24,
+   "dps": 0.0,
+   "tier": "B",
+   "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5292"
+  },
+  {
+   "fy": "FY25",
+   "end": "2025-07-31",
+   "rev": 386.18,
+   "np": 40.6,
+   "dps": 0.0,
+   "tier": "B",
+   "src": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://www.klsescreener.com/v2/stocks/view/5292"
+  }
+ ],
  "dps_fy": null,
  "dps_prev": null,
  "ratios": {},
