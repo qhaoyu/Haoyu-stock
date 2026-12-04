@@ -1,2 +1,2 @@
-yfinance
-pandas
+yfinance==1.8.0
+pandas==3.1.2
