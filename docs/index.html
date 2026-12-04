@@ -101,6 +101,15 @@ const save = () => { try { localStorage.setItem('svb', JSON.stringify(store)); }
 const RUGI = '<span class="dn">RUGI</span>';
 
 let D;
+const GCAP = 15, DR = 0.10, TG = 0.03, YRS = 10;
+// value today of EPS growing at g for YRS years, then at tg forever, discounted at r
+const dcf = (e, g, r, tg) => { let v = 0, x = e; for (let t = 1; t <= YRS; t++) { x *= 1 + g; v += x / Math.pow(1 + r, t); } return v + x * (1 + tg) / (r - tg) / Math.pow(1 + r, YRS); };
+function impliedG(p, e, r, tg) {
+  let lo = -0.5, hi = 1.0;
+  if (dcf(e, lo, r, tg) > p) return lo * 100; if (dcf(e, hi, r, tg) < p) return hi * 100;
+  for (let i = 0; i < 60; i++) { const m = (lo + hi) / 2; if (dcf(e, m, r, tg) > p) hi = m; else lo = m; }
+  return (lo + hi) / 2 * 100;
+}
 function ctx(s) {
   const u = store[s.code] || {};
   const q4 = s.quarters.slice(-4), sh = s.balance.shares;
@@ -121,6 +130,17 @@ function ctx(s) {
   c.gpe = c.eps > 0 && c.bv > 0 && ok(c.ipe) ? Math.sqrt(c.ipe * 1.5 * (c.eps / 100) * c.bv) : null;
   c.ivpe = ok(c.ipe) && c.eps > 0 ? c.ipe * c.eps / 100 : null;
   c.gN = c.epsN > 0 && c.bv > 0 ? Math.sqrt(15 * 1.5 * (c.epsN / 100) * c.bv) : null;
+  // historical growth: net profit CAGR over the longest span on file, up to 10 years
+  const a10 = ann.slice(-11), a0 = a10[0], yrs = a10.length - 1;
+  c.gSpan = yrs; c.gBasis = yrs >= 1 ? `${a0.fy}–${last.fy}` : '';
+  c.gHist = yrs >= 1 && a0.np > 0 && last.np > 0 ? (Math.pow(last.np / a0.np, 1 / yrs) - 1) * 100 : null;
+  c.gU = ok(u.g);
+  c.g = c.gU ? u.g : ok(c.gHist) ? Math.max(0, Math.min(GCAP, c.gHist)) : null;
+  c.ggr = c.eps > 0 && ok(c.g) ? c.eps / 100 * (8.5 + 2 * c.g) : null;
+  c.r = s.discount_rate ?? DR; c.tg = s.terminal_growth ?? TG;
+  c.gImp = c.eps > 0 ? impliedG(price, c.eps / 100, c.r, c.tg) : null;
+  const ivs = [c.ivpe, c.g15, c.gpe, c.gN, c.ggr].filter(v => ok(v) && v > 0);
+  c.lo = ivs.length ? Math.min(...ivs) : null; c.hi = ivs.length ? Math.max(...ivs) : null; c.nIv = ivs.length;
   return c;
 }
 const diff = (iv, p) => ok(iv) ? `${sg(iv - p, 2, '')}<br><small>${sg((iv - p) / p * 100)}</small>` : NA;
@@ -153,6 +173,12 @@ const ROWS = [
   ['Diff in value, fixed 15', 'IV fixed 15 − current price', (s, c) => diff(c.g15, c.price)],
   ['Diff in value, follow P/E', 'IV follow P/E − current price', (s, c) => diff(c.gpe, c.price)],
   ['IV fixed 15 on normalised EPS', 'smooths one bad or good year', (s, c) => c.epsN < 0 ? RUGI : ok(c.gN) ? `${rm(c.gN)}<br><small>${sg((c.gN - c.price) / c.price * 100)}</small>` : NA],
+  ['g', 'Growth methods'],
+  ['Historical growth g', 'net profit CAGR, longest span on file (max 10 yrs)', (s, c) => ok(c.gHist) ? sg(c.gHist) + tag('D', 'Net profit CAGR ' + c.gBasis) + `<br><small class="na">${esc(c.gBasis)}${c.gSpan < 3 ? ', short history' : ''}</small>` : c.gSpan >= 1 ? '<span class="na">n/m (loss year)</span>' : NA],
+  ['g used', `historical, capped 0–${GCAP}%; type to override`, (s, c) => (ok(c.g) ? `<b>${f(c.g, 1)}%</b>${tag(c.gU ? 'U' : 'D', c.gU ? 'Your input' : 'Historical g capped to 0–' + GCAP + '%')}` : NA) + '<br>' + inp(s, 'g', c.u.g, 0.5, 'override')],
+  ['Graham growth IV', 'EPS × (8.5 + 2g)', (s, c) => c.eps < 0 ? RUGI : ok(c.ggr) ? `${rm(c.ggr)}<br><small>${sg((c.ggr - c.price) / c.price * 100)}</small>` : NA],
+  ['Reverse DCF: growth priced in', `g the price implies: EPS as cash flow, ${YRS} yrs, then ${TG * 100}% forever, ${DR * 100}% discount`, (s, c) => c.eps < 0 ? RUGI : ok(c.gImp) ? `<b>${f(c.gImp, 1)}%</b> a year` + (ok(c.gHist) ? `<br><small class="${c.gImp <= c.gHist ? 'up' : 'dn'}">vs ${f(c.gHist, 1)}% history</small>` : '') : NA],
+  ['Value range, all methods', 'low–high of every IV above', (s, c) => c.nIv ? `${rm(c.lo)} – ${rm(c.hi)}<br><small class="na">${c.nIv} methods · price ${c.price < c.lo ? 'below all' : c.price > c.hi ? 'above all' : 'inside'}</small>` : RUGI],
   ['g', 'Quote'],
   ['Current price', 'type to override', (s, c) => `<b>${rm(c.price)}</b>${tag(c.pt, c.psrc)}<br><small class="na">${ok(c.u.price) ? 'your input' : esc(s.price_date)}</small><br>` + inp(s, 'price', c.u.price, 0.01, 'override')],
   ['3 months ago', '', (s, c) => rm(s.p3m)],
@@ -201,6 +227,7 @@ function render() {
     return `<div class="sc"><b>${esc(s.short)}</b> <span class="s">${esc(s.code)}</span>
       <div class="s">Price ${rm(c.price)} · IV15 ${iv}${ok(c.g15) ? ' (' + (c.g15 >= c.price ? '+' : '') + f((c.g15 - c.price) / c.price * 100, 0) + '%)' : ''}</div>
       <div class="bar"><i class="px" style="left:50%"></i>${ok(c.g15) ? `<i class="iv" style="left:${pos(c.g15)}%"></i>` : ''}${ok(c.tp) ? `<i class="tp" style="left:${pos(c.tp)}%"></i>` : ''}</div>
+      <div class="s">Value range ${c.nIv ? rm(c.lo) + '–' + rm(c.hi) : 'RUGI'}</div>
       <div class="s">TP ${ok(c.tp) ? rm(c.tp) + ' · ' + tpd(c.price, c.tp) : 'not set'}</div></div>`;
   }).join('');
   let h = '<thead><tr><th>Measure<small>formula</small></th>' + S.map(s => `<th>${esc(s.short)}<small>${esc(s.market || '')} ${esc(s.code)} · ${esc(s.sector)}</small></th>`).join('') + '</tr></thead><tbody>';
@@ -227,6 +254,7 @@ $('fixes').innerHTML = [
   'PADINI tab’s diff in value subtracted the Sept 2019 price. All diffs now use current price.',
   'Old EPS figures were pre-bonus. All EPS now rebased to the current share count.',
   'Added normalised EPS (average of years on file) and IV fixed 15 on it, so one bad quarter does not swing the value.',
+  'Added Graham growth formula EPS × (8.5 + 2g) and a reverse DCF (growth the price implies). The 1974 bond-yield version (× 4.4 ÷ AAA yield) is not used.',
   'IV fixed 15 kept exactly: √(15 × 1.5 × EPS × book value).'
 ].map(x => `<li>${esc(x)}</li>`).join('');
 
