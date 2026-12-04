@@ -225,6 +225,11 @@ const MARKETS = [
 ];
 let S = [], C = [];
 const mkt = s => MARKETS.find(m => m.country === (s.country || 'MY'));
+const slug = t => String(t || 'other').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'other';
+const inM = m => S.map((s, i) => mkt(s) === m ? i : -1).filter(i => i >= 0);
+const stats = idx => ({n: idx.length, under: idx.filter(i => ok(C[i].g15) && C[i].g15 > C[i].price).length,
+  inside: idx.filter(i => C[i].nIv && C[i].price <= C[i].hi).length, buy: idx.filter(i => ok(C[i].tp) && C[i].price < C[i].tp).length});
+const empty = m => `<div class="tile empty"><h2>No ${esc(m.name)} stocks yet</h2><p class="s">Ask Claude to add a ticker. It researches the stock, writes its seed file from official filings${m.country === 'US' ? ' (SEC 10-Q/10-K as tier A)' : ''}, and adds it to stocks.json.</p></div>`;
 function ivRows(c) {
   const L = [['IV fixed 15', c.g15], ['IV industry P/E', c.ivpe], ['IV follow P/E', c.gpe], ['IV 15 normalised', c.gN], ['Graham growth', c.ggr]];
   return L.map(([n, v]) => `<div class="row"><span>${n}</span><b>${c.eps < 0 && n !== 'IV 15 normalised' ? RUGI : ok(v) ? rm(v) + ' ' + sg((v - c.price) / c.price * 100, 0) : NA}</b></div>`).join('');
@@ -240,38 +245,53 @@ function crumb(parts) {
 function viewHome() {
   crumb([['All markets', 'home']]);
   $('title').textContent = 'Pick a market';
-  $('sub').textContent = 'Each market opens its stocks. Each stock opens its full sheet.';
+  $('sub').textContent = 'Market, then sector, then stock, then its full sheet.';
   $('leg').hidden = true;
   $('tiles').innerHTML = MARKETS.map(m => {
-    const idx = S.map((s, i) => mkt(s) === m ? i : -1).filter(i => i >= 0);
-    const under = idx.filter(i => ok(C[i].g15) && C[i].g15 > C[i].price).length;
-    const buy = idx.filter(i => ok(C[i].tp) && C[i].price < C[i].tp).length;
+    const idx = inM(m), st = stats(idx), under = st.under, buy = st.buy, nSec = new Set(idx.map(i => slug(S[i].sector))).size;
     return `<a class="tile${idx.length ? '' : ' empty'}" href="#${m.id}"><h2>${esc(m.name)}</h2><div class="s">${esc(m.exch)} · ${esc(m.cur)}</div>
-      <div class="big">${idx.length} stock${idx.length === 1 ? '' : 's'}</div>
+      <div class="big">${idx.length} stock${idx.length === 1 ? '' : 's'}</div>${idx.length ? `<div class="s">${nSec} sector${nSec === 1 ? '' : 's'}</div>` : ''}
       ${idx.length ? `<div class="row"><span>Below fixed-15 value</span><b>${under}</b></div><div class="row"><span>At or below your TP</span><b>${buy}</b></div>` : '<div class="s">No stocks yet</div>'}</a>`;
   }).join('');
 }
 function viewMarket(m) {
   crumb([['All markets', 'home'], [m.name, m.id]]);
-  const idx = S.map((s, i) => mkt(s) === m ? i : -1).filter(i => i >= 0);
-  $('title').textContent = `${m.name}: ${idx.length} stock${idx.length === 1 ? '' : 's'}`;
+  const idx = inM(m), secs = {};
+  idx.forEach(i => (secs[slug(S[i].sector)] ||= {name: S[i].sector || 'Other', idx: []}).idx.push(i));
+  const list = Object.entries(secs).sort((a, b) => b[1].idx.length - a[1].idx.length || a[1].name.localeCompare(b[1].name));
+  $('title').textContent = `${m.name}: ${list.length} sector${list.length === 1 ? '' : 's'}, ${idx.length} stock${idx.length === 1 ? '' : 's'}`;
+  $('sub').textContent = idx.length ? 'Tap a sector for its stocks.' : '';
+  $('leg').hidden = true;
+  $('tiles').innerHTML = list.length ? list.map(([k, v]) => {
+    const st = stats(v.idx), names = v.idx.map(i => S[i].short);
+    return `<a class="tile" href="#${m.id}-s-${k}"><h2>${esc(v.name)}</h2><div class="s">${esc(names.slice(0, 6).join(', '))}${names.length > 6 ? ' +' + (names.length - 6) : ''}</div>
+      <div class="big">${st.n} stock${st.n === 1 ? '' : 's'}</div>
+      <div class="row"><span>Below fixed-15 value</span><b>${st.under}</b></div>
+      <div class="row"><span>Price inside value range</span><b>${st.inside}</b></div>
+      <div class="row"><span>At or below your TP</span><b>${st.buy}</b></div></a>`;
+  }).join('') : empty(m);
+}
+function viewSector(m, sec) {
+  const idx = inM(m).filter(i => slug(S[i].sector) === sec), name = idx.length ? S[idx[0]].sector : sec;
+  crumb([['All markets', 'home'], [m.name, m.id], [name, m.id + '-s-' + sec]]);
+  $('title').textContent = `${name}: ${idx.length} stock${idx.length === 1 ? '' : 's'}`;
   const under = idx.filter(i => ok(C[i].g15) && C[i].g15 > C[i].price).map(i => S[i].short);
   $('sub').textContent = idx.length ? (under.length ? `${under.join(', ')} trades below its fixed-15 value.` : 'No stock here trades below its fixed-15 value.') + ' Tap a stock for its full sheet.' : '';
   $('leg').hidden = !idx.length;
   $('tiles').innerHTML = idx.length ? idx.map(i => {
     const s = S[i], c = C[i]; setCur(s);
-    return `<a class="tile" href="#${m.id}-${esc(s.code)}"><h2>${esc(s.short)}</h2><div class="s">${esc(s.code)} · ${esc(s.sector)}</div>
+    return `<a class="tile" href="#${m.id}-${esc(s.code)}"><h2>${esc(s.short)}</h2><div class="s">${esc(s.code)} · ${esc(s.name)}</div>
       <div class="big">${rm(c.price)}</div><div class="s">${esc(s.price_date)}</div>
       ${bar(c)}
       ${ivRows(c)}
       <div class="row"><span>Value range</span><b>${c.nIv ? rm(c.lo) + '–' + rm(c.hi) : RUGI}</b></div>
       <div class="row"><span>Price implies g</span><b>${c.eps < 0 ? RUGI : ok(c.gImp) ? f(c.gImp, 1) + '%/yr' + (ok(c.gHist) ? ` <small class="na">(hist ${f(c.gHist, 0)}%)</small>` : '') : NA}</b></div>
       <div class="row"><span>Your TP</span><b>${ok(c.tp) ? rm(c.tp) + ' ' + tpd(c.price, c.tp) : '<span class="na">not set</span>'}</b></div></a>`;
-  }).join('') : `<div class="tile empty"><h2>No ${esc(m.name)} stocks yet</h2><p class="s">Ask Claude to add a ticker. It researches the stock, writes its seed file from official filings${m.country === 'US' ? ' (SEC 10-Q/10-K as tier A)' : ''}, and adds it to stocks.json.</p></div>`;
+  }).join('') : empty(m);
 }
 function viewStock(m, i) {
   const s = S[i], c = C[i]; setCur(s);
-  crumb([['All markets', 'home'], [m.name, m.id], [s.short, m.id + '-' + s.code]]);
+  crumb([['All markets', 'home'], [m.name, m.id], [s.sector || 'Other', m.id + '-s-' + slug(s.sector)], [s.short, m.id + '-' + s.code]]);
   $('title').textContent = `${s.short} · ${s.name}`;
   $('sub').textContent = `${s.code} · ${s.sector} · FYE ${s.fye} · price ${CUR}${f(c.price)} (${ok(c.u.price) ? 'your input' : s.price_date})`;
   let h = '<thead><tr><th>Measure<small>formula</small></th><th>Value</th></tr></thead><tbody>';
@@ -299,10 +319,11 @@ function render() {
   });
   $('meta').textContent = `Data ${D.generated}${D.preview ? ' · preview: prices from press, scan not live yet' : ''}`;
   const hsh = location.hash.slice(1), [mid, code] = hsh.split(/-(.+)/);
-  const m = MARKETS.find(x => x.id === mid), i = m && code ? S.findIndex(s => s.code === code && mkt(s) === m) : -1;
+  const m = MARKETS.find(x => x.id === mid), sec = code && code.startsWith('s-') ? code.slice(2) : null;
+  const i = m && code && !sec ? S.findIndex(s => s.code === code && mkt(s) === m) : -1;
   const detail = i >= 0;
   $('vTiles').hidden = detail; $('vDetail').hidden = !detail;
-  if (detail) viewStock(m, i); else if (m) viewMarket(m); else viewHome();
+  if (detail) viewStock(m, i); else if (m && sec) viewSector(m, sec); else if (m) viewMarket(m); else viewHome();
 }
 addEventListener('hashchange', () => { render(); scrollTo(0, 0); });
 
