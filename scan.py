@@ -173,6 +173,7 @@ def scan(cfg, seed):
         "analyst_tp": seed.get("analyst_tp", []),
         "industry_pe": seed.get("industry_pe"),
         "flags": seed.get("flags", []),
+        "unverified": unverified,
         "metrics": metrics,
         "alerts": alerts,
     }
