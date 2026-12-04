@@ -12,7 +12,7 @@
    PICTURE: value-vs-price strip per stock on top, then the board itself.
    COLOUR and TYPE: deep green band, white, lime-white, coral for loss/trouble; Inter Tight + Inter.
    LAYOUT: finding across the top, value strip, the board, fixes and sources at the foot. */
-:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1513);--ink:light-dark(#14201c,#e7efe9);--mut:light-dark(#5b6b65,#9db0a8);--line:light-dark(#e2e8e5,#26322e);--band:#00463c;--lime:#e6f5c8;--coral:#ff6f59;--up:light-dark(#0b7a4b,#7fdcaa);--dn:light-dark(#c2412d,#ff8a76);--soft:light-dark(#f3f7f4,#17201d)}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1513);--ink:light-dark(#14201c,#e7efe9);--mut:light-dark(#5b6b65,#9db0a8);--line:light-dark(#e2e8e5,#26322e);--band:#00463c;--lime:#e6f5c8;--coral:#ff6f59;--up:light-dark(#0b7a4b,#7fdcaa);--dn:light-dark(#c2412d,#ff8a76);--soft:light-dark(#f3f7f4,#17201d);--band2:light-dark(#00463c,#7fdcaa)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
@@ -31,6 +31,16 @@ h1{font-size:clamp(28px,4vw,44px)}h2{font-size:22px;margin:0 0 12px}
 .leg{font-size:13px;color:#cfe2da;margin-top:18px}
 .leg i{display:inline-block;width:10px;height:10px;border-radius:2px;margin:0 4px 0 12px;vertical-align:-1px}
 .scroll{overflow-x:auto}
+.crumb{font-size:14px;margin-bottom:14px;display:flex;gap:6px;flex-wrap:wrap;align-items:center}.crumb a{color:var(--lime);text-decoration:none;padding:6px 0}.crumb a:hover{text-decoration:underline}.crumb span{color:#9fc4b8}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.tile{display:block;text-decoration:none;color:inherit;border:1px solid var(--line);border-radius:12px;padding:18px 20px;background:var(--bg);transition:border-color .15s,transform .15s}
+.tile:hover,.tile:focus-visible{border-color:var(--band2);transform:translateY(-2px);outline:none}
+.tile h2{font-size:24px;margin:0 0 2px}.tile .s{font-size:14px;color:var(--mut)}.tile .big{font:700 clamp(26px,3vw,32px)/1.1 "Inter Tight";margin:12px 0 4px}
+.tile .row{display:flex;justify-content:space-between;gap:10px;font-size:14px;padding:4px 0;border-top:1px solid var(--line)}
+.tile.empty{border-style:dashed}
+.bar{background:var(--soft)!important}.bar .px{background:var(--ink)!important}.bar .iv{background:var(--band2)!important}
+#vTiles .leg{color:var(--mut)}#vDetail>.scroll,#vDetail>.note{max-width:820px}
+@media(prefers-reduced-motion:reduce){.tile{transition:none}.tile:hover{transform:none}}
 table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:14px}
 th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap;vertical-align:top}
 th:first-child,td:first-child{text-align:left;white-space:normal;min-width:200px;position:sticky;left:0;background:var(--bg);z-index:1}
@@ -56,28 +66,28 @@ details{margin-top:16px;font-size:14px}summary{cursor:pointer;font-weight:600;pa
 </head>
 <body>
 <header class="band top">
+  <nav class="crumb" id="crumb" aria-label="Breadcrumb"></nav>
   <div class="meta" id="meta">Loading…</div>
-  <h1 id="finding">Stock valuation board</h1>
+  <h1 id="title">Stock valuation board</h1>
   <p id="sub"></p>
-  <div class="strip" id="strip"></div>
-  <div class="leg">Bar runs 0 to 2× price, price in the middle. <i style="background:#fff"></i>price <i style="background:var(--lime)"></i>IV fixed 15 <i style="background:var(--coral)"></i>your TP</div>
 </header>
 
 <main>
-<section class="band">
-  <h2>Your sheet, one column per stock</h2>
-  <p class="note">Same groups and formulas as your 2020 sheet; formula shown under each measure. Type price, industry P/E and your TP in the boxes: everything recalculates and stays saved in this browser. Small letter after a number is its source tier; hover it for the source.</p>
-  <div class="scroll"><table id="board"></table></div>
+<section class="band" id="vTiles">
+  <div class="tiles" id="tiles"></div>
+  <div class="leg" id="leg" hidden>Bar runs 0 to 2× price, price in the middle. <i style="background:var(--ink)"></i>price <i style="background:var(--band2)"></i>IV fixed 15 <i style="background:var(--coral)"></i>your TP</div>
 </section>
 
-<section class="band" style="padding-top:0">
-  <div class="cols">
-    <div><h3>Fixes to the original formulas</h3><ul id="fixes"></ul></div>
+<section class="band" id="vDetail" hidden>
+  <p class="note">Same groups and formulas as your 2020 sheet; formula shown under each measure. Type price, industry P/E, g and your TP in the boxes: everything recalculates and stays saved in this browser. Small letter after a number is its source tier; hover it for the source.</p>
+  <div class="scroll"><table id="board"></table></div>
+  <div class="cols" style="margin-top:28px">
     <div><h3>Flags</h3><ul id="flags"></ul></div>
+    <div><h3>Fixes to the original formulas</h3><ul id="fixes"></ul></div>
   </div>
   <details><summary>Source trail, every figure</summary><div class="scroll"><table id="trail"></table></div></details>
-  <p class="note">Tier A = exchange filing (Bursa, SEC 10-Q/10-K…), or press directly quoting it · B = aggregator or analyst note · D = derived by calculation · Y = Yahoo auto-scan, unverified · U = your input. Not investment advice.</p>
 </section>
+<p class="note band" style="padding-top:0">Tier A = exchange filing (Bursa, SEC 10-Q/10-K…), or press directly quoting it · B = aggregator or analyst note · D = derived by calculation · Y = Yahoo auto-scan, unverified · U = your input. Not investment advice.</p>
 </main>
 
 <script>
@@ -208,44 +218,88 @@ const ROWS = [
 ];
 
 let PEER = {};
-function render() {
-  const S = D.stocks, C = S.map(ctx);
-  PEER = {};
-  S.forEach((s, i) => {
-    const pes = S.map((t, j) => j !== i && t.sector === s.sector && ok(C[j].pe) ? C[j].pe : null).filter(ok).sort((a, b) => a - b);
-    if (pes.length) PEER[s.code] = {n: pes.length, m: pes.length % 2 ? pes[pes.length >> 1] : (pes[pes.length / 2 - 1] + pes[pes.length / 2]) / 2};
-  });
-  $('meta').textContent = `${S.length} stocks · data ${D.generated}${D.preview ? ' · preview: prices from press, scan not live yet' : ''}`;
-  const under = S.filter((s, i) => ok(C[i].g15) && C[i].g15 > C[i].price).map(s => s.short);
-  const loss = S.filter((s, i) => C[i].eps < 0).map(s => s.short);
-  $('finding').textContent = (under.length ? `${under.join(', ')} trades below its fixed-15 value` : 'No stock trades below its fixed-15 value')
-    + (loss.length ? `; ${loss.join(', ')} is loss-making` : '');
-  $('sub').textContent = 'IV fixed 15 is your Graham-number formula. A price far above it means the market is paying for growth, not for today’s earnings and book value.';
-  $('strip').innerHTML = S.map((s, i) => {
-    setCur(s); const c = C[i], mx = c.price * 2, pos = v => Math.max(1, Math.min(99, v / mx * 100));
-    const iv = c.eps < 0 ? 'RUGI' : rm(c.g15);
-    return `<div class="sc"><b>${esc(s.short)}</b> <span class="s">${esc(s.code)}</span>
-      <div class="s">Price ${rm(c.price)} · IV15 ${iv}${ok(c.g15) ? ' (' + (c.g15 >= c.price ? '+' : '') + f((c.g15 - c.price) / c.price * 100, 0) + '%)' : ''}</div>
-      <div class="bar"><i class="px" style="left:50%"></i>${ok(c.g15) ? `<i class="iv" style="left:${pos(c.g15)}%"></i>` : ''}${ok(c.tp) ? `<i class="tp" style="left:${pos(c.tp)}%"></i>` : ''}</div>
-      <div class="s">Value range ${c.nIv ? rm(c.lo) + '–' + rm(c.hi) : 'RUGI'}</div>
-      <div class="s">TP ${ok(c.tp) ? rm(c.tp) + ' · ' + tpd(c.price, c.tp) : 'not set'}</div></div>`;
+const MARKETS = [
+  {id: 'my', country: 'MY', name: 'Malaysia', exch: 'Bursa Malaysia', cur: 'MYR'},
+  {id: 'us', country: 'US', name: 'United States', exch: 'NASDAQ · NYSE', cur: 'USD'},
+  // add later: {id: 'jp', country: 'JP', name: 'Japan', ...}, {id: 'tw', country: 'TW', name: 'Taiwan', ...}
+];
+let S = [], C = [];
+const mkt = s => MARKETS.find(m => m.country === (s.country || 'MY'));
+const ivPct = c => ok(c.g15) ? (c.g15 - c.price) / c.price * 100 : null;
+function bar(c) {
+  const mx = c.price * 2, pos = v => Math.max(1, Math.min(99, v / mx * 100));
+  return `<div class="bar"><i class="px" style="left:50%"></i>${ok(c.g15) ? `<i class="iv" style="left:${pos(c.g15)}%"></i>` : ''}${ok(c.tp) ? `<i class="tp" style="left:${pos(c.tp)}%"></i>` : ''}</div>`;
+}
+function crumb(parts) {
+  $('crumb').innerHTML = parts.map((p, i) => i < parts.length - 1 ? `<a href="#${p[1]}">${esc(p[0])}</a><span>/</span>` : `<span style="color:#fff">${esc(p[0])}</span>`).join('');
+}
+function viewHome() {
+  crumb([['All markets', 'home']]);
+  $('title').textContent = 'Pick a market';
+  $('sub').textContent = 'Each market opens its stocks. Each stock opens its full sheet.';
+  $('leg').hidden = true;
+  $('tiles').innerHTML = MARKETS.map(m => {
+    const idx = S.map((s, i) => mkt(s) === m ? i : -1).filter(i => i >= 0);
+    const under = idx.filter(i => ok(C[i].g15) && C[i].g15 > C[i].price).length;
+    const buy = idx.filter(i => ok(C[i].tp) && C[i].price < C[i].tp).length;
+    return `<a class="tile${idx.length ? '' : ' empty'}" href="#${m.id}"><h2>${esc(m.name)}</h2><div class="s">${esc(m.exch)} · ${esc(m.cur)}</div>
+      <div class="big">${idx.length} stock${idx.length === 1 ? '' : 's'}</div>
+      ${idx.length ? `<div class="row"><span>Below fixed-15 value</span><b>${under}</b></div><div class="row"><span>At or below your TP</span><b>${buy}</b></div>` : '<div class="s">No stocks yet</div>'}</a>`;
   }).join('');
-  let h = '<thead><tr><th>Measure<small>formula</small></th>' + S.map(s => `<th>${esc(s.short)}<small>${esc(s.market || '')} ${esc(s.code)} · ${esc(s.sector)}</small></th>`).join('') + '</tr></thead><tbody>';
+}
+function viewMarket(m) {
+  crumb([['All markets', 'home'], [m.name, m.id]]);
+  const idx = S.map((s, i) => mkt(s) === m ? i : -1).filter(i => i >= 0);
+  $('title').textContent = `${m.name}: ${idx.length} stock${idx.length === 1 ? '' : 's'}`;
+  const under = idx.filter(i => ok(C[i].g15) && C[i].g15 > C[i].price).map(i => S[i].short);
+  $('sub').textContent = idx.length ? (under.length ? `${under.join(', ')} trades below its fixed-15 value.` : 'No stock here trades below its fixed-15 value.') + ' Tap a stock for its full sheet.' : '';
+  $('leg').hidden = !idx.length;
+  $('tiles').innerHTML = idx.length ? idx.map(i => {
+    const s = S[i], c = C[i]; setCur(s); const d = ivPct(c);
+    return `<a class="tile" href="#${m.id}-${esc(s.code)}"><h2>${esc(s.short)}</h2><div class="s">${esc(s.code)} · ${esc(s.sector)}</div>
+      <div class="big">${rm(c.price)}</div><div class="s">${esc(s.price_date)}</div>
+      ${bar(c)}
+      <div class="row"><span>IV fixed 15</span><b>${c.eps < 0 ? RUGI : rm(c.g15) + ' ' + sg(d, 0)}</b></div>
+      <div class="row"><span>Value range</span><b>${c.nIv ? rm(c.lo) + '–' + rm(c.hi) : RUGI}</b></div>
+      <div class="row"><span>Your TP</span><b>${ok(c.tp) ? rm(c.tp) + ' ' + tpd(c.price, c.tp) : '<span class="na">not set</span>'}</b></div></a>`;
+  }).join('') : `<div class="tile empty"><h2>No ${esc(m.name)} stocks yet</h2><p class="s">Ask Claude to add a ticker. It researches the stock, writes its seed file from official filings${m.country === 'US' ? ' (SEC 10-Q/10-K as tier A)' : ''}, and adds it to stocks.json.</p></div>`;
+}
+function viewStock(m, i) {
+  const s = S[i], c = C[i]; setCur(s);
+  crumb([['All markets', 'home'], [m.name, m.id], [s.short, m.id + '-' + s.code]]);
+  $('title').textContent = `${s.short} · ${s.name}`;
+  $('sub').textContent = `${s.code} · ${s.sector} · FYE ${s.fye} · price ${CUR}${f(c.price)} (${ok(c.u.price) ? 'your input' : s.price_date})`;
+  let h = '<thead><tr><th>Measure<small>formula</small></th><th>Value</th></tr></thead><tbody>';
   for (const r of ROWS) {
-    if (r[0] === 'g') { h += `<tr class="g"><td colspan="${S.length + 1}">${esc(r[1])}</td></tr>`; continue; }
-    h += `<tr><td class="l">${esc(r[0])}<small>${esc(r[1])}</small></td>` + S.map((s, i) => { setCur(s); return `<td>${r[2](s, C[i])}</td>`; }).join('') + '</tr>';
+    if (r[0] === 'g') { h += `<tr class="g"><td colspan="2">${esc(r[1])}</td></tr>`; continue; }
+    setCur(s); h += `<tr><td class="l">${esc(r[0])}<small>${esc(r[1])}</small></td><td>${r[2](s, c)}</td></tr>`;
   }
   $('board').innerHTML = h + '</tbody>';
-  $('flags').innerHTML = S.flatMap(s => (s.flags || []).map(x => `<li><b>${esc(s.short)}: ${esc(x[0])}.</b> ${esc(x[1])}</li>`)).join('');
-  $('trail').innerHTML = '<tr><th>Figure</th><th>Tier</th><th>Source</th></tr>' + S.flatMap(s =>
-    s.quarters.map(q => [`${s.short} quarter to ${q.end}: revenue ${q.rev}m, net profit ${q.np}m`, q.tier, q.src])
-      .concat([[`${s.short} balance ${s.balance.asof}: ${s.balance.shares}m shares, NAPS ${s.balance.naps}`, s.balance.tier, s.balance.src],
-               [`${s.short} price ${s.price} ${s.currency || ''} (${s.price_date})`, s.price_tier || 'B', s.price_src || 'Yahoo daily close']])
-      .concat((s.annual || []).map(a => [`${s.short} ${a.fy}: revenue ${a.rev}m, net profit ${a.np}m`, a.tier || 'B', a.src]))
-      .concat(s.industry_pe ? [[`${s.short} industry P/E ${s.industry_pe.v ?? 'n/a'} (${s.industry_pe.name})`, s.industry_pe.tier, s.industry_pe.src]] : [])
-      .concat((s.analyst_tp || []).map(a => [`${s.short} analyst TP ${a.tp} (${a.house}, ${a.call})`, 'B', a.src])))
+  $('flags').innerHTML = (s.flags || []).map(x => `<li><b>${esc(x[0])}.</b> ${esc(x[1])}</li>`).join('') || '<li>None.</li>';
+  $('trail').innerHTML = '<tr><th>Figure</th><th>Tier</th><th>Source</th></tr>' +
+    s.quarters.map(q => [`Quarter to ${q.end}: revenue ${q.rev}m, net profit ${q.np}m`, q.tier, q.src])
+      .concat([[`Balance ${s.balance.asof}: ${s.balance.shares}m shares, NAPS ${s.balance.naps}`, s.balance.tier, s.balance.src],
+               [`Price ${s.price} ${s.currency || ''} (${s.price_date})`, s.price_tier || 'B', s.price_src || 'Yahoo daily close']])
+      .concat((s.annual || []).map(a => [`${a.fy}: revenue ${a.rev}m, net profit ${a.np}m`, a.tier || 'B', a.src]))
+      .concat(s.industry_pe ? [[`Industry P/E ${s.industry_pe.v ?? 'n/a'} (${s.industry_pe.name})`, s.industry_pe.tier, s.industry_pe.src]] : [])
+      .concat((s.analyst_tp || []).map(a => [`Analyst TP ${a.tp} (${a.house}, ${a.call})`, 'B', a.src]))
     .map(r => `<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td><td>${esc(r[2])}</td></tr>`).join('');
 }
+function render() {
+  S = D.stocks; C = S.map(ctx);
+  PEER = {};
+  S.forEach((s, i) => {
+    const pes = S.map((t, j) => j !== i && t.sector === s.sector && mkt(t) === mkt(s) && ok(C[j].pe) ? C[j].pe : null).filter(ok).sort((a, b) => a - b);
+    if (pes.length) PEER[s.code] = {n: pes.length, m: pes.length % 2 ? pes[pes.length >> 1] : (pes[pes.length / 2 - 1] + pes[pes.length / 2]) / 2};
+  });
+  $('meta').textContent = `Data ${D.generated}${D.preview ? ' · preview: prices from press, scan not live yet' : ''}`;
+  const hsh = location.hash.slice(1), [mid, code] = hsh.split(/-(.+)/);
+  const m = MARKETS.find(x => x.id === mid), i = m && code ? S.findIndex(s => s.code === code && mkt(s) === m) : -1;
+  const detail = i >= 0;
+  $('vTiles').hidden = detail; $('vDetail').hidden = !detail;
+  if (detail) viewStock(m, i); else if (m) viewMarket(m); else viewHome();
+}
+addEventListener('hashchange', () => { render(); scrollTo(0, 0); });
 
 $('fixes').innerHTML = [
   'Intrinsic value used the stock’s own P/E × EPS, which always equals the price. Now industry P/E × EPS.',

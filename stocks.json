@@ -9,7 +9,8 @@
   "fye_month": 6,
   "fixed_pe": 15,
   "currency": "MYR",
-  "market": "Bursa"
+  "country": "MY",
+  "exchange": "Bursa"
  },
  {
   "code": "3182",
@@ -21,7 +22,8 @@
   "fye_month": 12,
   "fixed_pe": 15,
   "currency": "MYR",
-  "market": "Bursa"
+  "country": "MY",
+  "exchange": "Bursa"
  },
  {
   "code": "5286",
@@ -33,7 +35,8 @@
   "fye_month": 12,
   "fixed_pe": 15,
   "currency": "MYR",
-  "market": "Bursa"
+  "country": "MY",
+  "exchange": "Bursa"
  },
  {
   "code": "0215",
@@ -45,6 +48,7 @@
   "fye_month": 3,
   "fixed_pe": 15,
   "currency": "MYR",
-  "market": "Bursa"
+  "country": "MY",
+  "exchange": "Bursa"
  }
 ]
