@@ -1,4 +1,4 @@
-"""One-off screen of every NASDAQ-listed common stock plus the S&P 500.
+"""One-off screen of every NASDAQ- and NYSE-listed common stock plus the S&P 500.
 
 Same valuation formulas as docs/index.html (ctx()):
   EPS TTM, P/E, Graham number "IV fixed 15" = sqrt(15 x 1.5 x EPS x BVPS),
@@ -108,6 +108,21 @@ def universe():
     except Exception as e:
         log(f"nasdaqlisted.txt failed ({e}); using SEC exchange tag only")
 
+    # NYSE common stocks (NASDAQ Trader otherlisted.txt, Exchange N)
+    nyse = {}
+    try:
+        txt = get("https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt", WEB_UA).decode()
+        for r in csv.DictReader(io.StringIO(txt), delimiter="|"):
+            sym = (r.get("ACT Symbol") or "").strip()
+            if not sym or sym.startswith("File Creation") or r.get("Exchange") != "N":
+                continue
+            if r.get("ETF") == "Y" or r.get("Test Issue") == "Y" or BAD_NAME.search(r.get("Security Name", "")):
+                continue
+            nyse[sym.upper().replace(".", "-")] = r.get("Security Name", "")
+        log(f"otherlisted.txt: {len(nyse)} NYSE common-stock-like symbols")
+    except Exception as e:
+        log(f"otherlisted.txt failed ({e}); NYSE not added")
+
     # S&P 500 constituents
     spx = {}
     try:
@@ -128,6 +143,12 @@ def universe():
         if r["exchange"] == "Nasdaq" and (not nas or tk in nas):
             picked[tk] = {"ticker": tk, "cik": int(r["cik"]), "name": r["name"], "exchange": "NASDAQ",
                           "spx": False, "gics": ""}
+    for tk in nyse:
+        r = by_ticker.get(tk) or by_ticker.get(tk.replace("-", "."))
+        if r and r["exchange"] == "NYSE":
+            key = r["ticker"].upper()
+            picked.setdefault(key, {"ticker": key, "cik": int(r["cik"]), "name": r["name"], "exchange": "NYSE",
+                                    "spx": False, "gics": ""})
     for tk, sec in spx.items():
         r = by_ticker.get(tk) or by_ticker.get(tk.replace(".", "-"))
         if not r:
@@ -147,7 +168,7 @@ def universe():
         gone = [s for s in nas if s not in by_ticker]
         log(f"NASDAQ symbols without an SEC ticker entry (not screened): {len(gone)}")
     log(f"universe: {len(picked)} tickers ({sum(p['spx'] for p in picked.values())} S&P 500)")
-    return picked, {"nasdaq_symbols": len(nas), "spx": len(spx), "spx_missing": missing}
+    return picked, {"nasdaq_symbols": len(nas), "nyse_symbols": len(nyse), "spx": len(spx), "spx_missing": missing}
 
 
 # ---------------------------------------------------------------- SEC facts
