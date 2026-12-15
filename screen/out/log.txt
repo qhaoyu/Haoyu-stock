@@ -1,0 +1,59 @@
+nasdaqlisted.txt: 3426 common-stock-like symbols
+otherlisted.txt: 2200 NYSE common-stock-like symbols
+S&P 500 from Wikipedia: 503
+NASDAQ symbols without an SEC ticker entry (not screened): 7
+universe: 5583 tickers (503 S&P 500)
+downloaded https://www.sec.gov/Archives/edgar/daily-index/xbrl/companyfacts.zip 1432 MB
+company facts parsed: 4676 usable of 5534
+downloaded https://www.sec.gov/Archives/edgar/daily-index/bulkdata/submissions.zip 1585 MB
+SIC codes: 5534
+fetching prices for 4720 tickers with usable SEC facts
+prices 100/4720, got 100
+prices 200/4720, got 200
+prices 300/4720, got 300
+prices 400/4720, got 400
+prices 500/4720, got 500
+prices 600/4720, got 600
+prices 700/4720, got 700
+prices 800/4720, got 800
+prices 900/4720, got 900
+prices 1000/4720, got 1000
+prices 1100/4720, got 1100
+prices 1200/4720, got 1200
+prices 1300/4720, got 1300
+prices 1400/4720, got 1400
+prices 1500/4720, got 1500
+prices 1600/4720, got 1600
+prices 1700/4720, got 1700
+prices 1800/4720, got 1800
+prices 1900/4720, got 1900
+prices 2000/4720, got 2000
+prices 2100/4720, got 2100
+prices 2200/4720, got 2200
+prices 2300/4720, got 2300
+prices 2400/4720, got 2400
+prices 2500/4720, got 2500
+prices 2600/4720, got 2600
+prices 2700/4720, got 2700
+prices 2800/4720, got 2800
+prices 2900/4720, got 2900
+prices 3000/4720, got 3000
+prices 3100/4720, got 3100
+prices 3200/4720, got 3200
+prices 3300/4720, got 3300
+prices 3400/4720, got 3400
+prices 3500/4720, got 3500
+prices 3600/4720, got 3600
+prices 3700/4720, got 3700
+prices 3800/4720, got 3800
+prices 3900/4720, got 3900
+prices 4000/4720, got 4000
+prices 4100/4720, got 4100
+prices 4200/4720, got 4200
+prices 4300/4720, got 4300
+prices 4400/4720, got 4400
+prices 4500/4720, got 4500
+prices 4600/4720, got 4600
+prices 4700/4720, got 4700
+prices 4720/4720, got 4720
+prices: 4720 of 4720

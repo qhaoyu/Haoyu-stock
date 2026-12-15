@@ -1,0 +1,21 @@
+{
+ "unverified": true,
+ "quarters": [],
+ "balance": null,
+ "annual": [],
+ "dps_fy": null,
+ "dps_prev": null,
+ "ratios": {},
+ "analyst_tp": [],
+ "industry_pe": null,
+ "flags": [
+  [
+   "Unverified (tier Y)",
+   "Added to watchlist 15 Dec 2026 from the AI + commodity business-performance study. Quarters, balance sheet and annual figures come from Yahoo auto-scan until checked against the SEC 10-Q/10-K. FYE from SEC filings in the screen. 52/53-week year ending around 1 Sep (Thursday nearest 31 Aug)."
+  ],
+  [
+   "AI & data centers theme",
+   "Peer P/E compares against 'Semiconductors', not the whole theme."
+  ]
+ ]
+}

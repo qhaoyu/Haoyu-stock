@@ -1,0 +1,39 @@
+name: us-screen
+
+# One-off NASDAQ + S&P 500 screen. Runs when screen/ changes on a claude/* branch, or by hand.
+on:
+  push:
+    branches: ["claude/**"]
+    paths: ["screen/screen.py", ".github/workflows/screen.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: us-screen-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  screen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt lxml
+      - name: Screen
+        run: python screen/screen.py
+        env:
+          SEC_CONTACT_EMAIL: ${{ secrets.SEC_CONTACT_EMAIL }}
+      - name: Commit results
+        if: always()
+        run: |
+          git config user.name "scan-bot"
+          git config user.email "scan-bot@users.noreply.github.com"
+          git add screen/out || true
+          git diff --cached --quiet || git commit -m "us screen $(date -u +%F)"
+          git pull --rebase || true
+          git push
