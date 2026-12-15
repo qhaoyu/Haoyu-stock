@@ -1,0 +1,25 @@
+{
+ "generated": "2026-12-15T05:27:04.982650Z",
+ "universe": 3763,
+ "meta": {
+  "nasdaq_symbols": 3426,
+  "spx": 503,
+  "spx_missing": []
+ },
+ "states": {
+  "WATCH": 59,
+  "HOLD": 1153,
+  "TRIM-review": 813,
+  "SELL-review": 1126,
+  "n/a": 612
+ },
+ "skipped": {
+  "no us-gaap facts": 217,
+  "net income not in USD": 76,
+  "no annual net income": 159,
+  "no share count": 147,
+  "no XBRL company facts": 11,
+  "price stale": 2
+ },
+ "runtime_min": 5.7
+}
