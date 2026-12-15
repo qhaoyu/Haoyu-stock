@@ -137,6 +137,9 @@ def universe():
         p = picked.setdefault(key, {"ticker": key, "cik": int(r["cik"]), "name": r["name"],
                                     "exchange": r["exchange"].upper(), "spx": True, "gics": sec})
         p["spx"], p["gics"] = True, sec
+    for tk, cik in CIK_OVERRIDE.items():
+        if tk in picked:
+            picked[tk]["cik"] = cik
     if missing:
         log(f"S&P tickers not in SEC map: {missing}")
     # NASDAQ symbols the SEC map lacks (not SEC registrants with a ticker) are reported, not screened
@@ -236,7 +239,11 @@ def dei_shares(facts):
     if not rows:
         return None, None
     last = max(rows, key=lambda r: (r["filed"], r["end"]))
-    same = [r for r in rows if r.get("accn") == last.get("accn") and r["end"] == last["end"]]
+    same = {}  # one value per class (dimension-free facts of the latest filing; de-dup repeats)
+    for r in rows:
+        if r.get("accn") == last.get("accn"):
+            same[(r["end"], r["val"])] = r
+    same = list(same.values())
     return float(sum(r["val"] for r in same)), last["end"]
 
 
@@ -297,6 +304,18 @@ def fundamentals(cfj):
     f["ttm_rev"] = ttm(facts, T["rev"])
     f["dei_sh"], f["dei_sh_end"] = dei_shares(facts)
     f["wsh_last"] = latest_dur(facts, T["wsh"], "shares")
+    eps_latest = annual_series(facts, T["epsd"], "USD/shares")
+    f["impl_sh"] = None
+    if f["np_a"] and eps_latest:
+        e = max(f["np_a"])
+        if e in eps_latest and eps_latest[e] and abs(eps_latest[e]) > 0.005:
+            f["impl_sh"] = f["np_a"][e] / eps_latest[e]
+            if f["impl_sh"] <= 0:
+                f["impl_sh"] = None
+    forms = [r.get("form", "") for tg in T["np"] for r in facts_rows(facts, "us-gaap", tg, "USD")
+             if str(r.get("form", "")).startswith(ANNUAL_FORMS)]
+    f["annual_form"] = max(forms, key=lambda x: x) if forms else ""
+    f["foreign"] = any(x.startswith(("20-F", "40-F")) for x in forms[-20:]) and not any(x.startswith("10-K") for x in forms[-20:])
     return f
 
 
@@ -526,14 +545,27 @@ def compute(u, f, px, sic):
     r.update({k: v for k, v in px.items() if k != "raw_close_at"})
     price = r["price"]
 
-    # shares: cover-page count (all classes), sanity-checked against diluted weighted average
-    sh = f["dei_sh"] or f["wsh_last"]
-    r["shares_src"] = "dei cover page" if f["dei_sh"] else "weighted avg diluted"
-    if f["dei_sh"] and f["wsh_last"]:
-        ratio = f["dei_sh"] / f["wsh_last"]
-        r["shares_check"] = round(ratio, 2)
-        if not 0.67 <= ratio <= 1.5:
-            r["flag_shares"] = True
+    # shares: cover-page count (all classes) if it agrees within 25% with the diluted weighted average
+    # (or with shares implied by reported EPS); else the weighted average; else implied.
+    dei, wsh, impl = f["dei_sh"], f["wsh_last"], f.get("impl_sh")
+    ref = wsh or impl
+    if dei and ref and 0.8 <= dei / ref <= 1.25:
+        sh, r["shares_src"] = dei, "cover page"
+    elif wsh:
+        sh, r["shares_src"] = wsh, "weighted avg diluted" + (" (cover page off)" if dei else "")
+    elif impl:
+        sh, r["shares_src"] = impl, "implied: FY NP / reported EPS" + (" (cover page off)" if dei else "")
+    else:
+        sh, r["shares_src"] = dei, "cover page (unchecked)"
+    if dei and ref:
+        r["shares_check"] = round(dei / ref, 2)
+    # EPS cross-check: our FY EPS vs reported diluted EPS (catches share-class mix-ups)
+    if sh and impl and not 0.75 <= impl / sh <= 1.33:
+        r["flag_shares"] = True
+    if u["ticker"] in SH_MULT and sh:
+        sh, r["shares_src"] = sh * SH_MULT[u["ticker"]], r["shares_src"] + f" x{SH_MULT[u['ticker']]} (class B per class A)"
+        r.pop("flag_shares", None)
+    r["foreign"] = f.get("foreign", False)
     if not sh or sh <= 0:
         r["skip"] = "no share count"
         return r
@@ -637,6 +669,9 @@ def valuation(r):
     r["mos_norm"] = (1 - price / r["iv15_norm"]) * 100 if r.get("iv15_norm") else None
 
 
+SH_MULT = {"BRK-B": 1500}  # Berkshire reports Class A-equivalent shares; B = 1/1500 A
+CIK_OVERRIDE = {"XOM": 34088}  # memory: SEC ticker map points XOM to a new CIK with no facts
+
 FIN_SIC = ("60", "61", "62", "63", "64", "67")
 
 
@@ -654,6 +689,8 @@ def classify(r):
         fails.append("<5 yrs history")
     if r.get("flag_shares"):
         fails.append("share count mismatch")
+    if r.get("foreign"):
+        fails.append("foreign filer (20-F: ADR ratio/currency unchecked)")
     if r.get("sic") in ("6770", "6798", "6726", "6722"):
         fails.append("SPAC/REIT/fund (P/E not meaningful)")
     # investability (screen addition for long-term holding)
@@ -706,7 +743,7 @@ COLS = ["rank", "ticker", "name", "exchange", "spx", "gics", "sic", "sic_desc", 
         "p3m", "p6m", "p1y", "drop_6m", "drop_1y", "ret_3m", "hi52", "lo52", "ma200",
         "roe", "margin", "equity_assets", "gearing", "current_ratio", "net_cash_ps", "dps", "div_yield",
         "f_score", "f_tests", "loss_years_10", "fy_n", "fy_first", "fy_last", "ttm_end", "ttm_basis", "ttm_age_days",
-        "ttm_np_m", "ttm_rev_m", "bs_end", "shares_m", "shares_src", "shares_check", "cik", "skip"]
+        "ttm_np_m", "ttm_rev_m", "bs_end", "shares_m", "shares_src", "shares_check", "foreign", "cik", "skip"]
 
 
 def rnd(v):
@@ -741,6 +778,16 @@ def main():
     stale = [r for r in rows if "skip" not in r and r.get("price_date") and (TODAY - d(r["price_date"])).days > 7]
     for r in stale:
         r["skip"] = f"price stale ({r['price_date']})"
+    # one row per company: keep S&P ticker, else the most traded share class
+    by_cik = {}
+    for r in rows:
+        if "skip" not in r:
+            by_cik.setdefault(r["cik"], []).append(r)
+    for lst in by_cik.values():
+        if len(lst) > 1:
+            lst.sort(key=lambda r: (not r["spx"], -(r.get("adtv") or 0)))
+            for r in lst[1:]:
+                r["skip"] = f"other share class of {lst[0]['ticker']}"
     industry_pe(rows)
     for r in rows:
         if "skip" not in r:
