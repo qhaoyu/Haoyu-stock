@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T05:36:21.542900Z",
+ "generated": "2026-12-15T06:08:41.721470Z",
  "universe": 3763,
  "meta": {
   "nasdaq_symbols": 3426,
@@ -10,8 +10,8 @@
   "WATCH": 51,
   "HOLD": 1147,
   "TRIM-review": 809,
-  "SELL-review": 1125,
-  "n/a": 631
+  "SELL-review": 1126,
+  "n/a": 630
  },
  "skipped": {
   "no us-gaap facts": 216,
@@ -29,7 +29,7 @@
   "other share class of GLIBK": 1,
   "other share class of RDIB": 1,
   "other share class of UONEK": 1,
-  "price stale": 2,
+  "price stale": 1,
   "other share class of GOOGL": 1,
   "other share class of FOXA": 1,
   "other share class of NWSA": 1,
@@ -42,5 +42,5 @@
   "other share class of METC": 1,
   "other share class of MNSB": 1
  },
- "runtime_min": 7.2
+ "runtime_min": 6.7
 }
