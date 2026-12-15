@@ -247,6 +247,48 @@
   "exchange": "Bursa"
  },
  {
+  "code": "0070",
+  "yahoo": "0070.KL",
+  "name": "MQ Technology Bhd",
+  "short": "MQTECH",
+  "sector": "Political link",
+  "peer_sector": "Technology",
+  "fye": "28 Feb",
+  "fye_month": 2,
+  "fixed_pe": 15,
+  "currency": "MYR",
+  "country": "MY",
+  "exchange": "Bursa"
+ },
+ {
+  "code": "0169",
+  "yahoo": "0169.KL",
+  "name": "SMTrack Bhd",
+  "short": "SMTRACK",
+  "sector": "Political link",
+  "peer_sector": "Technology",
+  "fye": "31 Dec",
+  "fye_month": 12,
+  "fixed_pe": 15,
+  "currency": "MYR",
+  "country": "MY",
+  "exchange": "Bursa"
+ },
+ {
+  "code": "1481",
+  "yahoo": "1481.KL",
+  "name": "Advance Synergy Bhd",
+  "short": "ASB",
+  "sector": "Political link",
+  "peer_sector": "Conglomerate",
+  "fye": "31 Dec",
+  "fye_month": 12,
+  "fixed_pe": 15,
+  "currency": "MYR",
+  "country": "MY",
+  "exchange": "Bursa"
+ },
+ {
   "code": "MSFT",
   "yahoo": "MSFT",
   "name": "Microsoft Corp",
