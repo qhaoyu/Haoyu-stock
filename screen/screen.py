@@ -219,7 +219,7 @@ def ttm(facts, tags, unit="USD"):
         if not ann:
             continue
         s0, e0, v0 = max(ann, key=lambda x: x[1])
-        res = (e0, v0, "FY")
+        res = (e0, v0, "FY", None)
         ytd = [(s, e, v) for (s, e), (v, _) in durs.items()
                if abs((d(s) - d(e0)).days - 1) <= 7 and d(e) > d(e0) and (d(e) - d(s)).days < 350]
         if ytd:
@@ -228,7 +228,8 @@ def ttm(facts, tags, unit="USD"):
             prior = [v for (s, e), (v, _) in durs.items()
                      if abs((d(e) - d(e1)).days + 365) <= 10 and abs((d(e) - d(s)).days - n1) <= 10]
             if prior:
-                res = (e1, v0 + v1 - prior[0], "FY+YTD")
+                yoy = (v1 - prior[0]) / abs(prior[0]) * 100 if prior[0] else None
+                res = (e1, v0 + v1 - prior[0], "FY+YTD", yoy)
         if best is None or res[0] > best[0]:
             best = res
     return best
@@ -277,6 +278,8 @@ T = {
     "wsh": ["WeightedAverageNumberOfDilutedSharesOutstanding", "WeightedAverageNumberOfSharesOutstandingBasic"],
     "epsd": ["EarningsPerShareDiluted", "EarningsPerShareBasic", "EarningsPerShareBasicAndDiluted"],
     "dps": ["CommonStockDividendsPerShareDeclared", "CommonStockDividendsPerShareCashPaid"],
+    "opinc": ["OperatingIncomeLoss"],
+    "capex": ["PaymentsToAcquirePropertyPlantAndEquipment", "PaymentsToAcquireProductiveAssets"],
 }
 
 
@@ -298,6 +301,8 @@ def fundamentals(cfj):
     f["wsh_a"] = annual_series(facts, T["wsh"], "shares")
     f["epsd_a0"] = annual_series(facts, T["epsd"], "USD/shares", earliest=True)  # as first reported
     f["dps_a"] = annual_series(facts, T["dps"], "USD/shares")
+    f["opinc_a"] = annual_series(facts, T["opinc"])
+    f["capex_a"] = annual_series(facts, T["capex"])
     for k in ("equity", "assets", "ca", "cl", "ltd", "debt_c", "cash"):
         f[k + "_i"] = instant_series(facts, T[k])
     f["ttm_np"] = ttm(facts, T["np"])
@@ -575,7 +580,8 @@ def compute(u, f, px, sic):
     if not f["ttm_np"]:
         r["skip"] = "no annual net income"
         return r
-    r["ttm_end"], ttm_np, r["ttm_basis"] = f["ttm_np"]
+    r["ttm_end"], ttm_np, r["ttm_basis"], r["np_ytd_yoy"] = f["ttm_np"]
+    r["rev_ytd_yoy"] = f["ttm_rev"][3] if f["ttm_rev"] and f["ttm_rev"][0] == r["ttm_end"] else None
     r["ttm_np_m"] = ttm_np / 1e6
     r["ttm_rev_m"] = f["ttm_rev"][1] / 1e6 if f["ttm_rev"] and f["ttm_rev"][0] == r["ttm_end"] else None
     r["ttm_age_days"] = (TODAY - d(r["ttm_end"])).days
@@ -622,7 +628,55 @@ def compute(u, f, px, sic):
         r["dps"] = f["dps_a"][max(f["dps_a"])]
         r["div_yield"] = r["dps"] / price * 100
     r["f_score"], r["f_tests"] = fscore(f)
+    perf(r, f)
     return r
+
+
+def cagr(series, yrs):
+    """CAGR over `yrs` FYs ending at the latest FY (needs both ends > 0)."""
+    ends = sorted(series)
+    if len(ends) <= yrs:
+        return None
+    a, b = series[ends[-1 - yrs]], series[ends[-1]]
+    if a <= 0 or b <= 0:
+        return None
+    return ((b / a) ** (1 / yrs) - 1) * 100
+
+
+def perf(r, f):
+    """Business-performance metrics from SEC annual figures (tier A inputs, D derived)."""
+    rv, ni = f["rev_a"], f["np_a"]
+    r["rev_cagr3"], r["rev_cagr5"] = cagr(rv, 3), cagr(rv, 5)
+    r["np_cagr3"], r["np_cagr5"] = cagr(ni, 3), cagr(ni, 5)
+    re_ = sorted(rv)
+    if re_:
+        e = re_[-1]
+        r["rev_fy_m"] = rv[e] / 1e6
+        r["rev_yoy"] = (rv[e] / rv[re_[-2]] - 1) * 100 if len(re_) > 1 and rv[re_[-2]] > 0 else None
+        gp = f["gp_a"].get(e)
+        if gp is None and e in f["cogs_a"]:
+            gp = rv[e] - f["cogs_a"][e]
+        r["gross_margin"] = gp / rv[e] * 100 if gp is not None and rv[e] > 0 else None
+        oi = f["opinc_a"].get(e)
+        r["op_margin"] = oi / rv[e] * 100 if oi is not None and rv[e] > 0 else None
+        cfo, cx = f["cfo_a"].get(e), f["capex_a"].get(e)
+        if cfo is not None:
+            fcf = cfo - abs(cx or 0)
+            r["fcf_m"] = fcf / 1e6
+            r["fcf_margin"] = fcf / rv[e] * 100 if rv[e] > 0 else None
+            r["capex_rev"] = abs(cx or 0) / rv[e] * 100 if rv[e] > 0 else None
+        # ROIC ~ operating income x (1 - 21%) / (equity + debt - cash) at FY end
+        eq = at_or_before(f["equity_i"], e)
+        debt = debt_at(f, e) or 0
+        cash = at_or_before(f["cash_i"], e) or 0
+        ic = (eq or 0) + debt - cash
+        r["roic"] = oi * 0.79 / ic * 100 if oi is not None and eq and ic > 0 else None
+    # cash conversion: CFO / net income over last 3 FYs
+    ends = [e for e in sorted(ni)[-3:] if e in f["cfo_a"]]
+    sn = sum(ni[e] for e in ends)
+    r["cfo_ni_3y"] = sum(f["cfo_a"][e] for e in ends) / sn if ends and sn > 0 else None
+    # years of revenue growth in last 5
+    r["rev_up_yrs5"] = sum(1 for a, b in zip(re_[-6:], re_[-5:]) if rv[b] > rv[a]) if len(re_) >= 2 else None
 
 
 def industry_pe(rows):
@@ -742,6 +796,8 @@ COLS = ["rank", "ticker", "name", "exchange", "spx", "gics", "sic", "sic_desc", 
         "iv_own_pe_10y", "diff_iv_own_pe_10y", "iv_lo", "iv_hi", "iv_n",
         "p3m", "p6m", "p1y", "drop_6m", "drop_1y", "ret_3m", "hi52", "lo52", "ma200",
         "roe", "margin", "equity_assets", "gearing", "current_ratio", "net_cash_ps", "dps", "div_yield",
+        "rev_fy_m", "rev_yoy", "rev_ytd_yoy", "np_ytd_yoy", "rev_cagr3", "rev_cagr5", "np_cagr3", "np_cagr5", "rev_up_yrs5",
+        "gross_margin", "op_margin", "roic", "fcf_m", "fcf_margin", "capex_rev", "cfo_ni_3y",
         "f_score", "f_tests", "loss_years_10", "fy_n", "fy_first", "fy_last", "ttm_end", "ttm_basis", "ttm_age_days",
         "ttm_np_m", "ttm_rev_m", "bs_end", "shares_m", "shares_src", "shares_check", "foreign", "cik", "skip"]
 
