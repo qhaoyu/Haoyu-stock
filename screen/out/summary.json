@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T05:27:04.982650Z",
+ "generated": "2026-12-15T05:36:21.542900Z",
  "universe": 3763,
  "meta": {
   "nasdaq_symbols": 3426,
@@ -7,19 +7,40 @@
   "spx_missing": []
  },
  "states": {
-  "WATCH": 59,
-  "HOLD": 1153,
-  "TRIM-review": 813,
-  "SELL-review": 1126,
-  "n/a": 612
+  "WATCH": 51,
+  "HOLD": 1147,
+  "TRIM-review": 809,
+  "SELL-review": 1125,
+  "n/a": 631
  },
  "skipped": {
-  "no us-gaap facts": 217,
+  "no us-gaap facts": 216,
   "net income not in USD": 76,
   "no annual net income": 159,
-  "no share count": 147,
+  "other share class of FWONK": 1,
+  "other share class of LLYVK": 1,
+  "other share class of Z": 1,
+  "no share count": 144,
   "no XBRL company facts": 11,
-  "price stale": 2
+  "other share class of BATRK": 1,
+  "other share class of BELFB": 1,
+  "other share class of CENTA": 1,
+  "other share class of LILAK": 2,
+  "other share class of GLIBK": 1,
+  "other share class of RDIB": 1,
+  "other share class of UONEK": 1,
+  "price stale": 2,
+  "other share class of GOOGL": 1,
+  "other share class of FOXA": 1,
+  "other share class of NWSA": 1,
+  "other share class of LBTYA": 2,
+  "other share class of RUSHA": 1,
+  "other share class of SENEA": 1,
+  "other share class of KELYA": 1,
+  "other share class of CDZI": 1,
+  "other share class of WAFD": 1,
+  "other share class of METC": 1,
+  "other share class of MNSB": 1
  },
- "runtime_min": 5.7
+ "runtime_min": 7.2
 }
