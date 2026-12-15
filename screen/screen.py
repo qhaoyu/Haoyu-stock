@@ -436,6 +436,7 @@ def price_stats(df):
         return float(sub.iloc[-1]) * f
 
     s["raw_close_at"] = raw_close_at
+    s["splits_after"] = lambda date: math.prod(float(r) for w, r in splits.items() if w > pd.Timestamp(date))
     return s
 
 
@@ -547,7 +548,7 @@ def compute(u, f, px, sic):
     if px is None:
         r["skip"] = "no Yahoo price"
         return r
-    r.update({k: v for k, v in px.items() if k != "raw_close_at"})
+    r.update({k: v for k, v in px.items() if k not in ("raw_close_at", "splits_after")})
     price = r["price"]
 
     # shares: cover-page count (all classes) if it agrees within 25% with the diluted weighted average
@@ -571,6 +572,14 @@ def compute(u, f, px, sic):
         sh, r["shares_src"] = sh * SH_MULT[u["ticker"]], r["shares_src"] + f" x{SH_MULT[u['ticker']]} (class B per class A)"
         r.pop("flag_shares", None)
     r["foreign"] = f.get("foreign", False)
+    # split after the share-count date (e.g. SNDK 8:1, Dec 2026): Yahoo price is post-split, SEC shares pre-split
+    sh_date = f.get("dei_sh_end") if r["shares_src"].startswith("cover page") else None
+    sh_date = sh_date or (f["ttm_np"][0] if f["ttm_np"] else None)
+    if sh and sh_date:
+        k = px["splits_after"](sh_date)
+        if k and abs(k - 1) > 1e-6:
+            sh *= k
+            r["shares_src"] += f" x{k:g} split after {sh_date}"
     if not sh or sh <= 0:
         r["skip"] = "no share count"
         return r
