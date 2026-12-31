@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-30 11:09 MYT",
- "generated_iso": "2026-12-30T11:09:27.743279+08:00",
+ "generated": "2026-12-31 11:15 MYT",
+ "generated_iso": "2026-12-31T11:15:22.782540+08:00",
  "stocks": [
   {
    "code": "7052",
@@ -14,11 +14,11 @@
    "currency": "MYR",
    "country": "MY",
    "exchange": "Bursa",
-   "price": 1.1,
-   "price_date": "2026-12-30",
-   "p3m": 1.01,
-   "p6m": 1.4,
-   "p1y": 1.8,
+   "price": 1.09,
+   "price_date": "2026-12-31",
+   "p3m": 1.02,
+   "p6m": 1.41,
+   "p1y": 1.79,
    "hi52": 2.02,
    "lo52": 0.995,
    "quarters": [
@@ -478,10 +478,10 @@
    "country": "MY",
    "exchange": "Bursa",
    "price": 1.32,
-   "price_date": "2026-12-30",
-   "p3m": 1.89,
-   "p6m": 2.17,
-   "p1y": 2.98,
+   "price_date": "2026-12-31",
+   "p3m": 1.9,
+   "p6m": 2.18,
+   "p1y": 3.02,
    "hi52": 3.04,
    "lo52": 1.27,
    "quarters": [
@@ -557,18 +557,6 @@
     }
    ],
    "history": [
-    {
-     "fy": "FY16",
-     "end": "2016-12-31",
-     "t": {
-      "dps": "Y"
-     },
-     "s": {
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
-     },
-     "dps": 3.5,
-     "px": 8.0
-    },
     {
      "fy": "FY17",
      "end": "2017-12-31",
@@ -760,6 +748,18 @@
      "capex": 4764.91,
      "dps": 5.0,
      "px": 3.02
+    },
+    {
+     "fy": "FY26",
+     "end": "2026-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 5.0,
+     "px": 1.32
     }
    ],
    "balance": {
@@ -850,10 +850,10 @@
    "country": "MY",
    "exchange": "Bursa",
    "price": 5.6,
-   "price_date": "2026-12-30",
-   "p3m": 5.2,
-   "p6m": 4.768,
-   "p1y": 2.828,
+   "price_date": "2026-12-31",
+   "p3m": 5.26,
+   "p6m": 4.611,
+   "p1y": 2.837,
    "hi52": 7.02,
    "lo52": 2.522,
    "quarters": [
@@ -1165,6 +1165,18 @@
      "capex": 47.73,
      "dps": 2.956,
      "px": 2.837
+    },
+    {
+     "fy": "FY26",
+     "end": "2026-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 0.985,
+     "px": 5.6
     }
    ],
    "balance": {
@@ -1241,10 +1253,10 @@
    "currency": "MYR",
    "country": "MY",
    "exchange": "Bursa",
-   "price": 3.42,
-   "price_date": "2026-12-30",
-   "p3m": 4.36,
-   "p6m": 3.16,
+   "price": 3.46,
+   "price_date": "2026-12-31",
+   "p3m": 4.2,
+   "p6m": 3.07,
    "p1y": 3.3,
    "hi52": 4.49,
    "lo52": 1.83,
@@ -1616,11 +1628,11 @@
    "currency": "MYR",
    "country": "MY",
    "exchange": "Bursa",
-   "price": 10.24,
-   "price_date": "2026-12-30",
-   "p3m": 9.99,
-   "p6m": 10.66,
-   "p1y": 10.5,
+   "price": 10.26,
+   "price_date": "2026-12-31",
+   "p3m": 9.95,
+   "p6m": 10.74,
+   "p1y": 10.48,
    "hi52": 12.38,
    "lo52": 9.8,
    "quarters": [
@@ -1691,18 +1703,6 @@
     }
    ],
    "history": [
-    {
-     "fy": "FY16",
-     "end": "2016-12-31",
-     "t": {
-      "dps": "Y"
-     },
-     "s": {
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
-     },
-     "dps": 50.0,
-     "px": 8.2
-    },
     {
      "fy": "FY17",
      "end": "2017-12-31",
@@ -1870,6 +1870,18 @@
      "capex": 1072.67,
      "dps": 62.0,
      "px": 10.48
+    },
+    {
+     "fy": "FY26",
+     "end": "2026-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 64.0,
+     "px": 10.28
     }
    ],
    "balance": {
@@ -1930,11 +1942,11 @@
    "currency": "MYR",
    "country": "MY",
    "exchange": "Bursa",
-   "price": 7.62,
-   "price_date": "2026-12-30",
-   "p3m": 7.79,
-   "p6m": 7.42,
-   "p1y": 8.23,
+   "price": 7.71,
+   "price_date": "2026-12-31",
+   "p3m": 7.69,
+   "p6m": 7.45,
+   "p1y": 8.25,
    "hi52": 8.95,
    "lo52": 6.89,
    "quarters": [
@@ -2280,6 +2292,18 @@
      "capex": 1128.62,
      "dps": 46.75,
      "px": 8.25
+    },
+    {
+     "fy": "FY26",
+     "end": "2026-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 45.5,
+     "px": 7.71
     }
    ],
    "balance": {
@@ -2340,11 +2364,11 @@
    "currency": "MYR",
    "country": "MY",
    "exchange": "Bursa",
-   "price": 0.49,
-   "price_date": "2026-12-30",
-   "p3m": 0.565,
-   "p6m": 0.635,
-   "p1y": 0.71,
+   "price": 0.495,
+   "price_date": "2026-12-31",
+   "p3m": 0.55,
+   "p6m": 0.645,
+   "p1y": 0.705,
    "hi52": 0.78,
    "lo52": 0.46,
    "quarters": [
@@ -2690,6 +2714,18 @@
      "capex": 91.32,
      "dps": 3.8,
      "px": 0.705
+    },
+    {
+     "fy": "FY26",
+     "end": "2026-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 2.08,
+     "px": 0.495
     }
    ],
    "balance": {
@@ -2750,10 +2786,10 @@
    "currency": "MYR",
    "country": "MY",
    "exchange": "Bursa",
-   "price": 1.16,
-   "price_date": "2026-12-30",
-   "p3m": 1.19,
-   "p6m": 1.24,
+   "price": 1.17,
+   "price_date": "2026-12-31",
+   "p3m": 1.18,
+   "p6m": 1.25,
    "p1y": 1.29,
    "hi52": 1.39,
    "lo52": 1.13,
@@ -2825,18 +2861,6 @@
     }
    ],
    "history": [
-    {
-     "fy": "FY16",
-     "end": "2016-12-31",
-     "t": {
-      "dps": "Y"
-     },
-     "s": {
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
-     },
-     "dps": 13.366,
-     "px": 2.149
-    },
     {
      "fy": "FY17",
      "end": "2017-12-31",
@@ -3028,6 +3052,18 @@
      "capex": 25.48,
      "dps": 9.5,
      "px": 1.29
+    },
+    {
+     "fy": "FY26",
+     "end": "2026-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 11.0,
+     "px": 1.17
     }
    ],
    "balance": {
@@ -3088,11 +3124,11 @@
    "currency": "MYR",
    "country": "MY",
    "exchange": "Bursa",
-   "price": 1.25,
-   "price_date": "2026-12-30",
-   "p3m": 1.23,
+   "price": 1.27,
+   "price_date": "2026-12-31",
+   "p3m": 1.27,
    "p6m": 1.32,
-   "p1y": 1.36,
+   "p1y": 1.38,
    "hi52": 1.4,
    "lo52": 1.23,
    "quarters": [
@@ -3507,11 +3543,11 @@
    "currency": "MYR",
    "country": "MY",
    "exchange": "Bursa",
-   "price": 4.2,
-   "price_date": "2026-12-30",
-   "p3m": 5.08,
-   "p6m": 4.94,
-   "p1y": 3.97,
+   "price": 4.23,
+   "price_date": "2026-12-31",
+   "p3m": 5.06,
+   "p6m": 4.82,
+   "p1y": 3.88,
    "hi52": 6.08,
    "lo52": 2.84,
    "quarters": [
@@ -3738,19 +3774,16 @@
      "t": {
       "rev": "B",
       "np": "B",
-      "dps": "B",
-      "debt": "Y"
+      "dps": "B"
      },
      "s": {
       "rev": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://cdn.klsescreener.com/v2/stocks/view/7160",
       "np": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://cdn.klsescreener.com/v2/stocks/view/7160",
-      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://cdn.klsescreener.com/v2/stocks/view/7160",
-      "debt": "Yahoo annual statements"
+      "dps": "KLSE Screener annual table (RM '000, DPS = sum of declarations for FY), read 2026-12-04: https://cdn.klsescreener.com/v2/stocks/view/7160"
      },
      "rev": 508.39,
      "np": 73.13,
      "dps": 2.0,
-     "debt": 2.56,
      "px": 5.55
     },
     {
@@ -3875,6 +3908,18 @@
      "capex": 83.6,
      "dps": 0.0,
      "px": 3.88
+    },
+    {
+     "fy": "FY26",
+     "end": "2026-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 0.0,
+     "px": 4.23
     }
    ],
    "balance": {
@@ -3936,11 +3981,11 @@
    "currency": "MYR",
    "country": "MY",
    "exchange": "Bursa",
-   "price": 4.36,
-   "price_date": "2026-12-30",
-   "p3m": 4.98,
-   "p6m": 5.02,
-   "p1y": 4.2,
+   "price": 4.38,
+   "price_date": "2026-12-31",
+   "p3m": 5.0,
+   "p6m": 4.94,
+   "p1y": 4.18,
    "hi52": 5.39,
    "lo52": 3.68,
    "quarters": [
@@ -4011,18 +4056,6 @@
     }
    ],
    "history": [
-    {
-     "fy": "FY16",
-     "end": "2016-12-31",
-     "t": {
-      "dps": "Y"
-     },
-     "s": {
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
-     },
-     "dps": 0.0,
-     "px": 0.113
-    },
     {
      "fy": "FY17",
      "end": "2017-12-31",
@@ -4214,6 +4247,18 @@
      "capex": 42.73,
      "dps": 4.0,
      "px": 4.18
+    },
+    {
+     "fy": "FY26",
+     "end": "2026-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 2.0,
+     "px": 4.38
     }
    ],
    "balance": {
@@ -4269,11 +4314,11 @@
    "currency": "MYR",
    "country": "MY",
    "exchange": "Bursa",
-   "price": 5.22,
-   "price_date": "2026-12-30",
-   "p3m": 7.07,
-   "p6m": 6.56,
-   "p1y": 4.16,
+   "price": 5.19,
+   "price_date": "2026-12-31",
+   "p3m": 7.1,
+   "p6m": 6.45,
+   "p1y": 4.12,
    "hi52": 8.04,
    "lo52": 3.95,
    "quarters": [
@@ -4649,10 +4694,10 @@
    "country": "MY",
    "exchange": "Bursa",
    "price": 0.025,
-   "price_date": "2026-12-30",
-   "p3m": 0.16,
-   "p6m": 0.765,
-   "p1y": 0.82,
+   "price_date": "2026-12-31",
+   "p3m": 0.165,
+   "p6m": 0.78,
+   "p1y": 0.81,
    "hi52": 0.895,
    "lo52": 0.025,
    "quarters": [
@@ -4723,18 +4768,6 @@
     }
    ],
    "history": [
-    {
-     "fy": "FY16",
-     "end": "2016-12-31",
-     "t": {
-      "dps": "Y"
-     },
-     "s": {
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
-     },
-     "dps": 0.833,
-     "px": 0.747
-    },
     {
      "fy": "FY17",
      "end": "2017-12-31",
@@ -4926,6 +4959,18 @@
      "capex": 1043.21,
      "dps": 2.74,
      "px": 0.81
+    },
+    {
+     "fy": "FY26",
+     "end": "2026-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 2.89,
+     "px": 0.025
     }
    ],
    "balance": {
@@ -4980,11 +5025,11 @@
    "currency": "MYR",
    "country": "MY",
    "exchange": "Bursa",
-   "price": 0.34,
-   "price_date": "2026-12-30",
+   "price": 0.365,
+   "price_date": "2026-12-31",
    "p3m": 0.33,
-   "p6m": 0.345,
-   "p1y": 0.305,
+   "p6m": 0.335,
+   "p1y": 0.295,
    "hi52": 0.415,
    "lo52": 0.26,
    "quarters": [
@@ -5354,6 +5399,18 @@
      "capex": 4.37,
      "dps": 1.0,
      "px": 0.295
+    },
+    {
+     "fy": "FY26",
+     "end": "2026-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 1.0,
+     "px": 0.365
     }
    ],
    "balance": {
@@ -5415,10 +5472,10 @@
    "country": "MY",
    "exchange": "Bursa",
    "price": 1.18,
-   "price_date": "2026-12-30",
-   "p3m": 1.46,
-   "p6m": 1.62,
-   "p1y": 1.68,
+   "price_date": "2026-12-31",
+   "p3m": 1.45,
+   "p6m": 1.63,
+   "p1y": 1.69,
    "hi52": 2.04,
    "lo52": 1.0,
    "quarters": [
@@ -5790,6 +5847,18 @@
      "debt": 32.19,
      "capex": 54.48,
      "px": 1.69
+    },
+    {
+     "fy": "FY26",
+     "end": "2026-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 14.0,
+     "px": 1.18
     }
    ],
    "balance": {
@@ -5850,11 +5919,11 @@
    "currency": "MYR",
    "country": "MY",
    "exchange": "Bursa",
-   "price": 1.91,
-   "price_date": "2026-12-30",
-   "p3m": 3.56,
+   "price": 1.92,
+   "price_date": "2026-12-31",
+   "p3m": 3.64,
    "p6m": 1.05,
-   "p1y": 0.78,
+   "p1y": 0.775,
    "hi52": 4.54,
    "lo52": 0.77,
    "quarters": [
@@ -6222,6 +6291,18 @@
      "capex": 44.92,
      "dps": 0.0,
      "px": 0.775
+    },
+    {
+     "fy": "FY26",
+     "end": "2026-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 30.0,
+     "px": 1.92
     }
    ],
    "balance": {
@@ -6282,10 +6363,10 @@
    "currency": "MYR",
    "country": "MY",
    "exchange": "Bursa",
-   "price": 1.88,
-   "price_date": "2026-12-30",
-   "p3m": 2.12,
-   "p6m": 1.85,
+   "price": 1.87,
+   "price_date": "2026-12-31",
+   "p3m": 2.14,
+   "p6m": 1.83,
    "p1y": 1.5,
    "hi52": 2.43,
    "lo52": 1.45,
@@ -6572,11 +6653,11 @@
    "currency": "MYR",
    "country": "MY",
    "exchange": "Bursa",
-   "price": 12.58,
-   "price_date": "2026-12-30",
-   "p3m": 12.96,
-   "p6m": 14.2,
-   "p1y": 13.78,
+   "price": 12.76,
+   "price_date": "2026-12-31",
+   "p3m": 12.9,
+   "p6m": 14.26,
+   "p1y": 13.72,
    "hi52": 14.82,
    "lo52": 12.1,
    "quarters": [
@@ -6699,18 +6780,6 @@
     }
    ],
    "history": [
-    {
-     "fy": "FY16",
-     "end": "2016-12-31",
-     "t": {
-      "dps": "Y"
-     },
-     "s": {
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
-     },
-     "dps": 32.0,
-     "px": 13.9
-    },
     {
      "fy": "FY17",
      "end": "2017-08-31",
@@ -6932,6 +7001,18 @@
      "capex": 16271.8,
      "dps": 51.0,
      "px": 13.72
+    },
+    {
+     "fy": "FY26",
+     "end": "2026-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 53.0,
+     "px": 12.76
     }
    ],
    "balance": {
@@ -6992,11 +7073,11 @@
    "currency": "MYR",
    "country": "MY",
    "exchange": "Bursa",
-   "price": 0.73,
-   "price_date": "2026-12-30",
-   "p3m": 0.855,
-   "p6m": 1.15,
-   "p1y": 1.23,
+   "price": 0.735,
+   "price_date": "2026-12-31",
+   "p3m": 0.85,
+   "p6m": 1.17,
+   "p1y": 1.2,
    "hi52": 1.4,
    "lo52": 0.69,
    "quarters": [
@@ -7366,6 +7447,18 @@
      "capex": 62.95,
      "dps": 8.5,
      "px": 1.2
+    },
+    {
+     "fy": "FY26",
+     "end": "2026-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 4.0,
+     "px": 0.735
     }
    ],
    "balance": {
@@ -7426,11 +7519,11 @@
    "currency": "USD",
    "country": "US",
    "exchange": "NASDAQ",
-   "price": 461.84,
-   "price_date": "2026-12-29",
-   "p3m": 508.96,
-   "p6m": 373.02,
-   "p1y": 487.1,
+   "price": 462.17,
+   "price_date": "2026-12-30",
+   "p3m": 512.9,
+   "p6m": 384.28,
+   "p1y": 487.48,
    "hi52": 555.8,
    "lo52": 352.83,
    "quarters": [
@@ -7972,11 +8065,11 @@
    "currency": "USD",
    "country": "US",
    "exchange": "NASDAQ",
-   "price": 285.55,
-   "price_date": "2026-12-29",
-   "p3m": 340.92,
-   "p6m": 357.37,
-   "p1y": 313.56,
+   "price": 282.05,
+   "price_date": "2026-12-30",
+   "p3m": 344.08,
+   "p6m": 361.21,
+   "p1y": 313.85,
    "hi52": 402.62,
    "lo52": 262.57,
    "quarters": [
@@ -8017,13 +8110,6 @@
     }
    ],
    "annual": [
-    {
-     "fy": "FY15",
-     "rev": 74989.0,
-     "np": 16348.0,
-     "tier": "A",
-     "src": "SEC 10-K XBRL (rev: Revenues+RevenueFromContractWithCustomerExcludingAssessedTax, np: NetIncomeLoss, equity: StockholdersEquity, ca: AssetsCurrent, cl: LiabilitiesCurrent, ltd: LongTermDebt, ltdnc: LongTermDebtNoncurrent+LongTermDebtAndCapitalLeaseObligations, ltdc: LongTermDebtCurrent+DebtCurrent, stb: CommercialPaper, capex: PaymentsToAcquirePropertyPlantAndEquipment, dps: CommonStockDividendsPerShareDeclared)"
-    },
     {
      "fy": "FY16",
      "rev": 90272.0,
@@ -8096,35 +8182,6 @@
     }
    ],
    "history": [
-    {
-     "fy": "FY15",
-     "end": "2015-12-31",
-     "t": {
-      "rev": "A",
-      "np": "A",
-      "equity": "A",
-      "ca": "A",
-      "cl": "A",
-      "capex": "A",
-      "debt": "A"
-     },
-     "s": {
-      "rev": "SEC 10-K XBRL (rev: Revenues+RevenueFromContractWithCustomerExcludingAssessedTax, np: NetIncomeLoss, equity: StockholdersEquity, ca: AssetsCurrent, cl: LiabilitiesCurrent, ltd: LongTermDebt, ltdnc: LongTermDebtNoncurrent+LongTermDebtAndCapitalLeaseObligations, ltdc: LongTermDebtCurrent+DebtCurrent, stb: CommercialPaper, capex: PaymentsToAcquirePropertyPlantAndEquipment, dps: CommonStockDividendsPerShareDeclared)",
-      "np": "SEC 10-K XBRL (rev: Revenues+RevenueFromContractWithCustomerExcludingAssessedTax, np: NetIncomeLoss, equity: StockholdersEquity, ca: AssetsCurrent, cl: LiabilitiesCurrent, ltd: LongTermDebt, ltdnc: LongTermDebtNoncurrent+LongTermDebtAndCapitalLeaseObligations, ltdc: LongTermDebtCurrent+DebtCurrent, stb: CommercialPaper, capex: PaymentsToAcquirePropertyPlantAndEquipment, dps: CommonStockDividendsPerShareDeclared)",
-      "equity": "SEC 10-K XBRL (rev: Revenues+RevenueFromContractWithCustomerExcludingAssessedTax, np: NetIncomeLoss, equity: StockholdersEquity, ca: AssetsCurrent, cl: LiabilitiesCurrent, ltd: LongTermDebt, ltdnc: LongTermDebtNoncurrent+LongTermDebtAndCapitalLeaseObligations, ltdc: LongTermDebtCurrent+DebtCurrent, stb: CommercialPaper, capex: PaymentsToAcquirePropertyPlantAndEquipment, dps: CommonStockDividendsPerShareDeclared)",
-      "ca": "SEC 10-K XBRL (rev: Revenues+RevenueFromContractWithCustomerExcludingAssessedTax, np: NetIncomeLoss, equity: StockholdersEquity, ca: AssetsCurrent, cl: LiabilitiesCurrent, ltd: LongTermDebt, ltdnc: LongTermDebtNoncurrent+LongTermDebtAndCapitalLeaseObligations, ltdc: LongTermDebtCurrent+DebtCurrent, stb: CommercialPaper, capex: PaymentsToAcquirePropertyPlantAndEquipment, dps: CommonStockDividendsPerShareDeclared)",
-      "cl": "SEC 10-K XBRL (rev: Revenues+RevenueFromContractWithCustomerExcludingAssessedTax, np: NetIncomeLoss, equity: StockholdersEquity, ca: AssetsCurrent, cl: LiabilitiesCurrent, ltd: LongTermDebt, ltdnc: LongTermDebtNoncurrent+LongTermDebtAndCapitalLeaseObligations, ltdc: LongTermDebtCurrent+DebtCurrent, stb: CommercialPaper, capex: PaymentsToAcquirePropertyPlantAndEquipment, dps: CommonStockDividendsPerShareDeclared)",
-      "capex": "SEC 10-K XBRL (rev: Revenues+RevenueFromContractWithCustomerExcludingAssessedTax, np: NetIncomeLoss, equity: StockholdersEquity, ca: AssetsCurrent, cl: LiabilitiesCurrent, ltd: LongTermDebt, ltdnc: LongTermDebtNoncurrent+LongTermDebtAndCapitalLeaseObligations, ltdc: LongTermDebtCurrent+DebtCurrent, stb: CommercialPaper, capex: PaymentsToAcquirePropertyPlantAndEquipment, dps: CommonStockDividendsPerShareDeclared)",
-      "debt": "SEC 10-K XBRL (rev: Revenues+RevenueFromContractWithCustomerExcludingAssessedTax, np: NetIncomeLoss, equity: StockholdersEquity, ca: AssetsCurrent, cl: LiabilitiesCurrent, ltd: LongTermDebt, ltdnc: LongTermDebtNoncurrent+LongTermDebtAndCapitalLeaseObligations, ltdc: LongTermDebtCurrent+DebtCurrent, stb: CommercialPaper, capex: PaymentsToAcquirePropertyPlantAndEquipment, dps: CommonStockDividendsPerShareDeclared)"
-     },
-     "rev": 74989.0,
-     "np": 16348.0,
-     "equity": 120331.0,
-     "ca": 90114.0,
-     "cl": 19310.0,
-     "capex": 9950.0,
-     "debt": 5225.0
-    },
     {
      "fy": "FY16",
      "end": "2016-12-31",
@@ -8430,6 +8487,18 @@
      "debt": 49085.0,
      "dps": 83.0,
      "px": 313.0
+    },
+    {
+     "fy": "FY26",
+     "end": "2026-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 87.0,
+     "px": 282.05
     }
    ],
    "balance": {
@@ -8490,11 +8559,11 @@
    "currency": "USD",
    "country": "US",
    "exchange": "NASDAQ",
-   "price": 722.07,
-   "price_date": "2026-12-29",
-   "p3m": 738.79,
-   "p6m": 563.29,
-   "p1y": 658.69,
+   "price": 705.19,
+   "price_date": "2026-12-30",
+   "p3m": 725.18,
+   "p6m": 612.91,
+   "p1y": 665.95,
    "hi52": 777.59,
    "lo52": 525.72,
    "quarters": [
@@ -8535,13 +8604,6 @@
     }
    ],
    "annual": [
-    {
-     "fy": "FY15",
-     "rev": 17928.0,
-     "np": 3688.0,
-     "tier": "A",
-     "src": "SEC 10-K XBRL (rev: Revenues+RevenueFromContractWithCustomerExcludingAssessedTax, np: NetIncomeLoss, equity: StockholdersEquity, ca: AssetsCurrent, cl: LiabilitiesCurrent, ltd: LongTermDebt, ltdnc: LongTermDebtNoncurrent, capex: PaymentsToAcquirePropertyPlantAndEquipment, dps: CommonStockDividendsPerShareDeclared)"
-    },
     {
      "fy": "FY16",
      "rev": 27638.0,
@@ -8614,32 +8676,6 @@
     }
    ],
    "history": [
-    {
-     "fy": "FY15",
-     "end": "2015-12-31",
-     "t": {
-      "rev": "A",
-      "np": "A",
-      "equity": "A",
-      "ca": "A",
-      "cl": "A",
-      "capex": "A"
-     },
-     "s": {
-      "rev": "SEC 10-K XBRL (rev: Revenues+RevenueFromContractWithCustomerExcludingAssessedTax, np: NetIncomeLoss, equity: StockholdersEquity, ca: AssetsCurrent, cl: LiabilitiesCurrent, ltd: LongTermDebt, ltdnc: LongTermDebtNoncurrent, capex: PaymentsToAcquirePropertyPlantAndEquipment, dps: CommonStockDividendsPerShareDeclared)",
-      "np": "SEC 10-K XBRL (rev: Revenues+RevenueFromContractWithCustomerExcludingAssessedTax, np: NetIncomeLoss, equity: StockholdersEquity, ca: AssetsCurrent, cl: LiabilitiesCurrent, ltd: LongTermDebt, ltdnc: LongTermDebtNoncurrent, capex: PaymentsToAcquirePropertyPlantAndEquipment, dps: CommonStockDividendsPerShareDeclared)",
-      "equity": "SEC 10-K XBRL (rev: Revenues+RevenueFromContractWithCustomerExcludingAssessedTax, np: NetIncomeLoss, equity: StockholdersEquity, ca: AssetsCurrent, cl: LiabilitiesCurrent, ltd: LongTermDebt, ltdnc: LongTermDebtNoncurrent, capex: PaymentsToAcquirePropertyPlantAndEquipment, dps: CommonStockDividendsPerShareDeclared)",
-      "ca": "SEC 10-K XBRL (rev: Revenues+RevenueFromContractWithCustomerExcludingAssessedTax, np: NetIncomeLoss, equity: StockholdersEquity, ca: AssetsCurrent, cl: LiabilitiesCurrent, ltd: LongTermDebt, ltdnc: LongTermDebtNoncurrent, capex: PaymentsToAcquirePropertyPlantAndEquipment, dps: CommonStockDividendsPerShareDeclared)",
-      "cl": "SEC 10-K XBRL (rev: Revenues+RevenueFromContractWithCustomerExcludingAssessedTax, np: NetIncomeLoss, equity: StockholdersEquity, ca: AssetsCurrent, cl: LiabilitiesCurrent, ltd: LongTermDebt, ltdnc: LongTermDebtNoncurrent, capex: PaymentsToAcquirePropertyPlantAndEquipment, dps: CommonStockDividendsPerShareDeclared)",
-      "capex": "SEC 10-K XBRL (rev: Revenues+RevenueFromContractWithCustomerExcludingAssessedTax, np: NetIncomeLoss, equity: StockholdersEquity, ca: AssetsCurrent, cl: LiabilitiesCurrent, ltd: LongTermDebt, ltdnc: LongTermDebtNoncurrent, capex: PaymentsToAcquirePropertyPlantAndEquipment, dps: CommonStockDividendsPerShareDeclared)"
-     },
-     "rev": 17928.0,
-     "np": 3688.0,
-     "equity": 44218.0,
-     "ca": 21652.0,
-     "cl": 1925.0,
-     "capex": 2523.0
-    },
     {
      "fy": "FY16",
      "end": "2016-12-31",
@@ -8930,6 +8966,18 @@
      "debt": 58744.0,
      "dps": 210.0,
      "px": 660.09
+    },
+    {
+     "fy": "FY26",
+     "end": "2026-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 210.0,
+     "px": 705.19
     }
    ],
    "balance": {
@@ -8990,11 +9038,11 @@
    "currency": "USD",
    "country": "US",
    "exchange": "NYSE",
-   "price": 311.19,
-   "price_date": "2026-12-29",
-   "p3m": 334.98,
-   "p6m": 327.33,
-   "p1y": 323.75,
+   "price": 308.22,
+   "price_date": "2026-12-30",
+   "p3m": 330.83,
+   "p6m": 334.07,
+   "p1y": 323.42,
    "hi52": 365.18,
    "lo52": 282.84,
    "quarters": [
@@ -9035,13 +9083,6 @@
     }
    ],
    "annual": [
-    {
-     "fy": "FY15",
-     "rev": 93543.0,
-     "np": 24442.0,
-     "tier": "A",
-     "src": "SEC 10-K XBRL (rev: Revenues, np: NetIncomeLoss, equity: StockholdersEquity+StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest, ltd: LongTermDebt, stb: ShortTermBorrowings+CommercialPaper, dps: CommonStockDividendsPerShareDeclared+CommonStockDividendsPerShareCashPaid)"
-    },
     {
      "fy": "FY16",
      "rev": 96569.0,
@@ -9114,29 +9155,6 @@
     }
    ],
    "history": [
-    {
-     "fy": "FY15",
-     "end": "2015-12-31",
-     "t": {
-      "rev": "A",
-      "np": "A",
-      "equity": "A",
-      "debt": "A",
-      "dps": "A"
-     },
-     "s": {
-      "rev": "SEC 10-K XBRL (rev: Revenues, np: NetIncomeLoss, equity: StockholdersEquity+StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest, ltd: LongTermDebt, stb: ShortTermBorrowings+CommercialPaper, dps: CommonStockDividendsPerShareDeclared+CommonStockDividendsPerShareCashPaid)",
-      "np": "SEC 10-K XBRL (rev: Revenues, np: NetIncomeLoss, equity: StockholdersEquity+StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest, ltd: LongTermDebt, stb: ShortTermBorrowings+CommercialPaper, dps: CommonStockDividendsPerShareDeclared+CommonStockDividendsPerShareCashPaid)",
-      "equity": "SEC 10-K XBRL (rev: Revenues, np: NetIncomeLoss, equity: StockholdersEquity+StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest, ltd: LongTermDebt, stb: ShortTermBorrowings+CommercialPaper, dps: CommonStockDividendsPerShareDeclared+CommonStockDividendsPerShareCashPaid)",
-      "debt": "SEC 10-K XBRL (rev: Revenues, np: NetIncomeLoss, equity: StockholdersEquity+StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest, ltd: LongTermDebt, stb: ShortTermBorrowings+CommercialPaper, dps: CommonStockDividendsPerShareDeclared+CommonStockDividendsPerShareCashPaid)",
-      "dps": "SEC 10-K XBRL (rev: Revenues, np: NetIncomeLoss, equity: StockholdersEquity+StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest, ltd: LongTermDebt, stb: ShortTermBorrowings+CommercialPaper, dps: CommonStockDividendsPerShareDeclared+CommonStockDividendsPerShareCashPaid)"
-     },
-     "rev": 93543.0,
-     "np": 24442.0,
-     "equity": 247573.0,
-     "debt": 15562.0,
-     "dps": 172.0
-    },
     {
      "fy": "FY16",
      "end": "2016-12-31",
@@ -9376,6 +9394,18 @@
      "debt": 64776.0,
      "dps": 580.0,
      "px": 322.22
+    },
+    {
+     "fy": "FY26",
+     "end": "2026-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 615.0,
+     "px": 308.22
     }
    ],
    "balance": {
@@ -9436,11 +9466,11 @@
    "currency": "USD",
    "country": "US",
    "exchange": "NYSE",
-   "price": 590.88,
-   "price_date": "2026-12-29",
-   "p3m": 502.35,
-   "p6m": 500.39,
-   "p1y": 501.05,
+   "price": 591.36,
+   "price_date": "2026-12-30",
+   "p3m": 497.95,
+   "p6m": 499.74,
+   "p1y": 503.71,
    "hi52": 592.94,
    "lo52": 465.4,
    "quarters": [
@@ -9862,11 +9892,11 @@
    "currency": "USD",
    "country": "US",
    "exchange": "NYSE",
-   "price": 446.89,
-   "price_date": "2026-12-29",
-   "p3m": 365.88,
-   "p6m": 343.09,
-   "p1y": 354.61,
+   "price": 443.11,
+   "price_date": "2026-12-30",
+   "p3m": 359.33,
+   "p6m": 351.08,
+   "p1y": 353.62,
    "hi52": 447.41,
    "lo52": 295.52,
    "quarters": [
@@ -10408,11 +10438,11 @@
    "currency": "USD",
    "country": "US",
    "exchange": "NYSE",
-   "price": 259.8,
-   "price_date": "2026-12-29",
-   "p3m": 267.57,
-   "p6m": 253.97,
-   "p1y": 207.56,
+   "price": 257.93,
+   "price_date": "2026-12-30",
+   "p3m": 264.74,
+   "p6m": 253.98,
+   "p1y": 206.91,
    "hi52": 285.75,
    "lo52": 204.31,
    "quarters": [
@@ -10511,35 +10541,6 @@
     }
    ],
    "history": [
-    {
-     "fy": "FY14",
-     "end": "2014-12-28",
-     "t": {
-      "np": "A",
-      "equity": "A",
-      "ca": "A",
-      "cl": "A",
-      "capex": "A",
-      "debt": "A",
-      "dps": "A"
-     },
-     "s": {
-      "np": "SEC 10-K XBRL (rev: RevenueFromContractWithCustomerExcludingAssessedTax, np: NetIncomeLoss, equity: StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest, ca: AssetsCurrent, cl: LiabilitiesCurrent, ltd: LongTermDebt, ltdnc: LongTermDebtNoncurrent, ltdc: LongTermDebtCurrent+DebtCurrent, stb: ShortTermBorrowings+CommercialPaper, capex: PaymentsToAcquirePropertyPlantAndEquipment, dps: CommonStockDividendsPerShareCashPaid)",
-      "equity": "SEC 10-K XBRL (rev: RevenueFromContractWithCustomerExcludingAssessedTax, np: NetIncomeLoss, equity: StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest, ca: AssetsCurrent, cl: LiabilitiesCurrent, ltd: LongTermDebt, ltdnc: LongTermDebtNoncurrent, ltdc: LongTermDebtCurrent+DebtCurrent, stb: ShortTermBorrowings+CommercialPaper, capex: PaymentsToAcquirePropertyPlantAndEquipment, dps: CommonStockDividendsPerShareCashPaid)",
-      "ca": "SEC 10-K XBRL (rev: RevenueFromContractWithCustomerExcludingAssessedTax, np: NetIncomeLoss, equity: StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest, ca: AssetsCurrent, cl: LiabilitiesCurrent, ltd: LongTermDebt, ltdnc: LongTermDebtNoncurrent, ltdc: LongTermDebtCurrent+DebtCurrent, stb: ShortTermBorrowings+CommercialPaper, capex: PaymentsToAcquirePropertyPlantAndEquipment, dps: CommonStockDividendsPerShareCashPaid)",
-      "cl": "SEC 10-K XBRL (rev: RevenueFromContractWithCustomerExcludingAssessedTax, np: NetIncomeLoss, equity: StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest, ca: AssetsCurrent, cl: LiabilitiesCurrent, ltd: LongTermDebt, ltdnc: LongTermDebtNoncurrent, ltdc: LongTermDebtCurrent+DebtCurrent, stb: ShortTermBorrowings+CommercialPaper, capex: PaymentsToAcquirePropertyPlantAndEquipment, dps: CommonStockDividendsPerShareCashPaid)",
-      "capex": "SEC 10-K XBRL (rev: RevenueFromContractWithCustomerExcludingAssessedTax, np: NetIncomeLoss, equity: StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest, ca: AssetsCurrent, cl: LiabilitiesCurrent, ltd: LongTermDebt, ltdnc: LongTermDebtNoncurrent, ltdc: LongTermDebtCurrent+DebtCurrent, stb: ShortTermBorrowings+CommercialPaper, capex: PaymentsToAcquirePropertyPlantAndEquipment, dps: CommonStockDividendsPerShareCashPaid)",
-      "debt": "SEC 10-K XBRL (rev: RevenueFromContractWithCustomerExcludingAssessedTax, np: NetIncomeLoss, equity: StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest, ca: AssetsCurrent, cl: LiabilitiesCurrent, ltd: LongTermDebt, ltdnc: LongTermDebtNoncurrent, ltdc: LongTermDebtCurrent+DebtCurrent, stb: ShortTermBorrowings+CommercialPaper, capex: PaymentsToAcquirePropertyPlantAndEquipment, dps: CommonStockDividendsPerShareCashPaid)",
-      "dps": "SEC 10-K XBRL (rev: RevenueFromContractWithCustomerExcludingAssessedTax, np: NetIncomeLoss, equity: StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest, ca: AssetsCurrent, cl: LiabilitiesCurrent, ltd: LongTermDebt, ltdnc: LongTermDebtNoncurrent, ltdc: LongTermDebtCurrent+DebtCurrent, stb: ShortTermBorrowings+CommercialPaper, capex: PaymentsToAcquirePropertyPlantAndEquipment, dps: CommonStockDividendsPerShareCashPaid)"
-     },
-     "np": 16323.0,
-     "equity": 69752.0,
-     "ca": 55744.0,
-     "cl": 25031.0,
-     "capex": 3714.0,
-     "debt": 22360.0,
-     "dps": 276.0
-    },
     {
      "fy": "FY16",
      "end": "2016-01-03",
@@ -10845,6 +10846,18 @@
      "debt": 49933.0,
      "dps": 514.0,
      "px": 206.95
+    },
+    {
+     "fy": "FY26",
+     "end": "2026-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 532.0,
+     "px": 257.93
     }
    ],
    "balance": {
@@ -10905,11 +10918,11 @@
    "currency": "USD",
    "country": "US",
    "exchange": "NYSE",
-   "price": 295.04,
-   "price_date": "2026-12-29",
-   "p3m": 263.29,
-   "p6m": 251.64,
-   "p1y": 230.84,
+   "price": 291.99,
+   "price_date": "2026-12-30",
+   "p3m": 261.59,
+   "p6m": 251.06,
+   "p1y": 229.74,
    "hi52": 300.28,
    "lo52": 197.38,
    "quarters": [
@@ -10950,13 +10963,6 @@
     }
    ],
    "annual": [
-    {
-     "fy": "FY15",
-     "rev": 22859.0,
-     "np": 5144.0,
-     "tier": "A",
-     "src": "SEC 10-K XBRL (rev: Revenues+SalesRevenueNet, np: NetIncomeLoss+NetIncomeLossAvailableToCommonStockholdersBasic, equity: StockholdersEquity, ca: AssetsCurrent, cl: LiabilitiesCurrent, ltd: LongTermDebt, ltdnc: LongTermDebtAndCapitalLeaseObligations, ltdc: LongTermDebtAndCapitalLeaseObligationsCurrent, stb: ShortTermBorrowings, capex: PaymentsToAcquirePropertyPlantAndEquipment, dps: CommonStockDividendsPerShareDeclared)"
-    },
     {
      "fy": "FY16",
      "rev": 25638.0,
@@ -11029,38 +11035,6 @@
     }
    ],
    "history": [
-    {
-     "fy": "FY15",
-     "end": "2015-12-31",
-     "t": {
-      "rev": "A",
-      "np": "A",
-      "equity": "A",
-      "ca": "A",
-      "cl": "A",
-      "capex": "A",
-      "debt": "A",
-      "dps": "A"
-     },
-     "s": {
-      "rev": "SEC 10-K XBRL (rev: Revenues+SalesRevenueNet, np: NetIncomeLoss+NetIncomeLossAvailableToCommonStockholdersBasic, equity: StockholdersEquity, ca: AssetsCurrent, cl: LiabilitiesCurrent, ltd: LongTermDebt, ltdnc: LongTermDebtAndCapitalLeaseObligations, ltdc: LongTermDebtAndCapitalLeaseObligationsCurrent, stb: ShortTermBorrowings, capex: PaymentsToAcquirePropertyPlantAndEquipment, dps: CommonStockDividendsPerShareDeclared)",
-      "np": "SEC 10-K XBRL (rev: Revenues+SalesRevenueNet, np: NetIncomeLoss+NetIncomeLossAvailableToCommonStockholdersBasic, equity: StockholdersEquity, ca: AssetsCurrent, cl: LiabilitiesCurrent, ltd: LongTermDebt, ltdnc: LongTermDebtAndCapitalLeaseObligations, ltdc: LongTermDebtAndCapitalLeaseObligationsCurrent, stb: ShortTermBorrowings, capex: PaymentsToAcquirePropertyPlantAndEquipment, dps: CommonStockDividendsPerShareDeclared)",
-      "equity": "SEC 10-K XBRL (rev: Revenues+SalesRevenueNet, np: NetIncomeLoss+NetIncomeLossAvailableToCommonStockholdersBasic, equity: StockholdersEquity, ca: AssetsCurrent, cl: LiabilitiesCurrent, ltd: LongTermDebt, ltdnc: LongTermDebtAndCapitalLeaseObligations, ltdc: LongTermDebtAndCapitalLeaseObligationsCurrent, stb: ShortTermBorrowings, capex: PaymentsToAcquirePropertyPlantAndEquipment, dps: CommonStockDividendsPerShareDeclared)",
-      "ca": "SEC 10-K XBRL (rev: Revenues+SalesRevenueNet, np: NetIncomeLoss+NetIncomeLossAvailableToCommonStockholdersBasic, equity: StockholdersEquity, ca: AssetsCurrent, cl: LiabilitiesCurrent, ltd: LongTermDebt, ltdnc: LongTermDebtAndCapitalLeaseObligations, ltdc: LongTermDebtAndCapitalLeaseObligationsCurrent, stb: ShortTermBorrowings, capex: PaymentsToAcquirePropertyPlantAndEquipment, dps: CommonStockDividendsPerShareDeclared)",
-      "cl": "SEC 10-K XBRL (rev: Revenues+SalesRevenueNet, np: NetIncomeLoss+NetIncomeLossAvailableToCommonStockholdersBasic, equity: StockholdersEquity, ca: AssetsCurrent, cl: LiabilitiesCurrent, ltd: LongTermDebt, ltdnc: LongTermDebtAndCapitalLeaseObligations, ltdc: LongTermDebtAndCapitalLeaseObligationsCurrent, stb: ShortTermBorrowings, capex: PaymentsToAcquirePropertyPlantAndEquipment, dps: CommonStockDividendsPerShareDeclared)",
-      "capex": "SEC 10-K XBRL (rev: Revenues+SalesRevenueNet, np: NetIncomeLoss+NetIncomeLossAvailableToCommonStockholdersBasic, equity: StockholdersEquity, ca: AssetsCurrent, cl: LiabilitiesCurrent, ltd: LongTermDebt, ltdnc: LongTermDebtAndCapitalLeaseObligations, ltdc: LongTermDebtAndCapitalLeaseObligationsCurrent, stb: ShortTermBorrowings, capex: PaymentsToAcquirePropertyPlantAndEquipment, dps: CommonStockDividendsPerShareDeclared)",
-      "debt": "SEC 10-K XBRL (rev: Revenues+SalesRevenueNet, np: NetIncomeLoss+NetIncomeLossAvailableToCommonStockholdersBasic, equity: StockholdersEquity, ca: AssetsCurrent, cl: LiabilitiesCurrent, ltd: LongTermDebt, ltdnc: LongTermDebtAndCapitalLeaseObligations, ltdc: LongTermDebtAndCapitalLeaseObligationsCurrent, stb: ShortTermBorrowings, capex: PaymentsToAcquirePropertyPlantAndEquipment, dps: CommonStockDividendsPerShareDeclared)",
-      "dps": "SEC 10-K XBRL (rev: Revenues+SalesRevenueNet, np: NetIncomeLoss+NetIncomeLossAvailableToCommonStockholdersBasic, equity: StockholdersEquity, ca: AssetsCurrent, cl: LiabilitiesCurrent, ltd: LongTermDebt, ltdnc: LongTermDebtAndCapitalLeaseObligations, ltdc: LongTermDebtAndCapitalLeaseObligationsCurrent, stb: ShortTermBorrowings, capex: PaymentsToAcquirePropertyPlantAndEquipment, dps: CommonStockDividendsPerShareDeclared)"
-     },
-     "rev": 22859.0,
-     "np": 5144.0,
-     "equity": 3945.0,
-     "ca": 16314.0,
-     "cl": 10894.0,
-     "capex": 532.0,
-     "debt": 31671.0,
-     "dps": 210.0
-    },
     {
      "fy": "FY16",
      "end": "2016-12-31",
@@ -11390,6 +11364,18 @@
      "debt": 67002.0,
      "dps": 665.0,
      "px": 228.49
+    },
+    {
+     "fy": "FY26",
+     "end": "2026-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 692.0,
+     "px": 291.99
     }
    ],
    "balance": {
@@ -11450,11 +11436,11 @@
    "currency": "USD",
    "country": "US",
    "exchange": "NYSE",
-   "price": 353.85,
-   "price_date": "2026-12-29",
-   "p3m": 374.94,
-   "p6m": 415.63,
-   "p1y": 328.94,
+   "price": 349.5,
+   "price_date": "2026-12-30",
+   "p3m": 367.08,
+   "p6m": 426.54,
+   "p1y": 332.16,
    "hi52": 436.35,
    "lo52": 259.02,
    "quarters": [
@@ -11495,13 +11481,6 @@
     }
    ],
    "annual": [
-    {
-     "fy": "FY15",
-     "rev": 157107.0,
-     "np": 5813.0,
-     "tier": "A",
-     "src": "SEC 10-K XBRL (rev: Revenues, np: NetIncomeLoss, equity: StockholdersEquity+StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest, ca: AssetsCurrent, cl: LiabilitiesCurrent, ltdnc: LongTermDebtNoncurrent, ltdc: LongTermDebtCurrent+DebtCurrent, capex: PaymentsToAcquirePropertyPlantAndEquipment, dps: CommonStockDividendsPerShareDeclared+CommonStockDividendsPerShareCashPaid)"
-    },
     {
      "fy": "FY16",
      "rev": 184840.0,
@@ -11574,38 +11553,6 @@
     }
    ],
    "history": [
-    {
-     "fy": "FY15",
-     "end": "2015-12-31",
-     "t": {
-      "rev": "A",
-      "np": "A",
-      "equity": "A",
-      "ca": "A",
-      "cl": "A",
-      "capex": "A",
-      "debt": "A",
-      "dps": "A"
-     },
-     "s": {
-      "rev": "SEC 10-K XBRL (rev: Revenues, np: NetIncomeLoss, equity: StockholdersEquity+StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest, ca: AssetsCurrent, cl: LiabilitiesCurrent, ltdnc: LongTermDebtNoncurrent, ltdc: LongTermDebtCurrent+DebtCurrent, capex: PaymentsToAcquirePropertyPlantAndEquipment, dps: CommonStockDividendsPerShareDeclared+CommonStockDividendsPerShareCashPaid)",
-      "np": "SEC 10-K XBRL (rev: Revenues, np: NetIncomeLoss, equity: StockholdersEquity+StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest, ca: AssetsCurrent, cl: LiabilitiesCurrent, ltdnc: LongTermDebtNoncurrent, ltdc: LongTermDebtCurrent+DebtCurrent, capex: PaymentsToAcquirePropertyPlantAndEquipment, dps: CommonStockDividendsPerShareDeclared+CommonStockDividendsPerShareCashPaid)",
-      "equity": "SEC 10-K XBRL (rev: Revenues, np: NetIncomeLoss, equity: StockholdersEquity+StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest, ca: AssetsCurrent, cl: LiabilitiesCurrent, ltdnc: LongTermDebtNoncurrent, ltdc: LongTermDebtCurrent+DebtCurrent, capex: PaymentsToAcquirePropertyPlantAndEquipment, dps: CommonStockDividendsPerShareDeclared+CommonStockDividendsPerShareCashPaid)",
-      "ca": "SEC 10-K XBRL (rev: Revenues, np: NetIncomeLoss, equity: StockholdersEquity+StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest, ca: AssetsCurrent, cl: LiabilitiesCurrent, ltdnc: LongTermDebtNoncurrent, ltdc: LongTermDebtCurrent+DebtCurrent, capex: PaymentsToAcquirePropertyPlantAndEquipment, dps: CommonStockDividendsPerShareDeclared+CommonStockDividendsPerShareCashPaid)",
-      "cl": "SEC 10-K XBRL (rev: Revenues, np: NetIncomeLoss, equity: StockholdersEquity+StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest, ca: AssetsCurrent, cl: LiabilitiesCurrent, ltdnc: LongTermDebtNoncurrent, ltdc: LongTermDebtCurrent+DebtCurrent, capex: PaymentsToAcquirePropertyPlantAndEquipment, dps: CommonStockDividendsPerShareDeclared+CommonStockDividendsPerShareCashPaid)",
-      "capex": "SEC 10-K XBRL (rev: Revenues, np: NetIncomeLoss, equity: StockholdersEquity+StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest, ca: AssetsCurrent, cl: LiabilitiesCurrent, ltdnc: LongTermDebtNoncurrent, ltdc: LongTermDebtCurrent+DebtCurrent, capex: PaymentsToAcquirePropertyPlantAndEquipment, dps: CommonStockDividendsPerShareDeclared+CommonStockDividendsPerShareCashPaid)",
-      "debt": "SEC 10-K XBRL (rev: Revenues, np: NetIncomeLoss, equity: StockholdersEquity+StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest, ca: AssetsCurrent, cl: LiabilitiesCurrent, ltdnc: LongTermDebtNoncurrent, ltdc: LongTermDebtCurrent+DebtCurrent, capex: PaymentsToAcquirePropertyPlantAndEquipment, dps: CommonStockDividendsPerShareDeclared+CommonStockDividendsPerShareCashPaid)",
-      "dps": "SEC 10-K XBRL (rev: Revenues, np: NetIncomeLoss, equity: StockholdersEquity+StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest, ca: AssetsCurrent, cl: LiabilitiesCurrent, ltdnc: LongTermDebtNoncurrent, ltdc: LongTermDebtCurrent+DebtCurrent, capex: PaymentsToAcquirePropertyPlantAndEquipment, dps: CommonStockDividendsPerShareDeclared+CommonStockDividendsPerShareCashPaid)"
-     },
-     "rev": 157107.0,
-     "np": 5813.0,
-     "equity": 33725.0,
-     "ca": 31639.0,
-     "cl": 42898.0,
-     "capex": 1556.0,
-     "debt": 31965.0,
-     "dps": 187.5
-    },
     {
      "fy": "FY16",
      "end": "2016-12-31",
@@ -11935,6 +11882,18 @@
      "debt": 78389.0,
      "dps": 873.0,
      "px": 330.11
+    },
+    {
+     "fy": "FY26",
+     "end": "2026-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 917.0,
+     "px": 349.5
     }
    ],
    "balance": {
@@ -11995,11 +11954,11 @@
    "currency": "USD",
    "country": "US",
    "exchange": "NYSE",
-   "price": 94.7,
-   "price_date": "2026-12-29",
-   "p3m": 86.84,
-   "p6m": 81.27,
-   "p1y": 70.16,
+   "price": 94.11,
+   "price_date": "2026-12-30",
+   "p3m": 86.08,
+   "p6m": 81.29,
+   "p1y": 70.07,
    "hi52": 99.48,
    "lo52": 67.54,
    "quarters": [
@@ -12112,35 +12071,6 @@
     }
    ],
    "history": [
-    {
-     "fy": "FY15",
-     "end": "2015-12-31",
-     "t": {
-      "np": "A",
-      "equity": "A",
-      "ca": "A",
-      "cl": "A",
-      "capex": "A",
-      "debt": "A",
-      "dps": "A"
-     },
-     "s": {
-      "np": "SEC 10-K XBRL (rev: Revenues, np: NetIncomeLoss, equity: StockholdersEquity+StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest, ca: AssetsCurrent, cl: LiabilitiesCurrent, ltd: LongTermDebt, ltdnc: LongTermDebtNoncurrent+LongTermDebtAndCapitalLeaseObligations, ltdc: LongTermDebtCurrent+LongTermDebtAndCapitalLeaseObligationsCurrent, stb: ShortTermBorrowings+CommercialPaper, capex: PaymentsToAcquirePropertyPlantAndEquipment, dps: CommonStockDividendsPerShareCashPaid)",
-      "equity": "SEC 10-K XBRL (rev: Revenues, np: NetIncomeLoss, equity: StockholdersEquity+StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest, ca: AssetsCurrent, cl: LiabilitiesCurrent, ltd: LongTermDebt, ltdnc: LongTermDebtNoncurrent+LongTermDebtAndCapitalLeaseObligations, ltdc: LongTermDebtCurrent+LongTermDebtAndCapitalLeaseObligationsCurrent, stb: ShortTermBorrowings+CommercialPaper, capex: PaymentsToAcquirePropertyPlantAndEquipment, dps: CommonStockDividendsPerShareCashPaid)",
-      "ca": "SEC 10-K XBRL (rev: Revenues, np: NetIncomeLoss, equity: StockholdersEquity+StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest, ca: AssetsCurrent, cl: LiabilitiesCurrent, ltd: LongTermDebt, ltdnc: LongTermDebtNoncurrent+LongTermDebtAndCapitalLeaseObligations, ltdc: LongTermDebtCurrent+LongTermDebtAndCapitalLeaseObligationsCurrent, stb: ShortTermBorrowings+CommercialPaper, capex: PaymentsToAcquirePropertyPlantAndEquipment, dps: CommonStockDividendsPerShareCashPaid)",
-      "cl": "SEC 10-K XBRL (rev: Revenues, np: NetIncomeLoss, equity: StockholdersEquity+StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest, ca: AssetsCurrent, cl: LiabilitiesCurrent, ltd: LongTermDebt, ltdnc: LongTermDebtNoncurrent+LongTermDebtAndCapitalLeaseObligations, ltdc: LongTermDebtCurrent+LongTermDebtAndCapitalLeaseObligationsCurrent, stb: ShortTermBorrowings+CommercialPaper, capex: PaymentsToAcquirePropertyPlantAndEquipment, dps: CommonStockDividendsPerShareCashPaid)",
-      "capex": "SEC 10-K XBRL (rev: Revenues, np: NetIncomeLoss, equity: StockholdersEquity+StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest, ca: AssetsCurrent, cl: LiabilitiesCurrent, ltd: LongTermDebt, ltdnc: LongTermDebtNoncurrent+LongTermDebtAndCapitalLeaseObligations, ltdc: LongTermDebtCurrent+LongTermDebtAndCapitalLeaseObligationsCurrent, stb: ShortTermBorrowings+CommercialPaper, capex: PaymentsToAcquirePropertyPlantAndEquipment, dps: CommonStockDividendsPerShareCashPaid)",
-      "debt": "SEC 10-K XBRL (rev: Revenues, np: NetIncomeLoss, equity: StockholdersEquity+StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest, ca: AssetsCurrent, cl: LiabilitiesCurrent, ltd: LongTermDebt, ltdnc: LongTermDebtNoncurrent+LongTermDebtAndCapitalLeaseObligations, ltdc: LongTermDebtCurrent+LongTermDebtAndCapitalLeaseObligationsCurrent, stb: ShortTermBorrowings+CommercialPaper, capex: PaymentsToAcquirePropertyPlantAndEquipment, dps: CommonStockDividendsPerShareCashPaid)",
-      "dps": "SEC 10-K XBRL (rev: Revenues, np: NetIncomeLoss, equity: StockholdersEquity+StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest, ca: AssetsCurrent, cl: LiabilitiesCurrent, ltd: LongTermDebt, ltdnc: LongTermDebtNoncurrent+LongTermDebtAndCapitalLeaseObligations, ltdc: LongTermDebtCurrent+LongTermDebtAndCapitalLeaseObligationsCurrent, stb: ShortTermBorrowings+CommercialPaper, capex: PaymentsToAcquirePropertyPlantAndEquipment, dps: CommonStockDividendsPerShareCashPaid)"
-     },
-     "np": 7351.0,
-     "equity": 25554.0,
-     "ca": 33395.0,
-     "cl": 26929.0,
-     "capex": 2553.0,
-     "debt": 44022.0,
-     "dps": 132.0
-    },
     {
      "fy": "FY16",
      "end": "2016-12-31",
@@ -12470,6 +12400,18 @@
      "debt": 45436.0,
      "dps": 204.0,
      "px": 69.91
+    },
+    {
+     "fy": "FY26",
+     "end": "2026-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 212.0,
+     "px": 94.11
     }
    ],
    "balance": {
@@ -12530,11 +12472,11 @@
    "currency": "USD",
    "country": "US",
    "exchange": "NYSE",
-   "price": 175.31,
-   "price_date": "2026-12-29",
-   "p3m": 148.32,
-   "p6m": 146.64,
-   "p1y": 144.57,
+   "price": 173.85,
+   "price_date": "2026-12-30",
+   "p3m": 145.28,
+   "p6m": 147.43,
+   "p1y": 144.05,
    "hi52": 177.08,
    "lo52": 138.04,
    "quarters": [
@@ -13076,11 +13018,11 @@
    "currency": "USD",
    "country": "US",
    "exchange": "NASDAQ",
-   "price": 1056.83,
-   "price_date": "2026-12-29",
-   "p3m": 924.59,
-   "p6m": 935.47,
-   "p1y": 867.84,
+   "price": 1053.83,
+   "price_date": "2026-12-30",
+   "p3m": 910.34,
+   "p6m": 924.67,
+   "p1y": 865.65,
    "hi52": 1113.74,
    "lo52": 854.5,
    "quarters": [
@@ -13595,11 +13537,11 @@
    "country": "US",
    "exchange": "NYSE",
    "sec_cik": 34088,
-   "price": 162.84,
-   "price_date": "2026-12-29",
-   "p3m": 161.35,
-   "p6m": 136.72,
-   "p1y": 120.53,
+   "price": 161.81,
+   "price_date": "2026-12-30",
+   "p3m": 162.75,
+   "p6m": 136.28,
+   "p1y": 120.99,
    "hi52": 187.25,
    "lo52": 118.49,
    "quarters": [
@@ -13640,13 +13582,6 @@
     }
    ],
    "annual": [
-    {
-     "fy": "FY15",
-     "rev": 239854.0,
-     "np": 16150.0,
-     "tier": "A",
-     "src": "SEC 10-K XBRL (rev: Revenues, np: NetIncomeLoss, equity: StockholdersEquity+StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest, ca: AssetsCurrent, cl: LiabilitiesCurrent, ltdnc: LongTermDebtNoncurrent+LongTermDebtAndCapitalLeaseObligations, ltdc: LongTermDebtCurrent+DebtCurrent, stb: CommercialPaper, capex: PaymentsToAcquirePropertyPlantAndEquipment, dps: CommonStockDividendsPerShareCashPaid)"
-    },
     {
      "fy": "FY16",
      "rev": 200628.0,
@@ -13719,38 +13654,6 @@
     }
    ],
    "history": [
-    {
-     "fy": "FY15",
-     "end": "2015-12-31",
-     "t": {
-      "rev": "A",
-      "np": "A",
-      "equity": "A",
-      "ca": "A",
-      "cl": "A",
-      "capex": "A",
-      "debt": "A",
-      "dps": "A"
-     },
-     "s": {
-      "rev": "SEC 10-K XBRL (rev: Revenues, np: NetIncomeLoss, equity: StockholdersEquity+StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest, ca: AssetsCurrent, cl: LiabilitiesCurrent, ltdnc: LongTermDebtNoncurrent+LongTermDebtAndCapitalLeaseObligations, ltdc: LongTermDebtCurrent+DebtCurrent, stb: CommercialPaper, capex: PaymentsToAcquirePropertyPlantAndEquipment, dps: CommonStockDividendsPerShareCashPaid)",
-      "np": "SEC 10-K XBRL (rev: Revenues, np: NetIncomeLoss, equity: StockholdersEquity+StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest, ca: AssetsCurrent, cl: LiabilitiesCurrent, ltdnc: LongTermDebtNoncurrent+LongTermDebtAndCapitalLeaseObligations, ltdc: LongTermDebtCurrent+DebtCurrent, stb: CommercialPaper, capex: PaymentsToAcquirePropertyPlantAndEquipment, dps: CommonStockDividendsPerShareCashPaid)",
-      "equity": "SEC 10-K XBRL (rev: Revenues, np: NetIncomeLoss, equity: StockholdersEquity+StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest, ca: AssetsCurrent, cl: LiabilitiesCurrent, ltdnc: LongTermDebtNoncurrent+LongTermDebtAndCapitalLeaseObligations, ltdc: LongTermDebtCurrent+DebtCurrent, stb: CommercialPaper, capex: PaymentsToAcquirePropertyPlantAndEquipment, dps: CommonStockDividendsPerShareCashPaid)",
-      "ca": "SEC 10-K XBRL (rev: Revenues, np: NetIncomeLoss, equity: StockholdersEquity+StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest, ca: AssetsCurrent, cl: LiabilitiesCurrent, ltdnc: LongTermDebtNoncurrent+LongTermDebtAndCapitalLeaseObligations, ltdc: LongTermDebtCurrent+DebtCurrent, stb: CommercialPaper, capex: PaymentsToAcquirePropertyPlantAndEquipment, dps: CommonStockDividendsPerShareCashPaid)",
-      "cl": "SEC 10-K XBRL (rev: Revenues, np: NetIncomeLoss, equity: StockholdersEquity+StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest, ca: AssetsCurrent, cl: LiabilitiesCurrent, ltdnc: LongTermDebtNoncurrent+LongTermDebtAndCapitalLeaseObligations, ltdc: LongTermDebtCurrent+DebtCurrent, stb: CommercialPaper, capex: PaymentsToAcquirePropertyPlantAndEquipment, dps: CommonStockDividendsPerShareCashPaid)",
-      "capex": "SEC 10-K XBRL (rev: Revenues, np: NetIncomeLoss, equity: StockholdersEquity+StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest, ca: AssetsCurrent, cl: LiabilitiesCurrent, ltdnc: LongTermDebtNoncurrent+LongTermDebtAndCapitalLeaseObligations, ltdc: LongTermDebtCurrent+DebtCurrent, stb: CommercialPaper, capex: PaymentsToAcquirePropertyPlantAndEquipment, dps: CommonStockDividendsPerShareCashPaid)",
-      "debt": "SEC 10-K XBRL (rev: Revenues, np: NetIncomeLoss, equity: StockholdersEquity+StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest, ca: AssetsCurrent, cl: LiabilitiesCurrent, ltdnc: LongTermDebtNoncurrent+LongTermDebtAndCapitalLeaseObligations, ltdc: LongTermDebtCurrent+DebtCurrent, stb: CommercialPaper, capex: PaymentsToAcquirePropertyPlantAndEquipment, dps: CommonStockDividendsPerShareCashPaid)",
-      "dps": "SEC 10-K XBRL (rev: Revenues, np: NetIncomeLoss, equity: StockholdersEquity+StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest, ca: AssetsCurrent, cl: LiabilitiesCurrent, ltdnc: LongTermDebtNoncurrent+LongTermDebtAndCapitalLeaseObligations, ltdc: LongTermDebtCurrent+DebtCurrent, stb: CommercialPaper, capex: PaymentsToAcquirePropertyPlantAndEquipment, dps: CommonStockDividendsPerShareCashPaid)"
-     },
-     "rev": 239854.0,
-     "np": 16150.0,
-     "equity": 170811.0,
-     "ca": 42623.0,
-     "cl": 53976.0,
-     "capex": 26490.0,
-     "debt": 37231.0,
-     "dps": 288.0
-    },
     {
      "fy": "FY16",
      "end": "2016-12-31",
@@ -14080,6 +13983,18 @@
      "debt": 43500.0,
      "dps": 400,
      "px": 120.34
+    },
+    {
+     "fy": "FY26",
+     "end": "2026-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 416.0,
+     "px": 161.81
     }
    ],
    "balance": {
@@ -14140,13 +14055,13 @@
    "currency": "USD",
    "country": "US",
    "exchange": "NYSE",
-   "price": 215.13,
-   "price_date": "2026-12-29",
-   "p3m": 204.38,
-   "p6m": 165.76,
-   "p1y": 150.99,
+   "price": 213.12,
+   "price_date": "2026-12-30",
+   "p3m": 204.21,
+   "p6m": 165.69,
+   "p1y": 152.31,
    "hi52": 235.52,
-   "lo52": 150.99,
+   "lo52": 152.31,
    "quarters": [
     {
      "end": "2025-09-30",
@@ -14185,13 +14100,6 @@
     }
    ],
    "annual": [
-    {
-     "fy": "FY15",
-     "rev": 138477.0,
-     "np": 4587.0,
-     "tier": "A",
-     "src": "SEC 10-K XBRL (rev: Revenues, np: NetIncomeLoss, equity: StockholdersEquity, ca: AssetsCurrent, cl: LiabilitiesCurrent, ltd: LongTermDebt, ltdnc: LongTermDebtNoncurrent+LongTermDebtAndCapitalLeaseObligations, ltdc: LongTermDebtCurrent, stb: ShortTermBorrowings, capex: PaymentsToAcquireProductiveAssets, dps: CommonStockDividendsPerShareDeclared+CommonStockDividendsPerShareCashPaid)"
-    },
     {
      "fy": "FY16",
      "rev": 114472.0,
@@ -14265,8 +14173,8 @@
    ],
    "history": [
     {
-     "fy": "FY15",
-     "end": "2015-12-31",
+     "fy": "FY16",
+     "end": "2016-12-31",
      "t": {
       "rev": "A",
       "np": "A",
@@ -14285,37 +14193,6 @@
       "capex": "SEC 10-K XBRL (rev: Revenues, np: NetIncomeLoss, equity: StockholdersEquity, ca: AssetsCurrent, cl: LiabilitiesCurrent, ltd: LongTermDebt, ltdnc: LongTermDebtNoncurrent+LongTermDebtAndCapitalLeaseObligations, ltdc: LongTermDebtCurrent, stb: ShortTermBorrowings, capex: PaymentsToAcquireProductiveAssets, dps: CommonStockDividendsPerShareDeclared+CommonStockDividendsPerShareCashPaid)",
       "debt": "SEC 10-K XBRL (rev: Revenues, np: NetIncomeLoss, equity: StockholdersEquity, ca: AssetsCurrent, cl: LiabilitiesCurrent, ltd: LongTermDebt, ltdnc: LongTermDebtNoncurrent+LongTermDebtAndCapitalLeaseObligations, ltdc: LongTermDebtCurrent, stb: ShortTermBorrowings, capex: PaymentsToAcquireProductiveAssets, dps: CommonStockDividendsPerShareDeclared+CommonStockDividendsPerShareCashPaid)"
      },
-     "rev": 138477.0,
-     "np": 4587.0,
-     "equity": 152716.0,
-     "ca": 34430.0,
-     "cl": 25467.0,
-     "capex": 29504.0,
-     "debt": 31998.0
-    },
-    {
-     "fy": "FY16",
-     "end": "2016-12-31",
-     "t": {
-      "rev": "A",
-      "np": "A",
-      "equity": "A",
-      "ca": "A",
-      "cl": "A",
-      "capex": "A",
-      "debt": "A",
-      "dps": "Y"
-     },
-     "s": {
-      "rev": "SEC 10-K XBRL (rev: Revenues, np: NetIncomeLoss, equity: StockholdersEquity, ca: AssetsCurrent, cl: LiabilitiesCurrent, ltd: LongTermDebt, ltdnc: LongTermDebtNoncurrent+LongTermDebtAndCapitalLeaseObligations, ltdc: LongTermDebtCurrent, stb: ShortTermBorrowings, capex: PaymentsToAcquireProductiveAssets, dps: CommonStockDividendsPerShareDeclared+CommonStockDividendsPerShareCashPaid)",
-      "np": "SEC 10-K XBRL (rev: Revenues, np: NetIncomeLoss, equity: StockholdersEquity, ca: AssetsCurrent, cl: LiabilitiesCurrent, ltd: LongTermDebt, ltdnc: LongTermDebtNoncurrent+LongTermDebtAndCapitalLeaseObligations, ltdc: LongTermDebtCurrent, stb: ShortTermBorrowings, capex: PaymentsToAcquireProductiveAssets, dps: CommonStockDividendsPerShareDeclared+CommonStockDividendsPerShareCashPaid)",
-      "equity": "SEC 10-K XBRL (rev: Revenues, np: NetIncomeLoss, equity: StockholdersEquity, ca: AssetsCurrent, cl: LiabilitiesCurrent, ltd: LongTermDebt, ltdnc: LongTermDebtNoncurrent+LongTermDebtAndCapitalLeaseObligations, ltdc: LongTermDebtCurrent, stb: ShortTermBorrowings, capex: PaymentsToAcquireProductiveAssets, dps: CommonStockDividendsPerShareDeclared+CommonStockDividendsPerShareCashPaid)",
-      "ca": "SEC 10-K XBRL (rev: Revenues, np: NetIncomeLoss, equity: StockholdersEquity, ca: AssetsCurrent, cl: LiabilitiesCurrent, ltd: LongTermDebt, ltdnc: LongTermDebtNoncurrent+LongTermDebtAndCapitalLeaseObligations, ltdc: LongTermDebtCurrent, stb: ShortTermBorrowings, capex: PaymentsToAcquireProductiveAssets, dps: CommonStockDividendsPerShareDeclared+CommonStockDividendsPerShareCashPaid)",
-      "cl": "SEC 10-K XBRL (rev: Revenues, np: NetIncomeLoss, equity: StockholdersEquity, ca: AssetsCurrent, cl: LiabilitiesCurrent, ltd: LongTermDebt, ltdnc: LongTermDebtNoncurrent+LongTermDebtAndCapitalLeaseObligations, ltdc: LongTermDebtCurrent, stb: ShortTermBorrowings, capex: PaymentsToAcquireProductiveAssets, dps: CommonStockDividendsPerShareDeclared+CommonStockDividendsPerShareCashPaid)",
-      "capex": "SEC 10-K XBRL (rev: Revenues, np: NetIncomeLoss, equity: StockholdersEquity, ca: AssetsCurrent, cl: LiabilitiesCurrent, ltd: LongTermDebt, ltdnc: LongTermDebtNoncurrent+LongTermDebtAndCapitalLeaseObligations, ltdc: LongTermDebtCurrent, stb: ShortTermBorrowings, capex: PaymentsToAcquireProductiveAssets, dps: CommonStockDividendsPerShareDeclared+CommonStockDividendsPerShareCashPaid)",
-      "debt": "SEC 10-K XBRL (rev: Revenues, np: NetIncomeLoss, equity: StockholdersEquity, ca: AssetsCurrent, cl: LiabilitiesCurrent, ltd: LongTermDebt, ltdnc: LongTermDebtNoncurrent+LongTermDebtAndCapitalLeaseObligations, ltdc: LongTermDebtCurrent, stb: ShortTermBorrowings, capex: PaymentsToAcquireProductiveAssets, dps: CommonStockDividendsPerShareDeclared+CommonStockDividendsPerShareCashPaid)",
-      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
-     },
      "rev": 114472.0,
      "np": -497.0,
      "equity": 145556.0,
@@ -14323,7 +14200,6 @@
      "cl": 31785.0,
      "capex": 18109.0,
      "debt": 43330.0,
-     "dps": 429.0,
      "px": 117.7
     },
     {
@@ -14622,6 +14498,18 @@
      "debt": 43103.0,
      "dps": 684.0,
      "px": 152.41
+    },
+    {
+     "fy": "FY26",
+     "end": "2026-12-31",
+     "t": {
+      "dps": "Y"
+     },
+     "s": {
+      "dps": "Yahoo dividend history (by ex-date, sum over FY)"
+     },
+     "dps": 712.0,
+     "px": 213.12
     }
    ],
    "balance": {
